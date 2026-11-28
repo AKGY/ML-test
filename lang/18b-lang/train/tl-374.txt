@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Pagpapalit ng pakete, tingnan ang Pagpapalit ng pakete (paglilinaw).
+
+Pagpapalit ng pakete (Aplikasyon 1)
+
+Larangan
+Network ng kompyuter
+Pag-uuri
+Pagpapalit ng pakete (Aplikasyon)
+Pangunahing tuon
+Pagpapadala ng datos
+Pamamaraan
+Arkitekturang may patong
+Katayuan
+Pamantayang sistema
+
+Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa pagpapalit ng pakete ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter.
+Kahon ng Windows 1.0; pansining hindi pa ito nabubuksan, at nakasulat sa kahong isa itong kapaligirang pampamamalakad
+
+Mga katangiang teknikal
+Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan.
+Ang Microsoft Windows ['maɪˌkɹaʊsɒft 'wɪndəʊs], kilala rin sa katawagang Windows ['wɪndəʊs] o MS-Windows ['ɛmɛs 'wɪndəʊs], ay isang kamag-anakan ng mga operating system na ginawa ng Microsoft. Bagaman sa mga unang bersyon nito ang Windows ay ginawa ng Microsoft bilang isang operating environment at pakikihalubilong makikitang pantagagamit lamang habang halos lahat ng mga paglakad ay sa MS-DOS pa rin isinasalalay, lahat na ng mga sumunod na bersyon nito ay mga OS na. At noong simula rin, ang mga bersyon ng Windows ay ginawa alang-alang sa mga tahanan lamang, at ang mga OS namang pantanggapan ay sa mga bersyon ng Windows NT. Ngunit nagtapos ito noong inilabas ang Windows XP, na nagsanib ng dalawang hanay na pang-OS ng Microsoft, ang Microsoft Windows at ang Windows NT.
+
+Pag-uuri at paggamit
+Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya.
+Noong una, ang pagpapabuti ng Microsoft sa Windows ay mariing pinipigilan ng mga pagsasakdal ng Apple. Ito ay dahil sa hindi mailakip ng Microsoft ang mga katangiang kagaya ng mga nagpapatung-patong na dungawan, at ang tapunan ng basura sa paniniwala ng Apple na ang mga istilong iyon ay dapat panghawakan ng Apple lamang dahil sila ang unang gumawa at gumamit ng ganoong istilo, at ang mga ito ay saklaw ng karapatang-aring sila ay tanging may-hawak. Sa lahat-lahat, inaangkin ng Apple na nalugi sila nang USD 5 bilyon dahil dito.
+
+Makabagong pananaliksik
+Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan.
+
+Tingnan din
+* Pagpapalit ng pakete
+* Network ng kompyuter
+* Pagpapadala ng datos
+
+Mga sanggunian
+^ Network ng kompyuter Technical Monograph Series, Vol. 1, Pagpapalit ng pakete.
+^ Arkitekturang may patong Standards & Reference Archive (Aplikasyon #2).

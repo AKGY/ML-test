@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Pollinisation (homonymie).
+
+Pollinisation (Mesures 11)
+
+Domaine
+Écologie évolutive
+Classification
+Pollinisation (Mesures)
+Objet principal
+Transfert du pollen
+Méthodologie
+Suivi des vecteurs
+Statut
+Interaction mutualiste
+
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets.
+La version 3.1 poussa la qualité un peu plus loin en remplaçant Adobe Type Manager par TrueType. Une version 3.11 (Windows for Workgroups) intégra de façon native l'usage du réseau local.
+
+Caractéristiques techniques
+Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques.
+Le 11 juillet 2008, Apple a lancé l’iPhone 3G dans vingt-deux pays. Apple a depuis commercialisé l’iPhone 3G dans plus de quatre-vingts pays et territoires. Apple annonce la sortie de l’iPhone 3GS le 8 juin 2009. Beaucoup d’utilisateurs se sont opposés au coût excessif de l’iPhone[réf. souhaitée]. Dans une tentative de gagner un marché plus large, Apple a conservé l’iPhone 3GS de 8 Go, qui a un prix largement inférieur.
+
+Classification et applications
+Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique.
+Jusqu'à l'iPhone 4s, Apple a conçu des iPhone dont la batterie était très difficilement remplaçable contrairement à de nombreux autres smartphones et mobiles. Des boutiques en ligne proposent des composants pour iPhone dont une batterie avec l'outillage pour remplacer la batterie par soi-même : pour ce faire, il est nécessaire d'avoir un fer à souder pour la 1re génération et dans la 2e génération, la batterie est collée. La batterie de l'iPhone 4s est vissée avec des vis spéciales. La batterie a 80 % de sa capacité neuve après 400 cycles entiers de décharge et charge.
+
+Recherche contemporaine
+Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures.
+
+Voir aussi
+* Pollinisation
+* Écologie évolutive
+* Transfert du pollen
+
+Notes et références
+^ Écologie évolutive Technical Monograph Series, Vol. 11, Pollinisation.
+^ Suivi des vecteurs Standards & Reference Archive (Mesures #273).

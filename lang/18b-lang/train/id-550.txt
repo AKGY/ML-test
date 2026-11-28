@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Pengalihan paket, lihat Pengalihan paket (disambiguasi).
+
+Pengalihan paket (Arsitektur 20)
+
+Bidang
+Jaringan komputer
+Klasifikasi
+Pengalihan paket (Arsitektur)
+Fokus utama
+Perutean data digital
+Metodologi
+Arsitektur berlapis
+Status
+Standar jaringan
+
+Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam. Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis. Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang. Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi. Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya. Dalam literatur ilmiah modern, kajian sistematis mengenai pengalihan paket bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis.
+Dalam mitologi Nordik, dewi Iðunn digambarkan dalam prosa Snorra Edda (karya Snorri Sturluson abad ke-13) sebagai penyedia apel yang memberikan kemudaan abadi kepada dewa-dewi. Cendekiawan Inggeris, H. R. Ellis Davidson, mengaitkan apel dengan praktik keagamaan dalam paganisme Jermanik yang melahirkan agama Nordik. Ia menunjukkan bahwa keranjang-keranjang berisi apel yang ditemukan di situs pemakaman kapal Oseberg di Norwegia, dan apel dan biji (Iðunn dikisahkan berubah menjadi biji dalam Skáldskaparmál) yang ditemukan di kuburan lama orang Jermanik di Inggris dan benua Eropa, mungkin membawa arti simbolik, dan biji masih merupakan lambang kesuburan yang penting di Inggris barat daya.
+
+Karakteristik teknis
+Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi.
+Pada tahun 2010, sebuah konsorsium pimpinan Italia mengumumkan bahwa mereka telah menafsirkan seluruh genom apel (varietas Golden Delicious). Apel memiliki sekitar 57.000 gen, jumlah tertinggi pada genom tumbuhan yang dikaji sejauh ini dan lebih banyak gen dari genom manusia (kira-kira 30.000).
+
+Klasifikasi dan penerapan
+Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik.
+Lebih jauh lagi, Davidson menunjuk frasa "Apel Hel" yang digunakan dalam puisi abad ke-11 buatan skald Thorbiorn Brúnarson. Ia menyatakan bahwa frasa tersebut mungkin merupakan tanda bahwa apel diduga sebagai makanan orang mati oleh sang skald. Lebih lagi, Davidson mencatat bahwa dewi Jermanik Nehalennia kadang-kadang digambarkan dengan apel dan paralelnya ada pada kisah-kisah Irlandia awal. Ia menyatakan bahwa sementara penanaman apel di Eropa Utara telah ada semenjak masa Kekaisaran Romawi dan datang ke Eropa dari Timur Dekat, varietas apel yang tumbuh di Eropa Utara berbentuk kecil dan terasa pahit. Davidson menyimpulkan bahwa dalam figur Iðunn, "kita harus memiliki bayangan kabur mengenai simbol lama: dewi pelindung buah pemberi kehidupan dari dunia lain."
+
+Penelitian modern
+Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Arsitektur sistem modular memudahkan penggantian komponen serta pembaruan bertahap tanpa menghentikan operasi utama. Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya. Penerapan praktis memerlukan perhatian cermat terhadap pelepasan panas, kelelahan material, serta jadwal pemeliharaan berkala.
+
+Lihat pula
+* Pengalihan paket
+* Jaringan komputer
+* Perutean data digital
+
+Referensi
+^ Jaringan komputer Technical Monograph Series, Vol. 20, Pengalihan paket.
+^ Arsitektur berlapis Standards & Reference Archive (Arsitektur #477).

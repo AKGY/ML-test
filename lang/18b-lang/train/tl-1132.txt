@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Peromagnetismo, tingnan ang Peromagnetismo (paglilinaw).
+
+Peromagnetismo (Kontrol 3)
+
+Larangan
+Elektromagnetismo
+Pag-uuri
+Peromagnetismo (Kontrol)
+Pangunahing tuon
+Kusang pagkakahanay ng magnetismo
+Pamamaraan
+Pagsukat ng histeresis
+Katayuan
+Katangian ng materyal
+
+Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos.
+Ayon sa Patnugot ng Estratehiyang Pangkaligatasan Jeff Jones ng Microsoft, higit na ligtas pa rin ang Microsoft kung ihahambing sa ibang mga OS, at dito ipinaghambing niya ang Linux at Apple laban sa Windows; matinding tinutulan ito ng pamayanang Linux. Ayon sa kanila, hindi katulad ng Microsoft, na inaayos ang mga suliranin ng Windows nang patago, inilalathala ng Linux ang bawat pagsasaayos na kanila ginagawa sa Linux kaya, hindi katulad ng Linux, kakaunti lamang ang nakakaalam ng mga suliranin ng Windows, at kung ang isang OS ay ligtas na, hindi na ito nangangailangan pa ng mga pagsasaayos at dagdag mula sa manggagawa nito, isang bagay na sinasalungat palagi ng Microsoft sa kanilang palagiang paglalabas ng mga pagsasaayos sa Windows.
+
+Mga katangiang teknikal
+Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira.
+Kagaya ng naunang sinabi, inangkin ng Microsoft na ang Windows ang pinakaligtas na kaparaanang pampamamalakad, ito ay lubhang pinasinungalingan at tinuligsa ng iba-ibang tao at pamayanan.
+
+Pag-uuri at paggamit
+Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan.
+Noong Agosto 24, 1995, ngunit ang kaunahang balak ay dapat Hulyo 11, inilabas ng Microsoft ang Windows 95, ang pinakamalaking hakbang sa pagbabago sa GUI ng Microsoft Windows simula nang inilabas ito, at ang pinakaunang ganap na pantahanang kaparaanang pampamamalakad na ginawa ng Microsoft; ang mga naunang OS ay naasa sa MS-DOS. Kasama sa mga malalaking pagbabago nito sa GUI ay isang ganap na hapag-gawaang hindi na alang-alang sa mga pinaliit na dungawan kundi alang-alang na sa paglalagay ng mga talaksan at iba pa, paggamit ng kanang bahagi ng maws, higit na pinadaling pakikipag-ugnayan sa Internet sa tulong ng mga nakaluklok nang pagtaguyod sa iba-ibang mga pang-Internet na protokol at isang gawaang-baras at Start Menu. Ngunit kailangang alalahaning ang wari ng isang taskbar ay hindi unang nagpakita sa Windows 95 kundi sa Windows 1.0; inalis lamang ito ng Microsoft sa mga sumunod na bersyon, at ibinalik sa Windows 95. Hindi katulad ng mga naunang OS sa Windows 95, likas na tumatakbo ang Windows 95 sa 32-bit; ngunit mayroon pa rin itong pagtaguyod alang-alang sa 16-bit, at kaya pa ring tumakbo rito. At maging kahit sa pinakabagong bersyon ng Microsoft Windows, na ang Windows Vista, ay ginagamit pa rin ang kaparang banghay ng GUI. Bagaman dito, ayon sa Micromart, nasasaloob pa rin sa Windows 95 ang mababang kaligtasan ng mga naunang bersyon ng Windows at MS-DOS. Isa rito ang mababang kaligtasan ng mga panagutang pantagagamit ng Windows 95, bagaman maaari nang magkaroon ng mga mararaming panagutan sa Windows 95, walang kahit ano mang dagdag na kaligtasan itong ibinibigay; pinapahintulutan nito ang pagkakaroon ng mga iba-ibang nais alang-alang sa bawat panagutan, ngunit pinapahintulutan din nitong pindutin ang "Cancel" sa pambungad, at makapagbigay ng malayang daan sa kahit sino mang taong may-hangad na gamitin ang kompyuter. Maging sa Windows 98 ay makikita pa rin ang suliraning ito.
+
+Makabagong pananaliksik
+Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa peromagnetismo ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+
+Tingnan din
+* Peromagnetismo
+* Elektromagnetismo
+* Kusang pagkakahanay ng magnetismo
+
+Mga sanggunian
+^ Elektromagnetismo Technical Monograph Series, Vol. 3, Peromagnetismo.
+^ Pagsukat ng histeresis Standards & Reference Archive (Kontrol #66).

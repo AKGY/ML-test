@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Arkitekturang Gotiko, tingnan ang Arkitekturang Gotiko (paglilinaw).
+
+Arkitekturang Gotiko (Prinsipyo 20)
+
+Larangan
+Kasaysayan ng sining
+Pag-uuri
+Arkitekturang Gotiko (Prinsipyo)
+Pangunahing tuon
+Matutulis na arko at bubong
+Pamamaraan
+Pagsusuri ng batong gusali
+Katayuan
+Estilong medyebal
+
+Sa matataong lungsod, nakatutulong ang maayos na pagpaplano upang mabawasan ang pagsisikip, makatipid sa enerhiya, at mapalawak ang kapasidad. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan.
+MCPs · MSDN · MSDNAA · MSCA · Microsoft Press · Microsoft MVP · Microsoft Student Partners · Mga kaugnay na pag-aaral sa Microsoft
+
+Mga katangiang teknikal
+Ang masusing pagsusuri sa arkitekturang gotiko ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan.
+Chess Titans · FreeCell · Hearts · Hold 'Em · InkBall · Mahjong Titans · Minesweeper · Purble Place · Solitaire · Spider Solitaire
+
+Pag-uuri at paggamit
+Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit.
+Ntoskrnl.exe · hal.dll · Paggawang pampagtigil ng sistema · Svchost.exe · Registry · Windows service · Service Control Manager · WOW/WOW64 · DLL · EXE · NTLDR/Windows Boot Manager · Winlogon · Recovery Console · P/A · WinRE · WinPE · Kernel Patch Protection
+
+Makabagong pananaliksik
+Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok. Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales. Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan.
+
+Tingnan din
+* Arkitekturang Gotiko
+* Kasaysayan ng sining
+* Matutulis na arko at bubong
+
+Mga sanggunian
+^ Kasaysayan ng sining Technical Monograph Series, Vol. 20, Arkitekturang Gotiko.
+^ Pagsusuri ng batong gusali Standards & Reference Archive (Prinsipyo #484).

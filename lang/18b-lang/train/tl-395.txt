@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Kinetikang ensima, tingnan ang Kinetikang ensima (paglilinaw).
+
+Kinetikang ensima (Dinamika 16)
+
+Larangan
+Biyokimika
+Pag-uuri
+Kinetikang ensima (Dinamika)
+Pangunahing tuon
+Bilis ng reaksyong kemikal
+Pamamaraan
+Pagsusuring espektropotometriko
+Katayuan
+Regulasyong metaboliko
+
+Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa kinetikang ensima ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter.
+Kagaya ng naunang sinabi, inangkin ng Microsoft na ang Windows ang pinakaligtas na kaparaanang pampamamalakad, ito ay lubhang pinasinungalingan at tinuligsa ng iba-ibang tao at pamayanan.
+
+Mga katangiang teknikal
+Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales.
+50 ulit na higit na maaasahan ang Windows 2000 Professional kaysa sa Windows 98, at 17 ulit na higit na maaasahan kaysa sa Windows NT Workstation 4.0.
+
+Pag-uuri at paggamit
+Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+Ang mga katangian ng Windows 3.0 ay pinagbutihan pa noong, Abril 6, 1992, inilabas ng Microsoft ang Windows 3.1, isang bagong OS ng Microsoft na batay sa Windows 3.0, na mayroong dagdag na pagsasaayos sa mga suliranin ng Windows 3.0, at pagtaguyod sa mga midya at TrueType. Bagaman marami pa rin itong kulang na katangiang mahahalagang, katulad ng mahahabang pangalang pantalaksan, isang hapag-gawaan, o isang kaparaanang pananggalang mula sa mga talaksang mapanira, matatagpuan lahat sa katunggali nitong OS/2, isang OS na tinulungan ding pagbutihin dati ng Microsoft, ng IBM, naging matagumpay pa rin ito sa pamilihang pang-OS. Ang pangunahing nagdulot nito ay ang kasikatan ng nauna pa nitong bersyon, ang Windows 3.0.
+
+Makabagong pananaliksik
+Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+
+Tingnan din
+* Kinetikang ensima
+* Biyokimika
+* Bilis ng reaksyong kemikal
+
+Mga sanggunian
+^ Biyokimika Technical Monograph Series, Vol. 16, Kinetikang ensima.
+^ Pagsusuring espektropotometriko Standards & Reference Archive (Dinamika #394).

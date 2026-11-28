@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Cartographie (homonymie).
+
+Cartographie (Cadre 17)
+
+Domaine
+Géomatique
+Classification
+Cartographie (Cadre)
+Objet principal
+Projection spatiale
+Méthodologie
+Levés géodésiques
+Statut
+Discipline appliquée
+
+Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond.
+Le 7 juin 2010, Apple annonce que 225 000 applications sont disponibles sur l’App Store. Chaque semaine, 15 000 applications sont soumises et 95 % sont acceptées. Depuis le lancement de l’App Store, 1 milliard de dollars ont alors (juin 2010) été reversé aux développeurs.
+
+Caractéristiques techniques
+Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques.
+Dès juin 2008, les développeurs distribuent leurs applications à travers un portail dédié sur iPhone : App Store. Les développeurs ont le choix du prix sachant qu'Apple prélève une commission de 30 %, cependant Apple propose aux développeurs qui désirent distribuer leurs applications gratuitement de pouvoir le faire sans aucuns frais autres que l’inscription au « programme de développement » (99 USD).
+
+Classification et applications
+Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens.
+Windows NT commencé en 1996, permet à Microsoft d'assoir Windows dans les entreprises, suivi par Windows 2000.
+
+Recherche contemporaine
+Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Dans la littérature scientifique contemporaine, l'étude approfondie de cartographie repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux.
+
+Voir aussi
+* Cartographie
+* Géomatique
+* Projection spatiale
+
+Notes et références
+^ Géomatique Technical Monograph Series, Vol. 17, Cartographie.
+^ Levés géodésiques Standards & Reference Archive (Cadre #420).

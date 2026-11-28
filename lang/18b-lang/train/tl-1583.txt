@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Tulay na nakabitin, tingnan ang Tulay na nakabitin (paglilinaw).
+
+Tulay na nakabitin (Modelo 14)
+
+Larangan
+Inhenyeriya sibil
+Pag-uuri
+Tulay na nakabitin (Modelo)
+Pangunahing tuon
+Mahabang tulay na estruktura
+Pamamaraan
+Pagsusuri ng tensiyon
+Katayuan
+Imprastraktura
+
+Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo.
+Ang Microsoft Windows ['maɪˌkɹaʊsɒft 'wɪndəʊs], kilala rin sa katawagang Windows ['wɪndəʊs] o MS-Windows ['ɛmɛs 'wɪndəʊs], ay isang kamag-anakan ng mga operating system na ginawa ng Microsoft. Bagaman sa mga unang bersyon nito ang Windows ay ginawa ng Microsoft bilang isang operating environment at pakikihalubilong makikitang pantagagamit lamang habang halos lahat ng mga paglakad ay sa MS-DOS pa rin isinasalalay, lahat na ng mga sumunod na bersyon nito ay mga OS na. At noong simula rin, ang mga bersyon ng Windows ay ginawa alang-alang sa mga tahanan lamang, at ang mga OS namang pantanggapan ay sa mga bersyon ng Windows NT. Ngunit nagtapos ito noong inilabas ang Windows XP, na nagsanib ng dalawang hanay na pang-OS ng Microsoft, ang Microsoft Windows at ang Windows NT.
+
+Mga katangiang teknikal
+Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad.
+At sinabi ni Bill Gates na ang kaligtasang ito ng Windows ay dulot ng mga mararaming mananadtad at manunulat ng mga birus, at ang Windows ay higit na magiging ligtas kung higit na marami pang mga mamimili ang magluluklok ng mga pagsasaayos.
+
+Pag-uuri at paggamit
+Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa tulay na nakabitin ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik.
+Inilabas ang Windows Vista noong Enero 30, 2007 sa buong daigdig; inilabas naman ito sa mga malalaking mangangalakal sa isang higit na maagang petsa ng Nobyembre 30, 2006. Bago pa ang paglalabas na ito, ilang ulit na ring ipinahayag ng Microsoft ang paglalabas ng Windows Vista nang simula pa noong Hulyo ng 2006, at nangako rin sila rating ilalabas nila ito nang Disyembre 2006 ngunit hindi natuparan ng Microsoft ang mga petsang ito. Naglakip ito ng mararaming pagbabago lalo na sa GUI nito. Isa na rito ang inibang Start Menu, at ang bagong disenyong Aero na nagbibigay ng napapaglagusang-liwanag na mga dungawan, ngunit nakakabagal ito ng pagtakbo ng kaparaanang pampamamalakad. Bagaman dito, maraming nagsasabing pangit ang OS na ito dahil sa laki ng kinakain nitong kagamitan at alaalang pangkompyuter, at sa kawalang-pagtaguyod nito sa napakaraming sopwer at hardwer. Kasama rin sa bersyong ito ang pangangailangan ipasugid" ang Windows Vista, isang kayarian laban sa pamimirata. Kundi gagawin matapos ang 30 araw na palugit mula sa araw ng pagkaluklok sa kompyuter, maraming kagamitan ng OS ang mamamatay at babagal.  Bagaman mayroon nang ganito, madali pa ring mababaliwala ang katangiang ito sa pamamagitan ng mga napakaraming pangwarak na ipinamimigay nang libre sa Internet.
+
+Makabagong pananaliksik
+Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon.
+
+Tingnan din
+* Tulay na nakabitin
+* Inhenyeriya sibil
+* Mahabang tulay na estruktura
+
+Mga sanggunian
+^ Inhenyeriya sibil Technical Monograph Series, Vol. 14, Tulay na nakabitin.
+^ Pagsusuri ng tensiyon Standards & Reference Archive (Modelo #331).

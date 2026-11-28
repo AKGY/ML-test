@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Kartografi, lihat Kartografi (disambiguasi).
+
+Kartografi (Struktur 18)
+
+Bidang
+Geomatika
+Klasifikasi
+Kartografi (Struktur)
+Fokus utama
+Pemetaan proyeksi spasial
+Metodologi
+Survei geodetik
+Status
+Disiplin terapan
+
+Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi. Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya. Arsitektur sistem modular memudahkan penggantian komponen serta pembaruan bertahap tanpa menghentikan operasi utama.
+Logo Microsoft Windows per bulan Oktober 2012 saat merilis Windows Server 2012 dan Windows 8
+
+Karakteristik teknis
+Dalam literatur ilmiah modern, kajian sistematis mengenai kartografi bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis. Tabel referensi lengkap merangkum tetapan terverifikasi, faktor konversi satuan, dan koefisien empiris untuk keperluan rujukan cepat. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat. Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah.
+Apel modern biasanya lebih manis dari kultivar lama karena rasa apel yang diinginkan bervariasi menurut zaman. Kebanyakan orang Amerika Utara dan Eropa menggemari apel yang manis dan sedikit asam, akan tetapi apel asam juga tidak sedikit peminatnya. Apel yang manis tanpa rasa asam populer di Asia, khususnya di India.
+
+Klasifikasi dan penerapan
+Apabila gangguan dari luar melampaui ambang batas kritis, sistem akan mengalami peralihan cepat menuju konfigurasi kesetimbangan baru. Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang. Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai.
+Microsoft Windows atau yang lebih dikenal dengan sebutan Windows adalah keluarga sistem operasi. yang dikembangkan oleh Microsoft, dengan menggunakan antarmuka pengguna grafis.
+
+Penelitian modern
+Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi. Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali.
+
+Lihat pula
+* Kartografi
+* Geomatika
+* Pemetaan proyeksi spasial
+
+Referensi
+^ Geomatika Technical Monograph Series, Vol. 18, Kartografi.
+^ Survei geodetik Standards & Reference Archive (Struktur #445).

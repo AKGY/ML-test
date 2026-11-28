@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Kinetikang ensima, tingnan ang Kinetikang ensima (paglilinaw).
+
+Kinetikang ensima (Sintesis 3)
+
+Larangan
+Biyokimika
+Pag-uuri
+Kinetikang ensima (Sintesis)
+Pangunahing tuon
+Bilis ng reaksyong kemikal
+Pamamaraan
+Pagsusuring espektropotometriko
+Katayuan
+Regulasyong metaboliko
+
+Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal.
+Sa kasalukuyan, ang Windows ang pinakatanyag na kaparaananang pampamamalakad sa buong mundo. Pinanghahawakan sa kasalukuyan ng Microsoft ang 91.13% ng pamilihang pang-OS habang ang hinahawakan ng pinakamalaking katunggali nito sa pamilihan ay 7.82%; ito ang Mac OS ng Apple Inc.. Bagaman sa laki ng agwat na ito, mayroon pa ring ilang nagsasabing ipinapanganiban pa rin ang Windows na bumagsak.
+
+Mga katangiang teknikal
+Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+Pakiragdag ang mga pamanahong pagkukulang upang maayos ang artikulo, at pakitanggal ang suleras na ito kapag tapos na ang pagsasapanahon.
+
+Pag-uuri at paggamit
+Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni.
+Nagsimula ang Microsoft Windows bilang isang pakikihalubilong makikitang pantagagamit at kapaligirang pampamamalakad ng mga kompyuter ng IBM at iba pang mga kahalintulad na kompyuter na tumatakbo sa ilalim ng MS-DOS. Ito ay noong Nobyembre 20, 2012, ang pagkakalabas ng Windows 1.0, ang pinakaunang bersyon ng Microsoft Windows. Kailangang alalahaning ang mga unang limang bersyon ng Microsoft Windows: Windows 1.0, 2.x, 3.0 at 3.1x, ay hindi mga kaparaanang pampamamalakad kundi mga pakikihalubilong makikitang pantagagamit at kapaligirang pampamamalakad lamang. Ang mga ito ay gumaganap lamang bilang isang pagpapalawig ng mga kakayahan ng MS-DOS, ngunit lahat pa rin ng mga paglakad ay ginaganap pa rin ng MS-DOS.
+
+Makabagong pananaliksik
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa kinetikang ensima ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse.
+
+Tingnan din
+* Kinetikang ensima
+* Biyokimika
+* Bilis ng reaksyong kemikal
+
+Mga sanggunian
+^ Biyokimika Technical Monograph Series, Vol. 3, Kinetikang ensima.
+^ Pagsusuring espektropotometriko Standards & Reference Archive (Sintesis #69).

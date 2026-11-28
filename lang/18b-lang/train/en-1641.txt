@@ -1,0 +1,48 @@
+"Hydrology" redirects here. For other uses, see Hydrology (disambiguation).
+
+Hydrology (Evaluation 19)
+
+Field
+Earth Science
+Classification
+Hydrology (Evaluation)
+Primary focus
+Freshwater distribution
+Methodology
+Watershed modeling
+Status
+Environmental science
+
+High-precision instrumentation has enabled investigators to record subtle variations that previously remained hidden beneath background noise. Dimensional analysis provides a reliable means of checking governing equations and identifying dimensionless scaling parameters. Modular system architectures simplify component replacement and enable incremental upgrades without disrupting core operations. Iterative refinement of numerical solvers reduces discretization error without incurring prohibitive computational overhead.
+
+Contents
+1 History and development
+2 Technical characteristics
+3 Applications and classification
+4 Research and modern context
+5 See also
+6 References
+
+History and development
+Standardized protocols allow independent laboratories to verify reported observations and calibrate analytical instruments accurately. Historical archives reveal that independent discoveries in separate regions often converged toward identical structural formulations. Regulatory agencies publish technical guidelines specifying safety margins, material tolerances, and verification procedures. Careful calibration against primary reference standards eliminates systematic drift across multi-year experimental campaigns.
+At retail, Windows XP was now marketed in two main editions: the "Home" edition was targeted towards consumers, while the "Professional" edition was targeted towards business environments and power users, and included additional security and networking features. Home and Professional were later accompanied by the "Media Center" edition (designed for home theater PCs, with an emphasis on support for DVD playback, TV tuner cards, DVR functionality, and remote controls), and the "Tablet PC" edition (designed for mobile devices meeting its specifications for a tablet computer, with support for stylus pen input and additional pen-enabled applications). Mainstream support for Windows XP ended on April 14, 2009. Extended support ended on April 8, 2014.
+
+Technical characteristics
+Documentation standards require explicit reporting of measurement uncertainty, sample size, and environmental covariates. Microscopic inspection of prepared specimens reveals structural regularities that correspond directly to macroscopic performance metrics. Practical implementations require careful attention to thermal dissipation, material fatigue, and long-term maintenance schedules. During the late twentieth century, digital computation transformed data processing by permitting large-scale simulations of nonlinear behavior.
+The camera on the iPhone 5 reportedly shows purple haze when the light source is just out of frame, although Consumer Reports said it "is no more prone to purple hazing on photos shot into a bright light source than its predecessor or than several Android phones with fine cameras..."
+
+Applications and classification
+In modern scientific literature, the systematic study of hydrology relies on reproducible empirical measurements and mathematical modeling. Recent advancements in sensor miniaturization have reduced deployment costs while increasing spatial and temporal sampling resolution. Comparative studies across different environments demonstrate that boundary conditions strongly influence long-term system stability. Regional monitoring networks transmit standardized telemetry to central repositories for automated quality control and archival indexing.
+By 2010, the iPhone had a market share of barely 4% of all cellphones, however Apple pulled in more than 50% of the total profit that global cellphone sales generate. Apple sold 14.1 million iPhones in the third quarter of 2010, representing a 91% unit growth over the year-ago quarter, which was well ahead of IDC's latest published estimate of 64% growth for the global smartphone market in the September quarter. Apple's sales surpassed that of Research in Motion's 12.1 million BlackBerry units sold in their most recent quarter ended August 2010. In the United States market alone for the third quarter of 2010, while there were 9.1 million Android-powered smartphones shipped for 43.6% of the market, Apple iOS was the number two phone operating system with 26.2% but the 5.5 million iPhones sold made it the most popular single device.
+
+Research and modern context
+Cross-disciplinary collaboration between theorists and experimentalists continues to refine predictive accuracy across diverse operating regimes. When external perturbations exceed critical thresholds, the system undergoes a rapid transition toward a distinct equilibrium configuration. Controlled benchmark suites allow practitioners to compare competing algorithms under identical hardware and workload constraints. Engineers frequently balance efficiency against structural resilience when designing systems intended for continuous operation under variable loads.
+
+See also
+* Hydrology
+* Earth Science
+* Freshwater distribution
+
+References
+^ Earth Science Technical Monograph Series, Vol. 19, Hydrology.
+^ Watershed modeling Standards & Reference Archive (Evaluation #455).

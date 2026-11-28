@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Chaîne logistique (homonymie).
+
+Chaîne logistique (Applications 1)
+
+Domaine
+Gestion des opérations
+Classification
+Chaîne logistique (Applications)
+Objet principal
+Flux d'approvisionnement
+Méthodologie
+Optimisation des stocks
+Statut
+Réseau industriel
+
+La validation expérimentale exige d'isoler les variables confondantes au moyen d'essais contrôlés et d'instruments étalonnés. Les revues scientifiques diffusent des jeux de données ouverts accompagnés de codes d'analyse pour garantir la reproductibilité des résultats. Les contraintes économiques et logistiques déterminent fréquemment le rythme d'adoption des nouvelles technologies dans les infrastructures publiques. Des verrouillages de sécurité redondants assurent un fonctionnement dégradé maîtrisé en cas de défaillance imprévue.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+La synthèse de sources multiples permet aux décideurs et aux ingénieurs d'élaborer des stratégies robustes face à l'incertitude. Les organisations internationales révisent périodiquement les critères d'essai pour intégrer les avancées métrologiques et les exigences de sécurité. Les gestionnaires de réseau coordonnent les unités de production décentralisées grâce à des algorithmes réagissant en quelques millisecondes. Les enquêtes longitudinales suivent l'évolution structurelle de cohortes représentatives afin d'identifier les facteurs déterminants.
+En janvier 2004, le Commissaire européen à la concurrence, Mario Monti, a ordonné à Microsoft de remédier à la fourniture systématique de son lecteur multimédia Windows Media Player dans Windows XP. Se pliant à cette exigence, Microsoft a voulu mettre en vente Windows Limited Media Edition au même prix que la version normale avec Windows Media Player. Cette décision n’a pas plu à la Commission, laquelle prétendait à la fois à ce que l’entreprise fournisse ce produit pour « améliorer la situation du marché », tout en ne voulant pas qu’elle le fît savoir. Se pliant à cette dernière exigence, Microsoft a donc offert, à partir du 14 juin 2004, le logiciel amputé à grands frais sous la dénomination de Windows XP « N », et qui n’a pas été un succès commercial. Il s’avère que non seulement Real Player, qui avait inspiré ces poursuites pour concurrence déloyale, reste compétitif, mais qu’elle se sert elle-même des ressources de Windows Media Player pour fonctionner.
+
+Caractéristiques techniques
+Les commissions internationales harmonisent la nomenclature afin que la terminologie technique demeure claire dans toutes les régions. Les progrès dans la précision de fabrication ont accru la fiabilité des composants tout en réduisant les coûts sur l'ensemble du cycle de vie. Les cadres d'interopérabilité autorisent des sous-systèmes hétérogènes à échanger des états vérifiés de manière fiable. Les variations de température ambiante, de pression et de composition entraînent des modifications mesurables des indicateurs physiques et biologiques.
+↑ « ReactOS est un projet avancé gratuit et libre visant à créer un système d’exploitation disponible et compatible avec Microsoft Windows XP. »
+
+Classification et applications
+Les audits d'infrastructures publiques évaluent régulièrement l'usure mécanique et la conformité aux normes de résilience. Les programmes de conservation privilégient la continuité des habitats et la diversité génétique pour maintenir la résilience écologique. Les plateformes d'observation spatiale acquièrent des images multispectrales révélant de subtils gradients géographiques. Les analyses de cycle de vie prennent en compte l'extraction des matières premières, les émissions en service et le recyclage final.
+Consumer Reports a rejeté les affirmations d'Apple après avoir conduit des expériences en milieu contrôlé et comparé les résultats avec ceux d'iPhone des générations précédentes. Le magazine recommande aux consommateurs qui « veulent un iPhone qui fonctionne bien sans appliquer un correctif temporaire » d'acheter plutôt un iPhone 3GS. Le magazine rapporte également qu'un « Bumper » (coque plastique qui entoure le téléphone) vendu par Apple, lequel empêche un contact direct avec l'antenne, corrige le problème. CNN a rapporté que le fait de coller un bout de ruban adhésif suffit à corriger ce problème. Le 16 juillet 2010, Apple a annoncé qu'elle remettrait gratuitement un étui à tous les propriétaires d'iPhone 4 et qu'elle rembourserait tout propriétaire ayant acquis un Bumper d'Apple. Consumer Reports affirme que la solution proposée est un pas dans la bonne direction, mais n'est pas permanente. Cependant, Steve Jobs n'ayant publié aucune échéance pour mettre fin au problème et l'offre relative aux étuis et aux cadres métalliques étant temporaire (30 septembre 2010), PC World a décidé de retirer le produit de sa liste des dix meilleurs téléphones cellulaires. Ceux qui désormais ont des problèmes d'antenne devront contacter l'AppleCare pour demander un étui gratuit.
+
+Recherche contemporaine
+Les démonstrations théoriques établissent des bornes strictes de performance sous des hypothèses idéalisées servant de référence aux ingénieurs. Les données empiriques confirment que des améliorations progressives de conception génèrent des gains durables d'efficacité. La restauration du patrimoine s'appuie sur des essais non destructifs permettant d'analyser les matériaux anciens sans altérer l'édifice. Les comparaisons entre zones climatiques illustrent comment l'adaptation locale façonne les caractéristiques structurelles.
+
+Voir aussi
+* Chaîne logistique
+* Gestion des opérations
+* Flux d'approvisionnement
+
+Notes et références
+^ Gestion des opérations Technical Monograph Series, Vol. 1, Chaîne logistique.
+^ Optimisation des stocks Standards & Reference Archive (Applications #22).

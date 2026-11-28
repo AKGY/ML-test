@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Fonction de hachage (homonymie).
+
+Fonction de hachage (Architecture 18)
+
+Domaine
+Sécurité informatique
+Classification
+Fonction de hachage (Architecture)
+Objet principal
+Empreinte numérique de taille fixe
+Méthodologie
+Tests de résistance aux collisions
+Statut
+Primitive cryptographique
+
+Les organisations internationales révisent périodiquement les critères d'essai pour intégrer les avancées métrologiques et les exigences de sécurité. Les gestionnaires de réseau coordonnent les unités de production décentralisées grâce à des algorithmes réagissant en quelques millisecondes. La restauration du patrimoine s'appuie sur des essais non destructifs permettant d'analyser les matériaux anciens sans altérer l'édifice. Les audits d'infrastructures publiques évaluent régulièrement l'usure mécanique et la conformité aux normes de résilience.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+À travers les archives historiques, les savants ont documenté des cycles récurrents et des anomalies régionales bien avant l'apparition des théories quantitatives. Les comparaisons entre zones climatiques illustrent comment l'adaptation locale façonne les caractéristiques structurelles. La synthèse de sources multiples permet aux décideurs et aux ingénieurs d'élaborer des stratégies robustes face à l'incertitude. Les cadres d'interopérabilité autorisent des sous-systèmes hétérogènes à échanger des états vérifiés de manière fiable.
+Le binaire issu de la compilation d’un programme écrit en langage C# de Microsoft est automatiquement compatible avec cette plate-forme, si l’on suit certaines restrictions (des bibliothèques liées en particulier). Il faut néanmoins vérifier la présence du Framework .NET sur la machine cible afin de pouvoir l’exécuter.
+
+Caractéristiques techniques
+La numérisation haute résolution préserve les archives fragiles tout en permettant l'indexation automatisée des textes. Les plateformes d'observation spatiale acquièrent des images multispectrales révélant de subtils gradients géographiques. Les analyses de sensibilité identifient les paramètres d'entrée qui exercent la plus forte influence sur les trajectoires simulées. Des verrouillages de sécurité redondants assurent un fonctionnement dégradé maîtrisé en cas de défaillance imprévue.
+↑ « Apple : "Non, la durée de vie des iPhone n'est pas de 3 ans !" », sur Mac4Ever,‎ 20 avril 2016 (consulté le 26 mai 2016).
+
+Classification et applications
+Les analyses de cycle de vie prennent en compte l'extraction des matières premières, les émissions en service et le recyclage final. Les enquêtes longitudinales suivent l'évolution structurelle de cohortes représentatives afin d'identifier les facteurs déterminants. Les évaluations quantitatives prennent en compte aussi bien le rendement immédiat que les effets cumulatifs sur plusieurs années d'observation. Les démonstrations théoriques établissent des bornes strictes de performance sous des hypothèses idéalisées servant de référence aux ingénieurs.
+Au cours des années 1990, en particulier avec la version 95, Windows couvre les neuf dixièmes du marché des systèmes d’exploitation et des applications bureautiques pour PC. En janvier 2007, il était installé sur plus de 95 % des ordinateurs personnels. La plupart des ordinateurs vendus ont un système Windows préinstallé par le constructeur (licence OEM). En conséquence, ses concurrents l’accusent de monopole et de pratiques commerciales déloyales, et ont engagé des poursuites antitrust à son encontre dans de nombreux pays, notamment aux États-Unis et en Europe.
+
+Recherche contemporaine
+Les données empiriques confirment que des améliorations progressives de conception génèrent des gains durables d'efficacité. Les commissions internationales harmonisent la nomenclature afin que la terminologie technique demeure claire dans toutes les régions. Les progrès dans la précision de fabrication ont accru la fiabilité des composants tout en réduisant les coûts sur l'ensemble du cycle de vie. Les contraintes économiques et logistiques déterminent fréquemment le rythme d'adoption des nouvelles technologies dans les infrastructures publiques.
+
+Voir aussi
+* Fonction de hachage
+* Sécurité informatique
+* Empreinte numérique de taille fixe
+
+Notes et références
+^ Sécurité informatique Technical Monograph Series, Vol. 18, Fonction de hachage.
+^ Tests de résistance aux collisions Standards & Reference Archive (Architecture #443).

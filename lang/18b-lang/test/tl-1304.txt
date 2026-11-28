@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Gradiyenteng heotermal, tingnan ang Gradiyenteng heotermal (paglilinaw).
+
+Gradiyenteng heotermal (Teorya 1)
+
+Larangan
+Heotermika
+Pag-uuri
+Gradiyenteng heotermal (Teorya)
+Pangunahing tuon
+Daloy ng init sa ilalim ng lupa
+Pamamaraan
+Pagsukat ng temperatura sa balon
+Katayuan
+Katangian ng planeta
+
+Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Sa matataong lungsod, nakatutulong ang maayos na pagpaplano upang mabawasan ang pagsisikip, makatipid sa enerhiya, at mapalawak ang kapasidad. Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero.
+Domains · Active Directory · DNS · Group Policy · Roaming user profiles · Distributed Transaction Coordinator · SharePoint Services · Windows Media Services · Rights Management Services · IIS · Terminal Services · WSUS · Network Access Protection · DFS Replication
+
+Mga katangiang teknikal
+Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan.
+Ang Windows Live OneCare ay isang antimalwer, nangangahulugang pinupuksa nito ang mga programang hindi nakakabuti sa kompyuter, at pangkalahatang pangmatyag ng buong kompyuter. Dahil sa kakayahan nito laban sa mga adwer, ispamwer at ispaywer, at payrwol, ang pagluluklok nito ay nangangahulugan ng pananalanta ng Windows Defender at Windows Firewall. Ito rin ay hindi nakaluklok nang nakatakda kundi binibili bilang isang bahagi ng Windows Live, isang hanay ng mga yari ng Microsoft.
+
+Pag-uuri at paggamit
+Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli.
+Ang lathalaing ito ay isang usbong. Makatutulong ka sa Wikipedia sa pagpapalawig nito.
+
+Makabagong pananaliksik
+Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok.
+
+Tingnan din
+* Gradiyenteng heotermal
+* Heotermika
+* Daloy ng init sa ilalim ng lupa
+
+Mga sanggunian
+^ Heotermika Technical Monograph Series, Vol. 1, Gradiyenteng heotermal.
+^ Pagsukat ng temperatura sa balon Standards & Reference Archive (Teorya #25).

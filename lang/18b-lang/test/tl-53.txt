@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Sistema ng suspensyon, tingnan ang Sistema ng suspensyon (paglilinaw).
+
+Sistema ng suspensyon (Proseso 10)
+
+Larangan
+Inhenyeriya ng sasakyan
+Pag-uuri
+Sistema ng suspensyon (Proseso)
+Pangunahing tuon
+Katatagan at ginhawa sa biyahe
+Pamamaraan
+Galaw ng bukal at damper
+Katayuan
+Bahagi ng tsasis
+
+Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo.
+Backup and Restore Center · Calculator · Calendar · Character Map · Cmd.exe · Contacts · Control Panel (Mga bahagi) · Device Manager · Disk Cleanup · Disk Defragmenter · DVD Maker · Event Viewer · Fax and Scan · Internet Explorer (Mga katangian) · Mail · Magnifier · Management Console · Media Center · Meeting Space · Mobile Device Center · Mobility Center · Movie Maker · Narrator · Notepad · Paint · Photo Gallery · PowerShell · Private Character Editor · Problem Reports and Solutions · Remote Assistance · Sidebar · Snipping Tool · Sound Recorder · Sysprep · System Configuration · System File Checker · System Restore · Sistemang Unix · Windows Installer · Windows Media Player · Windows Speech Recognition · Task Manager · Windows Update · WordPad · WinSAT
+
+Mga katangiang teknikal
+Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Sa matataong lungsod, nakatutulong ang maayos na pagpaplano upang mabawasan ang pagsisikip, makatipid sa enerhiya, at mapalawak ang kapasidad.
+↑ "Listing of available Windows 10 language packs". Msdn.microsoft.com. http://msdn.microsoft.com/goglobal/ee461121#AvailableLanguagePacks. Hinango noong january 5, 2015.
+
+Pag-uuri at paggamit
+Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura.
+UAC · BitLocker · Defender · DEP · Protected Media Path · Mandatory Integrity Control · UIPI · Windows Firewall · Security Center
+
+Makabagong pananaliksik
+Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya.
+
+Tingnan din
+* Sistema ng suspensyon
+* Inhenyeriya ng sasakyan
+* Katatagan at ginhawa sa biyahe
+
+Mga sanggunian
+^ Inhenyeriya ng sasakyan Technical Monograph Series, Vol. 10, Sistema ng suspensyon.
+^ Galaw ng bukal at damper Standards & Reference Archive (Proseso #244).

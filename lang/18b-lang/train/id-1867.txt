@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Kompilator, lihat Kompilator (disambiguasi).
+
+Kompilator (Evaluasi 5)
+
+Bidang
+Rekayasa perangkat lunak
+Klasifikasi
+Kompilator (Evaluasi)
+Fokus utama
+Penerjemahan kode sumber
+Metodologi
+Optimasi pohon sintaksis
+Status
+Perangkat lunak sistem
+
+Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat. Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah. Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi.
+Pengguna yang telah memiliki akun dianjurkan untuk masuk log terlebih dahulu, sedangkan yang belum memiliki akun dianjurkan untuk mendaftar dan berinteraksi di artikel-artikel lainnya terlebih dulu atau ber-eksperimen lewat bak pasir.
+
+Karakteristik teknis
+Dalam literatur ilmiah modern, kajian sistematis mengenai kompilator bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam. Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis. Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya.
+Halaman ini tidak dapat disunting oleh pengguna anonim atau pengguna yang baru bergabung untuk jangka waktu yang tidak ditentukan.
+
+Klasifikasi dan penerapan
+Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu. Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi. Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan. Penerapan praktis memerlukan perhatian cermat terhadap pelepasan panas, kelelahan material, serta jadwal pemeliharaan berkala.
+Pohon apel harus diserbukkan silang untuk berbuah. Pada setiap musim berbunga, petani apel menyediakan polinator untuk mengangkut serbuk sari, seperti lebah madu. Lebah Orchard Mason turut digunakan sebagai polinator tambahan dalam perkebunan apel komersial. Adakalanya, ratu tawon kumbang hadir dalam perkebunan, namun tidak mengangkut jumlah yang cukup untuk menjadi polinator yang penting.
+
+Penelitian modern
+Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya.
+
+Lihat pula
+* Kompilator
+* Rekayasa perangkat lunak
+* Penerjemahan kode sumber
+
+Referensi
+^ Rekayasa perangkat lunak Technical Monograph Series, Vol. 5, Kompilator.
+^ Optimasi pohon sintaksis Standards & Reference Archive (Evaluasi #117).

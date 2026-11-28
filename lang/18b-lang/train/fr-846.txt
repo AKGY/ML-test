@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Compilateur (homonymie).
+
+Compilateur (Théorie 17)
+
+Domaine
+Génie logiciel
+Classification
+Compilateur (Théorie)
+Objet principal
+Traduction de code source
+Méthodologie
+Optimisation syntaxique
+Statut
+Outil système
+
+Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens.
+La branche NT (Nouvelle Technologie), est une famille de systèmes d’exploitation redéveloppée à partir de zéro, bien qu’elle soit une évolution de l’API de Windows souvent appelée Win32. Windows NT est né du divorce de Microsoft et d’IBM sur le développement du système d’exploitation OS/2. Windows NT a été développé pour concurrencer les systèmes utilisés en entreprise.
+
+Caractéristiques techniques
+Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques.
+Le téléphone est vendu exclusivement par AT&T aux États-Unis, T-Mobile en Allemagne et O2 au Royaume-Uni. Environ 10 000 exemplaires du mobile se sont vendus la première journée dans chacun de ces deux derniers pays. En France, quatrième pays à recevoir l’iPhone, Orange est le distributeur exclusif à partir du 28 novembre 2007.
+
+Classification et applications
+Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures.
+En juin 2012, les ventes d'iPhone depuis 2007 se montent à 250 millions d'exemplaires,.
+
+Recherche contemporaine
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique.
+
+Voir aussi
+* Compilateur
+* Génie logiciel
+* Traduction de code source
+
+Notes et références
+^ Génie logiciel Technical Monograph Series, Vol. 17, Compilateur.
+^ Optimisation syntaxique Standards & Reference Archive (Théorie #417).

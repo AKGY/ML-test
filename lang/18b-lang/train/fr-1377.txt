@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Hydrologie (homonymie).
+
+Hydrologie (Mécanismes 15)
+
+Domaine
+Sciences de la Terre
+Classification
+Hydrologie (Mécanismes)
+Objet principal
+Cycle de l'eau douce
+Méthodologie
+Modélisation des bassins
+Statut
+Science environnementale
+
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux.
+Le noyau serait inspiré de VAX VMS et d’Unix et apporte des concepts nouveaux, comme la notion d’objet permettant une utilisation uniforme. Conçu à l’origine pour les processeurs de famille x86 (à partir de l’Intel 80386), MIPS, DEC Alpha et PowerPC. Il n’existait pour ces processeurs que des versions 32 bits, bien que certains soient en 64 bits. Aujourd’hui, les familles x86, x86-64 et Itanium sont supportées, en 64 bits pour les deux dernières. L’arrêt successif du support des différents processeurs est dû à des raisons économiques.
+
+Caractéristiques techniques
+Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond.
+le visionnage de photos, dont on change la taille ou l’orientation d’un seul geste de deux doigts ;
+
+Classification et applications
+L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité.
+Système d’exploitation multi-tâche (depuis iOS 4 et ne concerne que les iPhone 3GS et postérieurs).
+
+Recherche contemporaine
+Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Dans la littérature scientifique contemporaine, l'étude approfondie de hydrologie repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes.
+
+Voir aussi
+* Hydrologie
+* Sciences de la Terre
+* Cycle de l'eau douce
+
+Notes et références
+^ Sciences de la Terre Technical Monograph Series, Vol. 15, Hydrologie.
+^ Modélisation des bassins Standards & Reference Archive (Mécanismes #355).

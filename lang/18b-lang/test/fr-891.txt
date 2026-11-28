@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Pompage-turbinage (homonymie).
+
+Pompage-turbinage (Mesures 2)
+
+Domaine
+Génie électrique
+Classification
+Pompage-turbinage (Mesures)
+Objet principal
+Équilibrage gravitationnel
+Méthodologie
+Turbines réversibles
+Statut
+Stockage d'énergie
+
+Les cadres d'interopérabilité autorisent des sous-systèmes hétérogènes à échanger des états vérifiés de manière fiable. Les progrès dans la précision de fabrication ont accru la fiabilité des composants tout en réduisant les coûts sur l'ensemble du cycle de vie. La restauration du patrimoine s'appuie sur des essais non destructifs permettant d'analyser les matériaux anciens sans altérer l'édifice. Les revues scientifiques diffusent des jeux de données ouverts accompagnés de codes d'analyse pour garantir la reproductibilité des résultats.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Dans les corridors urbains denses, une planification intégrée réduit la congestion, limite la consommation d'énergie et augmente la capacité du réseau. Les analyses de sensibilité identifient les paramètres d'entrée qui exercent la plus forte influence sur les trajectoires simulées. L'examen détaillé de pompage-turbinage met en évidence des relations complexes entre les propriétés locales et la dynamique globale du système. Les procédures diagnostiques associent l'imagerie non invasive à l'inférence statistique pour distinguer les variations normales des anomalies.
+Certains considèrent que sa position dominante sur le marché des particuliers est due à la volonté présumée de Microsoft de rendre ses systèmes d’exploitation incompatibles avec les autres, notamment en ne respectant que très peu les normes permettant l’interopérabilité entre programmes, et au fait qu’il est le plus souvent fourni avec les ordinateurs à l’achat. Le quasi-monopole de Microsoft dans le domaine des systèmes d’exploitation pour PC encourage les développeurs d’applications à offrir leur logiciel pour la plate-forme Windows, car c’est le moyen le plus sûr de toucher de nombreux clients, ce qui est pour eux une source importante d’économie dans leur développement et leur commercialisation. Microsoft leur rend donc le service de standardiser leur marché, mieux que ne pourrait le faire une autorité réglementaire, toujours moins bien informée. L’avantage est réciproque, puisque cela rend Microsoft Windows plus intéressant pour leurs clients. Une autre caractéristique des systèmes d’exploitation est que les programmes qui fonctionnent avec l’un ne fonctionnent pas forcément avec l’autre. Ainsi, alors que Microsoft s’arrange pour que les anciens programmes fonctionnent avec ses nouveaux systèmes Windows, une personne qui désire quitter Windows doit renouveler ses logiciels. En outre, il est difficile pour un programmeur de porter son programme fait pour Windows vers un autre système d’exploitation.
+
+Caractéristiques techniques
+Les évaluations quantitatives prennent en compte aussi bien le rendement immédiat que les effets cumulatifs sur plusieurs années d'observation. Les plateformes d'observation spatiale acquièrent des images multispectrales révélant de subtils gradients géographiques. La synthèse de sources multiples permet aux décideurs et aux ingénieurs d'élaborer des stratégies robustes face à l'incertitude. Les données empiriques confirment que des améliorations progressives de conception génèrent des gains durables d'efficacité.
+↑ (en) Jason Chen, « iPhone 4 Loses Reception When Holding it By Antenna Band? », Gizmodo,‎ 24 juin 2010 (consulté le 24 juin 2010)
+
+Classification et applications
+Les analyses de cycle de vie prennent en compte l'extraction des matières premières, les émissions en service et le recyclage final. Les commissions internationales harmonisent la nomenclature afin que la terminologie technique demeure claire dans toutes les régions. Les contraintes économiques et logistiques déterminent fréquemment le rythme d'adoption des nouvelles technologies dans les infrastructures publiques. Les programmes de conservation privilégient la continuité des habitats et la diversité génétique pour maintenir la résilience écologique.
+La version RTM est sorti le 15 août 2012 La version commerciale est disponible depuis le 26 octobre 2012.
+
+Recherche contemporaine
+Les variations de température ambiante, de pression et de composition entraînent des modifications mesurables des indicateurs physiques et biologiques. Les enquêtes longitudinales suivent l'évolution structurelle de cohortes représentatives afin d'identifier les facteurs déterminants. Les organisations internationales révisent périodiquement les critères d'essai pour intégrer les avancées métrologiques et les exigences de sécurité. La numérisation haute résolution préserve les archives fragiles tout en permettant l'indexation automatisée des textes.
+
+Voir aussi
+* Pompage-turbinage
+* Génie électrique
+* Équilibrage gravitationnel
+
+Notes et références
+^ Génie électrique Technical Monograph Series, Vol. 2, Pompage-turbinage.
+^ Turbines réversibles Standards & Reference Archive (Mesures #40).

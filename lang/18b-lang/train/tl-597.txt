@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Potosintesis, tingnan ang Potosintesis (paglilinaw).
+
+Potosintesis (Proseso 12)
+
+Larangan
+Pisyolohiya ng halaman
+Pag-uuri
+Potosintesis (Proseso)
+Pangunahing tuon
+Pagbabago ng enerhiya ng liwanag
+Pamamaraan
+Prosesong biokimikal
+Katayuan
+Pangunahing proseso
+
+Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira.
+Noong panahong iyon, si Dave Cutler ay isa rating pinunong arkitekto ng kakatigil lamang na proyektong PRISM, isang proyekto alang-alang sa pagpapabuti ng arkitekturang RISC ng Digital Electronics Corporation at Mica, ang paunang bansag sa kaparaanang pampamamalakad ng naturang arkitekturang pangkompyuter. At noong itinapos ng DEC ang proyekto, agad na kinuha ng Microsoft si Dave Cutler upang gawin ang kaparaanang pampamamalakad. Marami ang naghinalang dinala ni Cutler at ng kanyang kawanian ang ilang bahagi ng kodigo alang-alang sa Mica kaya naman binantaang sakdalin ng DEC ang Microsoft kundi nila itutuloy ang pagtaguyod ng Windows NT alang-alang sa DEC Alpha. Bagaman dito, sabay ding inalis ng Microsoft at Compaq, ang bahay-kalakal na bumili ng DEC noong bumagsak ito, ang pagtaguyod sa isa at isa noong Agosto 1999.
+
+Mga katangiang teknikal
+Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan.
+50 ulit na higit na maaasahan ang Windows 2000 Professional kaysa sa Windows 98, at 17 ulit na higit na maaasahan kaysa sa Windows NT Workstation 4.0.
+
+Pag-uuri at paggamit
+Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon.
+Kahon ng Windows 1.0; pansining hindi pa ito nabubuksan, at nakasulat sa kahong isa itong kapaligirang pampamamalakad
+
+Makabagong pananaliksik
+Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon.
+
+Tingnan din
+* Potosintesis
+* Pisyolohiya ng halaman
+* Pagbabago ng enerhiya ng liwanag
+
+Mga sanggunian
+^ Pisyolohiya ng halaman Technical Monograph Series, Vol. 12, Potosintesis.
+^ Prosesong biokimikal Standards & Reference Archive (Proseso #278).

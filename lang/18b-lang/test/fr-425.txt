@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Typographie (homonymie).
+
+Typographie (Contrôle 2)
+
+Domaine
+Design graphique
+Classification
+Typographie (Contrôle)
+Objet principal
+Lisibilité et mise en page
+Méthodologie
+Métriques de crénage optique
+Statut
+Communication visuelle
+
+Les évaluations quantitatives prennent en compte aussi bien le rendement immédiat que les effets cumulatifs sur plusieurs années d'observation. La validation expérimentale exige d'isoler les variables confondantes au moyen d'essais contrôlés et d'instruments étalonnés. Les audits d'infrastructures publiques évaluent régulièrement l'usure mécanique et la conformité aux normes de résilience. Les commissions internationales harmonisent la nomenclature afin que la terminologie technique demeure claire dans toutes les régions.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les revues scientifiques diffusent des jeux de données ouverts accompagnés de codes d'analyse pour garantir la reproductibilité des résultats. Les progrès dans la précision de fabrication ont accru la fiabilité des composants tout en réduisant les coûts sur l'ensemble du cycle de vie. Les démonstrations théoriques établissent des bornes strictes de performance sous des hypothèses idéalisées servant de référence aux ingénieurs. La synthèse de sources multiples permet aux décideurs et aux ingénieurs d'élaborer des stratégies robustes face à l'incertitude.
+À la suite de la sortie de l'iPhone 5s, un groupe de hackers allemands appelé le Chaos Computer Club a annoncé le 21 septembre 2013, qu'il avaient contourné le nouveau capteur d'empreintes digitales (Touch ID) de l'iPhone en utilisant « des moyens de la vie de tous les jours »,.
+
+Caractéristiques techniques
+Des verrouillages de sécurité redondants assurent un fonctionnement dégradé maîtrisé en cas de défaillance imprévue. Les organisations internationales révisent périodiquement les critères d'essai pour intégrer les avancées métrologiques et les exigences de sécurité. Les plateformes d'observation spatiale acquièrent des images multispectrales révélant de subtils gradients géographiques. Les données empiriques confirment que des améliorations progressives de conception génèrent des gains durables d'efficacité.
+En janvier 2004, le Commissaire européen à la concurrence, Mario Monti, a ordonné à Microsoft de remédier à la fourniture systématique de son lecteur multimédia Windows Media Player dans Windows XP. Se pliant à cette exigence, Microsoft a voulu mettre en vente Windows Limited Media Edition au même prix que la version normale avec Windows Media Player. Cette décision n’a pas plu à la Commission, laquelle prétendait à la fois à ce que l’entreprise fournisse ce produit pour « améliorer la situation du marché », tout en ne voulant pas qu’elle le fît savoir. Se pliant à cette dernière exigence, Microsoft a donc offert, à partir du 14 juin 2004, le logiciel amputé à grands frais sous la dénomination de Windows XP « N », et qui n’a pas été un succès commercial. Il s’avère que non seulement Real Player, qui avait inspiré ces poursuites pour concurrence déloyale, reste compétitif, mais qu’elle se sert elle-même des ressources de Windows Media Player pour fonctionner.
+
+Classification et applications
+Les cadres d'interopérabilité autorisent des sous-systèmes hétérogènes à échanger des états vérifiés de manière fiable. Les programmes de conservation privilégient la continuité des habitats et la diversité génétique pour maintenir la résilience écologique. Dans les corridors urbains denses, une planification intégrée réduit la congestion, limite la consommation d'énergie et augmente la capacité du réseau. La restauration du patrimoine s'appuie sur des essais non destructifs permettant d'analyser les matériaux anciens sans altérer l'édifice.
+↑ a et b Apple lance un iPhone 5c moins cher... tout en préservant ses marges, L'Express, 18 mars 2014
+
+Recherche contemporaine
+Les procédures diagnostiques associent l'imagerie non invasive à l'inférence statistique pour distinguer les variations normales des anomalies. Les gestionnaires de réseau coordonnent les unités de production décentralisées grâce à des algorithmes réagissant en quelques millisecondes. Les analyses de sensibilité identifient les paramètres d'entrée qui exercent la plus forte influence sur les trajectoires simulées. L'examen détaillé de typographie met en évidence des relations complexes entre les propriétés locales et la dynamique globale du système.
+
+Voir aussi
+* Typographie
+* Design graphique
+* Lisibilité et mise en page
+
+Notes et références
+^ Design graphique Technical Monograph Series, Vol. 2, Typographie.
+^ Métriques de crénage optique Standards & Reference Archive (Contrôle #49).

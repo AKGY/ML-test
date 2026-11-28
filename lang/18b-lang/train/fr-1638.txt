@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Cartographie (homonymie).
+
+Cartographie (Normes 6)
+
+Domaine
+Géomatique
+Classification
+Cartographie (Normes)
+Objet principal
+Projection spatiale
+Méthodologie
+Levés géodésiques
+Statut
+Discipline appliquée
+
+Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Dans la littérature scientifique contemporaine, l'étude approfondie de cartographie repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux.
+Le 7 juin 2010, Apple annonce que 225 000 applications sont disponibles sur l’App Store. Chaque semaine, 15 000 applications sont soumises et 95 % sont acceptées. Depuis le lancement de l’App Store, 1 milliard de dollars ont alors (juin 2010) été reversé aux développeurs.
+
+Caractéristiques techniques
+Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul.
+À cause du noyau NT trop jeune et de l'utilisation importante de programmes tournant sous MS-DOS, Microsoft décida d’éditer un système d’exploitation à destination du grand public, qui reprendrait certains avantages de Windows NT tout en restant compatible avec les versions antérieures de Windows et MS-DOS.
+
+Classification et applications
+Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques.
+Inspirées d'interfaces comme l'Alto de Xerox, puis du Lisa et du Macintosh d'Apple, les premières versions de Windows, en 16 bits, s'appuyaient sur l'OS existant : MS-DOS. Celui-ci ayant été conçu monotâche, on y lançait Windows comme un simple programme, qui incorporait dès lors quelques-unes de ses fonctions (comme le tracking de la souris au système). La limitation intrinsèque propre au monotâche, ainsi que le côté marginal de Windows 1 (dont les fenêtres ne faisaient que partager l'écran sans superpositions), puis Windows 2 (permettant les superpositions, mais de faible performances) n'inquiétèrent pas alors le rival Apple, plus préoccupé de la stratégie d'IBM.
+
+Recherche contemporaine
+Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives.
+
+Voir aussi
+* Cartographie
+* Géomatique
+* Projection spatiale
+
+Notes et références
+^ Géomatique Technical Monograph Series, Vol. 6, Cartographie.
+^ Levés géodésiques Standards & Reference Archive (Normes #145).

@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Polinasyon, tingnan ang Polinasyon (paglilinaw).
+
+Polinasyon (Sukatan 1)
+
+Larangan
+Ekolohiyang ebolusyonaryo
+Pag-uuri
+Polinasyon (Sukatan)
+Pangunahing tuon
+Paglilipat ng polen ng halaman
+Pamamaraan
+Pagsubaybay sa mga tagadala
+Katayuan
+Ugnayang pangkalikasan
+
+Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan.
+Noong panahong iyon, si Dave Cutler ay isa rating pinunong arkitekto ng kakatigil lamang na proyektong PRISM, isang proyekto alang-alang sa pagpapabuti ng arkitekturang RISC ng Digital Electronics Corporation at Mica, ang paunang bansag sa kaparaanang pampamamalakad ng naturang arkitekturang pangkompyuter. At noong itinapos ng DEC ang proyekto, agad na kinuha ng Microsoft si Dave Cutler upang gawin ang kaparaanang pampamamalakad. Marami ang naghinalang dinala ni Cutler at ng kanyang kawanian ang ilang bahagi ng kodigo alang-alang sa Mica kaya naman binantaang sakdalin ng DEC ang Microsoft kundi nila itutuloy ang pagtaguyod ng Windows NT alang-alang sa DEC Alpha. Bagaman dito, sabay ding inalis ng Microsoft at Compaq, ang bahay-kalakal na bumili ng DEC noong bumagsak ito, ang pagtaguyod sa isa at isa noong Agosto 1999.
+
+Mga katangiang teknikal
+Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa polinasyon ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento.
+Isa sa mga pag-aangkin ng Microsoft na ang kanilang Windows ay higit na ligtas ay higit na ligtas daw ang Windows XP kaysa sa Linux, at ginagawang 15 ulit na higit na ligtas ang pagkakaroon ng SP2 sa Windows XP ang OS.
+
+Pag-uuri at paggamit
+Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse.
+At sinabi ni Bill Gates na ang kaligtasang ito ng Windows ay dulot ng mga mararaming mananadtad at manunulat ng mga birus, at ang Windows ay higit na magiging ligtas kung higit na marami pang mga mamimili ang magluluklok ng mga pagsasaayos.
+
+Makabagong pananaliksik
+Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+
+Tingnan din
+* Polinasyon
+* Ekolohiyang ebolusyonaryo
+* Paglilipat ng polen ng halaman
+
+Mga sanggunian
+^ Ekolohiyang ebolusyonaryo Technical Monograph Series, Vol. 1, Polinasyon.
+^ Pagsubaybay sa mga tagadala Standards & Reference Archive (Sukatan #23).

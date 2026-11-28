@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Estwaryo, tingnan ang Estwaryo (paglilinaw).
+
+Estwaryo (Proseso 3)
+
+Larangan
+Heograpiyang baybayin
+Pag-uuri
+Estwaryo (Proseso)
+Pangunahing tuon
+Paghahalo ng tubig-tabang at alat
+Pamamaraan
+Pagsusuri ng latak
+Katayuan
+Sona ng paglipat
+
+Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad.
+Ang taong 2001 ang naging pinakamabuting taon sa Windows. Sa Oktubre 25 ng taong ito, inilabas ng Microsoft ang pinakamabiling kaparaanang pampamamalakad sa kasaysayan, ang Windows XP. At maging ngayon, nananatili pa rin itong pinakamatagumpay sa pamilihan bagaman dalawang taon na mula nang inilabas ang higit na bago nitong bersyon, ang Windows Vista. Nagpapakita rin ng panibagong disenyo ang OS, at inilakip na MSN Messenger.
+
+Mga katangiang teknikal
+Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik.
+Noong Nobyembre 5, 2007 naman, naglabas ang Microsoft ng isang OS na pantagalingkod, ngunit sa pagkakataong ito, ito ay alang-alang naman sa mga tahanan hindi sa mga tanggapan, ito ang Windows Home Server, ang pinakaunang Windows na pantagalingkod na ginawa alang-alang sa mga tahanan. Unang ipinakilala ito ng Microsoft sa Consumer Electronics Show noong Enero 8, 2007. Ilan sa mga itinatampok sa bagong OS ay ang kakayahan nitong gumawa ng mga bak-ap araw-araw ng mga kompyuter alang-alang sa madaliang pagbangon sakaling masira man, at, ayon sa Microsoft, ang pagkakaroon ng isang higit na nakapagitna at buong daan sa mga kompyuter at talaksan nitong nakaugnay sa kompyuter na mayroong Windows Home Server. Ayon din sa Microsoft, ito raw ang sagot sa panininop kung mayroong malaking katipunan ng mga retrato, musika at bidyo.
+
+Pag-uuri at paggamit
+Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya.
+Pakiragdag ang mga pamanahong pagkukulang upang maayos ang artikulo, at pakitanggal ang suleras na ito kapag tapos na ang pagsasapanahon.
+
+Makabagong pananaliksik
+Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa estwaryo ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal.
+
+Tingnan din
+* Estwaryo
+* Heograpiyang baybayin
+* Paghahalo ng tubig-tabang at alat
+
+Mga sanggunian
+^ Heograpiyang baybayin Technical Monograph Series, Vol. 3, Estwaryo.
+^ Pagsusuri ng latak Standards & Reference Archive (Proseso #65).

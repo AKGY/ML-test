@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Potosintesis, tingnan ang Potosintesis (paglilinaw).
+
+Potosintesis (Sintesis 10)
+
+Larangan
+Pisyolohiya ng halaman
+Pag-uuri
+Potosintesis (Sintesis)
+Pangunahing tuon
+Pagbabago ng enerhiya ng liwanag
+Pamamaraan
+Prosesong biokimikal
+Katayuan
+Pangunahing proseso
+
+Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento.
+Ang pinakaunang inilabas na kaparaanang pampamamalakad ng Microsoft ay ang Windows NT 3.1, na ginawa sa arkitekturang Windows NT, isang hanay pang-OS ng Microsoft alang-alang sa pamilihang pantanggapan, ay inilabas noong Hulyo 27, 1993, hindi lumaon nang maghiwalay ng landas ang Microsoft at IBM sa paggawa ng kanilang sari-sariling kaparaanang pampamamalakad.
+
+Mga katangiang teknikal
+Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal.
+Noong Agosto 24, 1995, ngunit ang kaunahang balak ay dapat Hulyo 11, inilabas ng Microsoft ang Windows 95, ang pinakamalaking hakbang sa pagbabago sa GUI ng Microsoft Windows simula nang inilabas ito, at ang pinakaunang ganap na pantahanang kaparaanang pampamamalakad na ginawa ng Microsoft; ang mga naunang OS ay naasa sa MS-DOS. Kasama sa mga malalaking pagbabago nito sa GUI ay isang ganap na hapag-gawaang hindi na alang-alang sa mga pinaliit na dungawan kundi alang-alang na sa paglalagay ng mga talaksan at iba pa, paggamit ng kanang bahagi ng maws, higit na pinadaling pakikipag-ugnayan sa Internet sa tulong ng mga nakaluklok nang pagtaguyod sa iba-ibang mga pang-Internet na protokol at isang gawaang-baras at Start Menu. Ngunit kailangang alalahaning ang wari ng isang taskbar ay hindi unang nagpakita sa Windows 95 kundi sa Windows 1.0; inalis lamang ito ng Microsoft sa mga sumunod na bersyon, at ibinalik sa Windows 95. Hindi katulad ng mga naunang OS sa Windows 95, likas na tumatakbo ang Windows 95 sa 32-bit; ngunit mayroon pa rin itong pagtaguyod alang-alang sa 16-bit, at kaya pa ring tumakbo rito. At maging kahit sa pinakabagong bersyon ng Microsoft Windows, na ang Windows Vista, ay ginagamit pa rin ang kaparang banghay ng GUI. Bagaman dito, ayon sa Micromart, nasasaloob pa rin sa Windows 95 ang mababang kaligtasan ng mga naunang bersyon ng Windows at MS-DOS. Isa rito ang mababang kaligtasan ng mga panagutang pantagagamit ng Windows 95, bagaman maaari nang magkaroon ng mga mararaming panagutan sa Windows 95, walang kahit ano mang dagdag na kaligtasan itong ibinibigay; pinapahintulutan nito ang pagkakaroon ng mga iba-ibang nais alang-alang sa bawat panagutan, ngunit pinapahintulutan din nitong pindutin ang "Cancel" sa pambungad, at makapagbigay ng malayang daan sa kahit sino mang taong may-hangad na gamitin ang kompyuter. Maging sa Windows 98 ay makikita pa rin ang suliraning ito.
+
+Pag-uuri at paggamit
+Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa potosintesis ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan.
+Isa sa mga pag-aangkin ng Microsoft na ang kanilang Windows ay higit na ligtas ay higit na ligtas daw ang Windows XP kaysa sa Linux, at ginagawang 15 ulit na higit na ligtas ang pagkakaroon ng SP2 sa Windows XP ang OS.
+
+Makabagong pananaliksik
+Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter.
+
+Tingnan din
+* Potosintesis
+* Pisyolohiya ng halaman
+* Pagbabago ng enerhiya ng liwanag
+
+Mga sanggunian
+^ Pisyolohiya ng halaman Technical Monograph Series, Vol. 10, Potosintesis.
+^ Prosesong biokimikal Standards & Reference Archive (Sintesis #228).

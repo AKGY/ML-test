@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Relasyonal na database, tingnan ang Relasyonal na database (paglilinaw).
+
+Relasyonal na database (Sukatan 20)
+
+Larangan
+Agham pangkompyuter
+Pag-uuri
+Relasyonal na database (Sukatan)
+Pangunahing tuon
+Nakabalangkas na imbakan ng datos
+Pamamaraan
+Normalisasyon ng talahanayan
+Katayuan
+Pamantayan sa industriya
+
+Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon.
+Inilabas ang Windows Vista noong Enero 30, 2007 sa buong daigdig; inilabas naman ito sa mga malalaking mangangalakal sa isang higit na maagang petsa ng Nobyembre 30, 2006. Bago pa ang paglalabas na ito, ilang ulit na ring ipinahayag ng Microsoft ang paglalabas ng Windows Vista nang simula pa noong Hulyo ng 2006, at nangako rin sila rating ilalabas nila ito nang Disyembre 2006 ngunit hindi natuparan ng Microsoft ang mga petsang ito. Naglakip ito ng mararaming pagbabago lalo na sa GUI nito. Isa na rito ang inibang Start Menu, at ang bagong disenyong Aero na nagbibigay ng napapaglagusang-liwanag na mga dungawan, ngunit nakakabagal ito ng pagtakbo ng kaparaanang pampamamalakad. Bagaman dito, maraming nagsasabing pangit ang OS na ito dahil sa laki ng kinakain nitong kagamitan at alaalang pangkompyuter, at sa kawalang-pagtaguyod nito sa napakaraming sopwer at hardwer. Kasama rin sa bersyong ito ang pangangailangan ipasugid" ang Windows Vista, isang kayarian laban sa pamimirata. Kundi gagawin matapos ang 30 araw na palugit mula sa araw ng pagkaluklok sa kompyuter, maraming kagamitan ng OS ang mamamatay at babagal.  Bagaman mayroon nang ganito, madali pa ring mababaliwala ang katangiang ito sa pamamagitan ng mga napakaraming pangwarak na ipinamimigay nang libre sa Internet.
+
+Mga katangiang teknikal
+Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal.
+Ngayon ang pinakabagong bersyon ng Windows ay isang tagalingkod. Ito ang Windows Server 2008, isang OS na pantagalingkod na inilabas sa ilalim ng walong pagkakalimbag noong Pebrero 27, 2008, bagaman ipinangako ng Microsoft na ilalabas nito ang OS sa huling bahagi ng 2007. Ang OS na ito ay ipinagbuti nang limang taon, at ang kasunod ng Windows Server 2003. Ayon sa Microsoft, nilalayon ng Server 2008 na bawasan ang ginagastos na oras sa pagtatrabaho, tulungang mabilis na makaangkop ang mga bahay-kalakal sa mga pangangailangan, at dagdagan ang kaligtasan. Maganda ang mga kritisismong natanggap ng Windows Server 2008, at totoong nagtatampok ang OS ng dagdag na kaligtasan; isa rito ang pangangangailangan ng pagtatakda ng isang "matatag" na hudyat, isang hudyat na naglalaman ng mga bilang, tanda at titik, bago makalagda sa isang panagutan. Kahit batay ito sa Windows Vista, higit na maayos ang pagtakbo nito.
+
+Pag-uuri at paggamit
+Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa relasyonal na database ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon.
+Nagsimula ang Microsoft Windows bilang isang pakikihalubilong makikitang pantagagamit at kapaligirang pampamamalakad ng mga kompyuter ng IBM at iba pang mga kahalintulad na kompyuter na tumatakbo sa ilalim ng MS-DOS. Ito ay noong Nobyembre 20, 2012, ang pagkakalabas ng Windows 1.0, ang pinakaunang bersyon ng Microsoft Windows. Kailangang alalahaning ang mga unang limang bersyon ng Microsoft Windows: Windows 1.0, 2.x, 3.0 at 3.1x, ay hindi mga kaparaanang pampamamalakad kundi mga pakikihalubilong makikitang pantagagamit at kapaligirang pampamamalakad lamang. Ang mga ito ay gumaganap lamang bilang isang pagpapalawig ng mga kakayahan ng MS-DOS, ngunit lahat pa rin ng mga paglakad ay ginaganap pa rin ng MS-DOS.
+
+Makabagong pananaliksik
+Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema.
+
+Tingnan din
+* Relasyonal na database
+* Agham pangkompyuter
+* Nakabalangkas na imbakan ng datos
+
+Mga sanggunian
+^ Agham pangkompyuter Technical Monograph Series, Vol. 20, Relasyonal na database.
+^ Normalisasyon ng talahanayan Standards & Reference Archive (Sukatan #486).

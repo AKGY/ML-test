@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Série harmonique (homonymie).
+
+Série harmonique (Principes 18)
+
+Domaine
+Acoustique
+Classification
+Série harmonique (Principes)
+Objet principal
+Rapports de fréquences
+Méthodologie
+Analyse spectrale de Fourier
+Statut
+Phénomène ondulatoire
+
+La numérisation haute résolution préserve les archives fragiles tout en permettant l'indexation automatisée des textes. Les démonstrations théoriques établissent des bornes strictes de performance sous des hypothèses idéalisées servant de référence aux ingénieurs. Les gestionnaires de réseau coordonnent les unités de production décentralisées grâce à des algorithmes réagissant en quelques millisecondes. La restauration du patrimoine s'appuie sur des essais non destructifs permettant d'analyser les matériaux anciens sans altérer l'édifice.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les cadres d'interopérabilité autorisent des sous-systèmes hétérogènes à échanger des états vérifiés de manière fiable. Dans les corridors urbains denses, une planification intégrée réduit la congestion, limite la consommation d'énergie et augmente la capacité du réseau. Des verrouillages de sécurité redondants assurent un fonctionnement dégradé maîtrisé en cas de défaillance imprévue. Les évaluations quantitatives prennent en compte aussi bien le rendement immédiat que les effets cumulatifs sur plusieurs années d'observation.
+↑ a et b (en) iPhone 4S gets torn down, reveals slightly bigger battery and Sony camera sensor - Blog GSMArena.com, 15 octobre 2011
+
+Caractéristiques techniques
+Les revues scientifiques diffusent des jeux de données ouverts accompagnés de codes d'analyse pour garantir la reproductibilité des résultats. Les plateformes d'observation spatiale acquièrent des images multispectrales révélant de subtils gradients géographiques. Les progrès dans la précision de fabrication ont accru la fiabilité des composants tout en réduisant les coûts sur l'ensemble du cycle de vie. La validation expérimentale exige d'isoler les variables confondantes au moyen d'essais contrôlés et d'instruments étalonnés.
+↑ Iphone4s.fr, publié le 4 octobre 2011. Date de sortie de l'iPhone 4S, consulté le 18 janvier 2012.
+
+Classification et applications
+L'examen détaillé de série harmonique met en évidence des relations complexes entre les propriétés locales et la dynamique globale du système. Les organisations internationales révisent périodiquement les critères d'essai pour intégrer les avancées métrologiques et les exigences de sécurité. Les procédures diagnostiques associent l'imagerie non invasive à l'inférence statistique pour distinguer les variations normales des anomalies. Les audits d'infrastructures publiques évaluent régulièrement l'usure mécanique et la conformité aux normes de résilience.
+Le 2 juillet 2010, plusieurs clients d'Apple et AT&T avaient l'intention de les poursuivre pour ce « défaut ». Un bureau d'avocats californiens a mis en ligne un site pour faciliter leur recrutement visant à entamer une telle poursuite,. Plus tard la même journée, Apple a émis un communiqué affirmant que ses ingénieurs avaient découvert la cause de la « chute dramatique dans les barres » : la formule utilisée pour calculer le nombre de barres à afficher était « fautive ». La société a promis de corriger ce problème et a publié une mise à jour logicielle quelques semaines plus tard. Cette « erreur » était présente depuis le lancement du premier iPhone. The New York Times a commenté cette situation : « l'incapacité à détecter ce problème, présent depuis longtemps, est incroyable ». Cet « antennagate » a entraîné le départ de Mark Papermaster (« senior vice president of Devices Hardware Engineering »), débauché un an auparavant d'IBM.
+
+Recherche contemporaine
+Les méthodes analytiques modernes combinent la télédétection satellitaire, les stations au sol et les bases de données historiques dans des modèles unifiés. Les analyses de cycle de vie prennent en compte l'extraction des matières premières, les émissions en service et le recyclage final. Les données empiriques confirment que des améliorations progressives de conception génèrent des gains durables d'efficacité. Les commissions internationales harmonisent la nomenclature afin que la terminologie technique demeure claire dans toutes les régions.
+
+Voir aussi
+* Série harmonique
+* Acoustique
+* Rapports de fréquences
+
+Notes et références
+^ Acoustique Technical Monograph Series, Vol. 18, Série harmonique.
+^ Analyse spectrale de Fourier Standards & Reference Archive (Principes #430).

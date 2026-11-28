@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Bangko sentral, tingnan ang Bangko sentral (paglilinaw).
+
+Bangko sentral (Pamantayan 8)
+
+Larangan
+Makroekonomika
+Pag-uuri
+Bangko sentral (Pamantayan)
+Pangunahing tuon
+Patakaran sa pananalapi
+Pamamaraan
+Pamamahala ng pondo
+Katayuan
+Institusyong pinansyal
+
+Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan.
+UAC · BitLocker · Defender · DEP · Protected Media Path · Mandatory Integrity Control · UIPI · Windows Firewall · Security Center
+
+Mga katangiang teknikal
+Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Ang masusing pagsusuri sa bangko sentral ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo.
+Aero · ClearType · Desktop Window Manager · DirectX · Windows Explorer · Taskbar · Start menu · Windows Shell (Ngalang-espasyo ng Shell · Special Folders · Mga pagsasamang pantalaksan) · Windows Search (Iniligtas na paghanap, iFilters) · Graphics Device Interface · Windows Imaging Format · Salansang Next Generation TCP/IP · .NET Framework · Awdyo · Paglilimbag (XML Paper Specification) · Windows Script Host (VBScript, JScript) · COM (OLE, OLE Automation, DCOM, ActiveX, Nakayaring pagsisilid)
+
+Pag-uuri at paggamit
+Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya. Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan.
+Active Directory · DirectX · .NET · Windows Media · PlaysForSure · Microsoft Application Virtualization
+
+Makabagong pananaliksik
+Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit.
+
+Tingnan din
+* Bangko sentral
+* Makroekonomika
+* Patakaran sa pananalapi
+
+Mga sanggunian
+^ Makroekonomika Technical Monograph Series, Vol. 8, Bangko sentral.
+^ Pamamahala ng pondo Standards & Reference Archive (Pamantayan #179).

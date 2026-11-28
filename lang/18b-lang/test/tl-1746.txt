@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Bilang na primo, tingnan ang Bilang na primo (paglilinaw).
+
+Bilang na primo (Pamantayan 10)
+
+Larangan
+Teorya ng bilang
+Pag-uuri
+Bilang na primo (Pamantayan)
+Pangunahing tuon
+Mga buumbilang na hindi nahahati
+Pamamaraan
+Analitikong pagsala
+Katayuan
+Konseptong matematikal
+
+Sa matataong lungsod, nakatutulong ang maayos na pagpaplano upang mabawasan ang pagsisikip, makatipid sa enerhiya, at mapalawak ang kapasidad. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya. Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan.
+MCPs · MSDN · MSDNAA · MSCA · Microsoft Press · Microsoft MVP · Microsoft Student Partners · Mga kaugnay na pag-aaral sa Microsoft
+
+Mga katangiang teknikal
+Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok.
+Ang bagong bersyon ng Internet Explorer na nakaluklok sa Windows Vista ay tumatakbo na sa ilalim ng "Protected Mode", na pumipigil sa mga programa at iba pang galing sa Internet sa paggagalaw sa kompyuter nang walang pahintulot mula sa tagagamit.
+
+Pag-uuri at paggamit
+Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit.
+Ballmer · Cash · Dublon · Gates · Gilmartin · Hastings · Marquardt · Noski · Panke · Shirley
+
+Makabagong pananaliksik
+Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Ang masusing pagsusuri sa bilang na primo ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura.
+
+Tingnan din
+* Bilang na primo
+* Teorya ng bilang
+* Mga buumbilang na hindi nahahati
+
+Mga sanggunian
+^ Teorya ng bilang Technical Monograph Series, Vol. 10, Bilang na primo.
+^ Analitikong pagsala Standards & Reference Archive (Pamantayan #233).

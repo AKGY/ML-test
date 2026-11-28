@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Logam transisi, lihat Logam transisi (disambiguasi).
+
+Logam transisi (Prinsip 10)
+
+Bidang
+Kimia anorganik
+Klasifikasi
+Logam transisi (Prinsip)
+Fokus utama
+Bilangan oksidasi beragam
+Metodologi
+Senyawa koordinasi
+Status
+Golongan periodik
+
+Apabila gangguan dari luar melampaui ambang batas kritis, sistem akan mengalami peralihan cepat menuju konfigurasi kesetimbangan baru. Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah. Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya. Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya.
+Lebih jauh lagi, Davidson menunjuk frasa "Apel Hel" yang digunakan dalam puisi abad ke-11 buatan skald Thorbiorn Brúnarson. Ia menyatakan bahwa frasa tersebut mungkin merupakan tanda bahwa apel diduga sebagai makanan orang mati oleh sang skald. Lebih lagi, Davidson mencatat bahwa dewi Jermanik Nehalennia kadang-kadang digambarkan dengan apel dan paralelnya ada pada kisah-kisah Irlandia awal. Ia menyatakan bahwa sementara penanaman apel di Eropa Utara telah ada semenjak masa Kekaisaran Romawi dan datang ke Eropa dari Timur Dekat, varietas apel yang tumbuh di Eropa Utara berbentuk kecil dan terasa pahit. Davidson menyimpulkan bahwa dalam figur Iðunn, "kita harus memiliki bayangan kabur mengenai simbol lama: dewi pelindung buah pemberi kehidupan dari dunia lain."
+
+Karakteristik teknis
+Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Berbeda dengan pendekatan heuristik terdahulu, kerangka kerja masa kini menguraikan interaksi kompleks menjadi variabel keadaan yang mengikuti hukum kekekalan. Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis.
+Sistem operasi Windows telah berevolusi dari MS-DOS, sebuah sistem operasi yang berbasis modus teks dan command-line. Windows versi pertama, Windows Graphic Environment 1.0 pertama kali diperkenalkan pada 10 November 1983, tetapi baru keluar pasar pada bulan November tahun 1985, yang dibuat untuk memenuhi kebutuhan komputer dengan tampilan bergambar. Windows 1.0 merupakan perangkat lunak 16-bit tambahan (bukan merupakan sistem operasi) yang berjalan di atas MS-DOS (dan beberapa varian dari MS-DOS), sehingga ia tidak akan dapat berjalan tanpa adanya sistem operasi DOS. Versi 2.x, versi 3.x juga sama. Beberapa versi terakhir dari Windows (dimulai dari versi 4.0 dan Windows NT 3.1) merupakan sistem operasi mandiri yang tidak lagi bergantung kepada sistem operasi MS-DOS. Microsoft Windows kemudian bisa berkembang dan dapat menguasai penggunaan sistem operasi hingga mencapai 90%.
+
+Klasifikasi dan penerapan
+Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat. Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang.
+Di alam liar, pohon apel tumbuh cukup mudah dari benih. Akan tetapi, seperti kebanyakan tanaman tahunan, apel biasanya dibiakkan secara aseksual dengan cara okulasi, karena kecambah apel merupakan sejenis "heterozigot ekstrem", yaitu tidak mewarisi DNA dari induk untuk menghasilkan apel baru dengan sifat-sifat induk, dan malah menjadi berbeda dengan induknya. Kebanyakan kultivar apel baru memulai siklus hidup sebagai kecambah yang terjadi secara kebetulan atau dibiakkan dengan menyilangkan kultivar yang memiliki ciri yang diinginkan. Tumbuhan apel juga dapat mengalami mutasi genetik pada tiap cabang pohonnya. Beberapa cabang yang termutasi dapat berkembang menjadi varian yang lebih baik daripada batang induknya. Beberapa diantaranya bahkan dapat dikatakan sebagai jenis pohon apel yang baru.
+
+Penelitian modern
+Penerapan praktis memerlukan perhatian cermat terhadap pelepasan panas, kelelahan material, serta jadwal pemeliharaan berkala. Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan.
+
+Lihat pula
+* Logam transisi
+* Kimia anorganik
+* Bilangan oksidasi beragam
+
+Referensi
+^ Kimia anorganik Technical Monograph Series, Vol. 10, Logam transisi.
+^ Senyawa koordinasi Standards & Reference Archive (Prinsip #234).

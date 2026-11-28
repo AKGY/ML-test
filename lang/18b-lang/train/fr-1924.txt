@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Dynamique des fluides (homonymie).
+
+Dynamique des fluides (Théorie 9)
+
+Domaine
+Mécanique des milieux continus
+Classification
+Dynamique des fluides (Théorie)
+Objet principal
+Écoulements de Navier-Stokes
+Méthodologie
+Essais en soufflerie
+Statut
+Science physique
+
+Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées.
+Depuis octobre 2007, l’iPhone peut également accéder à une version simplifiée de l’iTunes Store, permettant de rechercher le magasin en ligne, d’écouter des extraits musicaux, d’acheter et télécharger de la musique ainsi que des podcasts. Un accord avec Starbucks permet également d’obtenir des informations sur la musique diffusée en temps réel dans certains magasins de la chaîne aux États-Unis.
+
+Caractéristiques techniques
+Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Dans la littérature scientifique contemporaine, l'étude approfondie de dynamique des fluides repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales.
+Impossibilité d'envoyer des photos à d'autres appareils via Bluetooth. Cette impossibilité a été levée pour les iPhone 5, 5c et 5s, avec l'introduction de la fonction AirDrop, qui fonctionne seulement entre appareils Apple.
+
+Classification et applications
+Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques.
+Idem + Slow Motion 240 fps, Mise au point Focus Pixel, Panorama jusqu'à 43 Mpx et Caméra FaceTime améliorée : ouverture f/2,2 et Mode rafale.
+
+Recherche contemporaine
+Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation.
+
+Voir aussi
+* Dynamique des fluides
+* Mécanique des milieux continus
+* Écoulements de Navier-Stokes
+
+Notes et références
+^ Mécanique des milieux continus Technical Monograph Series, Vol. 9, Dynamique des fluides.
+^ Essais en soufflerie Standards & Reference Archive (Théorie #221).

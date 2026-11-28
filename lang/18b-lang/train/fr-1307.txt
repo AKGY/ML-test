@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Cartographie (homonymie).
+
+Cartographie (Structure 13)
+
+Domaine
+Géomatique
+Classification
+Cartographie (Structure)
+Objet principal
+Projection spatiale
+Méthodologie
+Levés géodésiques
+Statut
+Discipline appliquée
+
+Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Dans la littérature scientifique contemporaine, l'étude approfondie de cartographie repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques.
+Idem + Mode rafale 10 fps, slow motion 120 fps, capteur avec photosite de 1,5 µm, ouverture f/2,2, Flash True Tone (2 LED : 1 blanche + 1 jaune)
+
+Caractéristiques techniques
+Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques.
+En juin 2012, les ventes d'iPhone depuis 2007 se montent à 250 millions d'exemplaires,.
+
+Classification et applications
+Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique.
+Le succès du kit est immédiat, la communauté de développeurs a effectué 100 000 téléchargements le 1er week-end. L’iPhone 3G se positionne fortement comme plateforme d’excellence sur le marché du jeu vidéo, du communautaire et du GPS. Ainsi, les jeux représentent 33 % des logiciels développés à un prix moyen de 7,99 USD. Monkey Ball, par exemple, connaît un véritable succès dès le premier week-end, les 3 927 clients ont permis un bénéfice net à son éditeur de 2 746 $. Ensuite, les outils communautaires sont les plus populaires et reposent sur la publicité (AIM, Facebook, Kyte Producer, MySpace, Twitterific, TypePad). De plus, TomTom, constructeur de GPS, a lancé la commercialisation de son application iPhone au mois d’août 2009 pour un prix de 69,99 € (pour la cartographie France).
+
+Recherche contemporaine
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond.
+
+Voir aussi
+* Cartographie
+* Géomatique
+* Projection spatiale
+
+Notes et références
+^ Géomatique Technical Monograph Series, Vol. 13, Cartographie.
+^ Levés géodésiques Standards & Reference Archive (Structure #320).

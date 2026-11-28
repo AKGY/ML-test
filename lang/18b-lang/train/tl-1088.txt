@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Estwaryo, tingnan ang Estwaryo (paglilinaw).
+
+Estwaryo (Pagsusuri 15)
+
+Larangan
+Heograpiyang baybayin
+Pag-uuri
+Estwaryo (Pagsusuri)
+Pangunahing tuon
+Paghahalo ng tubig-tabang at alat
+Pamamaraan
+Pagsusuri ng latak
+Katayuan
+Sona ng paglipat
+
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa estwaryo ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal.
+Ang taong 2001 ang naging pinakamabuting taon sa Windows. Sa Oktubre 25 ng taong ito, inilabas ng Microsoft ang pinakamabiling kaparaanang pampamamalakad sa kasaysayan, ang Windows XP. At maging ngayon, nananatili pa rin itong pinakamatagumpay sa pamilihan bagaman dalawang taon na mula nang inilabas ang higit na bago nitong bersyon, ang Windows Vista. Nagpapakita rin ng panibagong disenyo ang OS, at inilakip na MSN Messenger.
+
+Mga katangiang teknikal
+Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon.
+Ang pinakaunang inilabas na kaparaanang pampamamalakad ng Microsoft ay ang Windows NT 3.1, na ginawa sa arkitekturang Windows NT, isang hanay pang-OS ng Microsoft alang-alang sa pamilihang pantanggapan, ay inilabas noong Hulyo 27, 1993, hindi lumaon nang maghiwalay ng landas ang Microsoft at IBM sa paggawa ng kanilang sari-sariling kaparaanang pampamamalakad.
+
+Pag-uuri at paggamit
+Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya.
+Noong una, ang pagpapabuti ng Microsoft sa Windows ay mariing pinipigilan ng mga pagsasakdal ng Apple. Ito ay dahil sa hindi mailakip ng Microsoft ang mga katangiang kagaya ng mga nagpapatung-patong na dungawan, at ang tapunan ng basura sa paniniwala ng Apple na ang mga istilong iyon ay dapat panghawakan ng Apple lamang dahil sila ang unang gumawa at gumamit ng ganoong istilo, at ang mga ito ay saklaw ng karapatang-aring sila ay tanging may-hawak. Sa lahat-lahat, inaangkin ng Apple na nalugi sila nang USD 5 bilyon dahil dito.
+
+Makabagong pananaliksik
+Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal.
+
+Tingnan din
+* Estwaryo
+* Heograpiyang baybayin
+* Paghahalo ng tubig-tabang at alat
+
+Mga sanggunian
+^ Heograpiyang baybayin Technical Monograph Series, Vol. 15, Estwaryo.
+^ Pagsusuri ng latak Standards & Reference Archive (Pagsusuri #365).

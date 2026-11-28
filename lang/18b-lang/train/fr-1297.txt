@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Base de données relationnelle (homonymie).
+
+Base de données relationnelle (Mesures 20)
+
+Domaine
+Informatique
+Classification
+Base de données relationnelle (Mesures)
+Objet principal
+Stockage structuré
+Méthodologie
+Normalisation algébrique
+Statut
+Standard industriel
+
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Dans la littérature scientifique contemporaine, l'étude approfondie de base de données relationnelle repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables.
+Depuis le début de la commercialisation de l’iPhone, des écouteurs avec micro intégré sont vendus avec le terminal.
+
+Caractéristiques techniques
+Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires.
+La cinquième branche, Windows RT, conçue exclusivement pour les processeurs ARM (architecture notamment présente dans les tablettes).
+
+Classification et applications
+Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond.
+Le 6 mars 2008, Steve Jobs a présenté lors d’une conférence au siège social d'Apple à Cupertino, un kit de développement (SDK) pour iPhone destiné à la fois aux professionnels et aux particuliers. Ce dernier est téléchargeable gratuitement sur le site d’Apple et permet de développer des applications pour iPhone et iPod Touch et de les tester dans un simulateur. Une inscription payante au « programme de développement » permet de tester les logiciels sur des machines physiques et donne l’accès à la distribution des applications via les serveurs d’Apple. Ce kit est actuellement utilisé pour développer des logiciels de messagerie instantanée (comme AIM ou MSN Messenger), des utilitaires divers (retouches photos, banques de données pour les professionnels) et bien sûr des jeux. On a pu apercevoir lors de la présentation des jeux vidéo comme Spore (EA Games), Super Monkey Ball (SEGA), ou encore Doodle Jump le célèbre jeu ou il faudra faire sauter le personnage de plateformes en plateformes en inclinant l’iPhone.
+
+Recherche contemporaine
+Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées.
+
+Voir aussi
+* Base de données relationnelle
+* Informatique
+* Stockage structuré
+
+Notes et références
+^ Informatique Technical Monograph Series, Vol. 20, Base de données relationnelle.
+^ Normalisation algébrique Standards & Reference Archive (Mesures #486).

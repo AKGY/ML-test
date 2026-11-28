@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Hidrologi, lihat Hidrologi (disambiguasi).
+
+Hidrologi (Evaluasi 19)
+
+Bidang
+Ilmu kebumian
+Klasifikasi
+Hidrologi (Evaluasi)
+Fokus utama
+Distribusi air tawar
+Metodologi
+Pemodelan daerah aliran
+Status
+Ilmu lingkungan
+
+Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang. Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi. Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Penerapan praktis memerlukan perhatian cermat terhadap pelepasan panas, kelelahan material, serta jadwal pemeliharaan berkala.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi. Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya. Tabel referensi lengkap merangkum tetapan terverifikasi, faktor konversi satuan, dan koefisien empiris untuk keperluan rujukan cepat.
+Di Britania Raya, kultivar lama seperti 'Cox's Orange Pippin' dan 'Egremont Russet' masih menjadi hasil perdagangan utama meskipun produksi rendah dan mudah terinfeksi penyakit dari segi pemahaman modern.
+
+Karakteristik teknis
+Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik.
+Pusat keragaman genus Malus adalah di Turki timur. Pohon apel mungkin merupakan tumbuhan awal yang menjadi tanaman pertanian; buah-buahannya diperbaiki melalui proses seleksi selama ribuan tahun. Iskandar Agung dihargai karena menemukan tumbuhan apel kerdil di Asia Kecil pada tahun 300 SM. Apel musim dingin, yang dipetik pada akhir musim gugur dan disimpan dalam suhu yang sedikit melebihi titik beku, telah menjadi makanan penting di Asia dan Eropa selama ribuan tahun, dan juga di Argentina dan Amerika Serikat sejak kedatangan bangsa Eropa.
+
+Klasifikasi dan penerapan
+Arsitektur sistem modular memudahkan penggantian komponen serta pembaruan bertahap tanpa menghentikan operasi utama. Apabila gangguan dari luar melampaui ambang batas kritis, sistem akan mengalami peralihan cepat menuju konfigurasi kesetimbangan baru. Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu. Dalam literatur ilmiah modern, kajian sistematis mengenai hidrologi bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis.
+Penanam apel menghasilkan apel yang lebih kuat melalui proses penyilangan. Misalnya, sejak 1930-an, Excelsior Experiment Station di Universitas Minnesota telah memperkenalkan kultivar apel kuat penting yang ditanam secara luas di seluruh negeri Minnesota dan Wisconsin, baik secara komersial maupun pribadi. Contoh kultivar-kultivar baru itu adalah Haralson, Wealthy, Honeygold, dan Honeycrisp.
+
+Penelitian modern
+Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan.
+
+Lihat pula
+* Hidrologi
+* Ilmu kebumian
+* Distribusi air tawar
+
+Referensi
+^ Ilmu kebumian Technical Monograph Series, Vol. 19, Hidrologi.
+^ Pemodelan daerah aliran Standards & Reference Archive (Evaluasi #455).

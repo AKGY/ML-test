@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Metal na transisyon, tingnan ang Metal na transisyon (paglilinaw).
+
+Metal na transisyon (Pamamaraan 19)
+
+Larangan
+Kimikang inorganiko
+Pag-uuri
+Metal na transisyon (Pamamaraan)
+Pangunahing tuon
+Iba't ibang estado ng oksidasyon
+Pamamaraan
+Kompleks na koordinasyon
+Katayuan
+Pangkat sa talahanayan
+
+Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa metal na transisyon ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+Kagaya ng naunang sinabi, inangkin ng Microsoft na ang Windows ang pinakaligtas na kaparaanang pampamamalakad, ito ay lubhang pinasinungalingan at tinuligsa ng iba-ibang tao at pamayanan.
+
+Mga katangiang teknikal
+Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad.
+Ang arkitektura ay ginawa sa ilalim ng pamumuno ni Dave Cutler, ang punong arkitekto sa paggawa ng Windows NT. Ginawa ang Windows NT sa utos ng Microsoft na gumawa siya ng isang bitbiting, magagamit sa iba-ibang mga arkitekturang pangkompyuter, OS/2, at isa ring bitbiting pamalit sa Windows na nananalig sa isang DOS. Ngunit nang ang kanyang pulutong ay matapos, iba na ang kaparaanang kanilang nagawa.
+
+Pag-uuri at paggamit
+Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay.
+Ayon sa Patnugot ng Estratehiyang Pangkaligatasan Jeff Jones ng Microsoft, higit na ligtas pa rin ang Microsoft kung ihahambing sa ibang mga OS, at dito ipinaghambing niya ang Linux at Apple laban sa Windows; matinding tinutulan ito ng pamayanang Linux. Ayon sa kanila, hindi katulad ng Microsoft, na inaayos ang mga suliranin ng Windows nang patago, inilalathala ng Linux ang bawat pagsasaayos na kanila ginagawa sa Linux kaya, hindi katulad ng Linux, kakaunti lamang ang nakakaalam ng mga suliranin ng Windows, at kung ang isang OS ay ligtas na, hindi na ito nangangailangan pa ng mga pagsasaayos at dagdag mula sa manggagawa nito, isang bagay na sinasalungat palagi ng Microsoft sa kanilang palagiang paglalabas ng mga pagsasaayos sa Windows.
+
+Makabagong pananaliksik
+Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento.
+
+Tingnan din
+* Metal na transisyon
+* Kimikang inorganiko
+* Iba't ibang estado ng oksidasyon
+
+Mga sanggunian
+^ Kimikang inorganiko Technical Monograph Series, Vol. 19, Metal na transisyon.
+^ Kompleks na koordinasyon Standards & Reference Archive (Pamamaraan #459).

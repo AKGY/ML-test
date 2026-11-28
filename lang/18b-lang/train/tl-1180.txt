@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Batong sedimentaryo, tingnan ang Batong sedimentaryo (paglilinaw).
+
+Batong sedimentaryo (Disenyo 2)
+
+Larangan
+Heolohiya
+Pag-uuri
+Batong sedimentaryo (Disenyo)
+Pangunahing tuon
+Mga patong ng naipong mineral
+Pamamaraan
+Pagpepetsang estratigrapiko
+Katayuan
+Uri ng bato
+
+Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon.
+Sumunod namang inilabas ng Microsoft Windows ang Windows 98 noong Hunyo 25, 1998, unang ginawa noong Mayo 15, 1998. Walang masyadong nagbago sa GUI ng bersyong ito. At nagdagdag lamang ng ilang katangian sa Windows 95, katulad ng higit na malawak na pagtaguyod sa mga hardwer, at paggamit ng Internet Explorer, kung saan sa bersyong ito ay malawak na inilakip sa mga programa ng Microsoft Windows, maging sa Windows Explorer. Ngunit mayroong isang inhinyerong pangkompyuter, na si Shane Brooks, na gumawa ng isang manluluklok, nagngangalang 98Lite, noong Nobyembre 22, 1998 na mayroong kakayahang alisin ang nakalakip na Internet Explorer sa Windows Explorer sa iba-ibang mga bersyon ng Windows, at nagpatunay na kayang tumakbo ng Windows 98 at iba pang mga bersyon ng Windows nang walang Internet Explorer at iba pang inilakip na programa; pinabilis din nito ang pagtakbo ng Windows. Napasinungalingan ang mga pag-aangkin ng Microsoft na hindi maaalis ang Internet Explorer mula sa Windows 98, kung maalis man ito, hindi ito gagana, at kung gumana man ito, tatakbo ito nang napakabagal. Sa katotohanan, ang pag-aalis ng Internet Explorer ay nagbigay ng kabaligtaran ng mga sinabi ng Microsoft, bagaman sa pag-aalis na ito ay hindi na magagamit ang mga bersyon ng Notepad at Wordpad alang-alang sa Windows 98, ngunit malulutas naman ito kung gagamitin ang Notepad at Wordpad alang-alang sa Windows 95 sa Windows 98, at mawawala rin ang Windows Update, na malulutas din sa madaling paraan.
+
+Mga katangiang teknikal
+Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal.
+Inilabas ang Windows Vista noong Enero 30, 2007 sa buong daigdig; inilabas naman ito sa mga malalaking mangangalakal sa isang higit na maagang petsa ng Nobyembre 30, 2006. Bago pa ang paglalabas na ito, ilang ulit na ring ipinahayag ng Microsoft ang paglalabas ng Windows Vista nang simula pa noong Hulyo ng 2006, at nangako rin sila rating ilalabas nila ito nang Disyembre 2006 ngunit hindi natuparan ng Microsoft ang mga petsang ito. Naglakip ito ng mararaming pagbabago lalo na sa GUI nito. Isa na rito ang inibang Start Menu, at ang bagong disenyong Aero na nagbibigay ng napapaglagusang-liwanag na mga dungawan, ngunit nakakabagal ito ng pagtakbo ng kaparaanang pampamamalakad. Bagaman dito, maraming nagsasabing pangit ang OS na ito dahil sa laki ng kinakain nitong kagamitan at alaalang pangkompyuter, at sa kawalang-pagtaguyod nito sa napakaraming sopwer at hardwer. Kasama rin sa bersyong ito ang pangangailangan ipasugid" ang Windows Vista, isang kayarian laban sa pamimirata. Kundi gagawin matapos ang 30 araw na palugit mula sa araw ng pagkaluklok sa kompyuter, maraming kagamitan ng OS ang mamamatay at babagal.  Bagaman mayroon nang ganito, madali pa ring mababaliwala ang katangiang ito sa pamamagitan ng mga napakaraming pangwarak na ipinamimigay nang libre sa Internet.
+
+Pag-uuri at paggamit
+Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa batong sedimentaryo ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento.
+Ngayon ang pinakabagong bersyon ng Windows ay isang tagalingkod. Ito ang Windows Server 2008, isang OS na pantagalingkod na inilabas sa ilalim ng walong pagkakalimbag noong Pebrero 27, 2008, bagaman ipinangako ng Microsoft na ilalabas nito ang OS sa huling bahagi ng 2007. Ang OS na ito ay ipinagbuti nang limang taon, at ang kasunod ng Windows Server 2003. Ayon sa Microsoft, nilalayon ng Server 2008 na bawasan ang ginagastos na oras sa pagtatrabaho, tulungang mabilis na makaangkop ang mga bahay-kalakal sa mga pangangailangan, at dagdagan ang kaligtasan. Maganda ang mga kritisismong natanggap ng Windows Server 2008, at totoong nagtatampok ang OS ng dagdag na kaligtasan; isa rito ang pangangangailangan ng pagtatakda ng isang "matatag" na hudyat, isang hudyat na naglalaman ng mga bilang, tanda at titik, bago makalagda sa isang panagutan. Kahit batay ito sa Windows Vista, higit na maayos ang pagtakbo nito.
+
+Makabagong pananaliksik
+Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon.
+
+Tingnan din
+* Batong sedimentaryo
+* Heolohiya
+* Mga patong ng naipong mineral
+
+Mga sanggunian
+^ Heolohiya Technical Monograph Series, Vol. 2, Batong sedimentaryo.
+^ Pagpepetsang estratigrapiko Standards & Reference Archive (Disenyo #43).

@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Bilang na primo, tingnan ang Bilang na primo (paglilinaw).
+
+Bilang na primo (Estruktura 7)
+
+Larangan
+Teorya ng bilang
+Pag-uuri
+Bilang na primo (Estruktura)
+Pangunahing tuon
+Mga buumbilang na hindi nahahati
+Pamamaraan
+Analitikong pagsala
+Katayuan
+Konseptong matematikal
+
+Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan. Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit.
+Batay sa dalawang nagsasariling pag-aaral, ang OneCare lamang ang tanging programang bumagsak sa 17 mga antibirus na sinulit. Natagpuan lamang ng OneCare ang 82.4% sa 500,000 mga birus na iniharap.
+
+Mga katangiang teknikal
+Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero.
+Ang Windows Defender, dating kilala bilang Windows AntiSpyware, ay isang nakaluklok na programa sa Windows Vista, ngunit maaari ring mailuklok sa Windows XP, na punong panlaban sa mga adwer, ispaywer at ispamwer. Ilan sa mga kagamitan nito ang Microsoft SpyNet, isang lambat-lambat ng Microsoft na kumukuha ng kaalaman mula sa mga kasapi nito upang madaling makaalam ng mga bagong banta at malutas ito, at ang Software Explorer, isang bahagi ng Defender na pinapahintulutan ang mga tagagamit nitong usisain ang mga programang tumatakbo sa kasalukuyan at nang nakatakda sa kanilang kompyuter. Binansagan din ito ng ZDNet bilang pinakamabuting libreng panlabang-ispaywer. Ngunit bagaman dito, mayroong ilang kabagalan ang pagtakbo nito.
+
+Pag-uuri at paggamit
+Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Ang masusing pagsusuri sa bilang na primo ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira.
+Backup and Restore Center · Calculator · Calendar · Character Map · Cmd.exe · Contacts · Control Panel (Mga bahagi) · Device Manager · Disk Cleanup · Disk Defragmenter · DVD Maker · Event Viewer · Fax and Scan · Internet Explorer (Mga katangian) · Mail · Magnifier · Management Console · Media Center · Meeting Space · Mobile Device Center · Mobility Center · Movie Maker · Narrator · Notepad · Paint · Photo Gallery · PowerShell · Private Character Editor · Problem Reports and Solutions · Remote Assistance · Sidebar · Snipping Tool · Sound Recorder · Sysprep · System Configuration · System File Checker · System Restore · Sistemang Unix · Windows Installer · Windows Media Player · Windows Speech Recognition · Task Manager · Windows Update · WordPad · WinSAT
+
+Makabagong pananaliksik
+Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan.
+
+Tingnan din
+* Bilang na primo
+* Teorya ng bilang
+* Mga buumbilang na hindi nahahati
+
+Mga sanggunian
+^ Teorya ng bilang Technical Monograph Series, Vol. 7, Bilang na primo.
+^ Analitikong pagsala Standards & Reference Archive (Estruktura #158).

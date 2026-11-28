@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Cartographie (homonymie).
+
+Cartographie (Normes 11)
+
+Domaine
+Géomatique
+Classification
+Cartographie (Normes)
+Objet principal
+Projection spatiale
+Méthodologie
+Levés géodésiques
+Statut
+Discipline appliquée
+
+Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme.
+Les premiers modèles EDGE (2007), 3G (2008), 3GS (2009), 4 (2010), 4s (2011), 5 (2012), 5c (2013) et 5s (2013) ne sont plus en vente. Seul l'iPhone 6 (2014) et ses successeurs sont encore commercialisés. Les iPhone EDGE, 3G, 3GS et 4 ne bénéficient plus des améliorations logicielles d'iOS depuis le passage respectivement à iOS 3.1.3, 4.2.1, 6.1.6 et 7.1.2 disponibles pour les autres modèles à partir de l'iPhone 4s. L'arrivée en septembre 2015 de l'iPhone 6s et l'iPhone 6s Plus coïncide avec celle du nouveau système d'exploitation iOS 9.
+
+Caractéristiques techniques
+Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires.
+Depuis octobre 2007, l’iPhone peut également accéder à une version simplifiée de l’iTunes Store, permettant de rechercher le magasin en ligne, d’écouter des extraits musicaux, d’acheter et télécharger de la musique ainsi que des podcasts. Un accord avec Starbucks permet également d’obtenir des informations sur la musique diffusée en temps réel dans certains magasins de la chaîne aux États-Unis.
+
+Classification et applications
+Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure.
+Le 21 mars 2016, Apple a dévoilé l'iPhone SE. Il reprend les caractéristiques de l'iPhone 6s, soit la puce A9, son coprocesseur de mouvement M9 intégré à la puce A9 et un appareil photo iSight de 12 Mpx. Il comprend également le NFC pour Apple Pay, mais se passe du 3D Touch. Il reprend les lignes de l'iPhone 5s et est décliné en quatre coloris : or, argent, gris sidéral et or rose. Sa capacité est de 16 Go ou 64 Go.
+
+Recherche contemporaine
+Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures.
+
+Voir aussi
+* Cartographie
+* Géomatique
+* Projection spatiale
+
+Notes et références
+^ Géomatique Technical Monograph Series, Vol. 11, Cartographie.
+^ Levés géodésiques Standards & Reference Archive (Normes #270).

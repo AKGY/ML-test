@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Photosynthèse (homonymie).
+
+Photosynthèse (Processus 12)
+
+Domaine
+Physiologie végétale
+Classification
+Photosynthèse (Processus)
+Objet principal
+Conversion lumineuse
+Méthodologie
+Voies biochimiques
+Statut
+Processus fondamental
+
+L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Dans la littérature scientifique contemporaine, l'étude approfondie de photosynthèse repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure.
+En 2012, les iPhone sont disponibles chez les quatre grands opérateurs français, Orange, SFR, Bouygues Telecom, et Free Mobile (lancé en janvier de cette année) de même que chez Apple pour tout opérateur.
+
+Caractéristiques techniques
+Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond.
+Dès juin 2008, les développeurs distribuent leurs applications à travers un portail dédié sur iPhone : App Store. Les développeurs ont le choix du prix sachant qu'Apple prélève une commission de 30 %, cependant Apple propose aux développeurs qui désirent distribuer leurs applications gratuitement de pouvoir le faire sans aucuns frais autres que l’inscription au « programme de développement » (99 USD).
+
+Classification et applications
+Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées.
+Elle permet le multitâche préemptif, le multithreading, un modèle d’exécution séparée (chaque processus possède une zone de mémoire séparée, sans accès à celle des autres processus). Elle dispose aussi d'un système de gestion de fichiers propre, le NTFS (qui possède comme innovations principales les notions de droits d'accès et de propriété) en plus de ceux utilisés par les branches antérieures, FAT12 (rapidement disparu à partir de Windows XP), FAT16 et pour Windows 9x, FAT32.
+
+Recherche contemporaine
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques.
+
+Voir aussi
+* Photosynthèse
+* Physiologie végétale
+* Conversion lumineuse
+
+Notes et références
+^ Physiologie végétale Technical Monograph Series, Vol. 12, Photosynthèse.
+^ Voies biochimiques Standards & Reference Archive (Processus #278).

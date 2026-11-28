@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Hidrolohiya, tingnan ang Hidrolohiya (paglilinaw).
+
+Hidrolohiya (Pagtatasa 9)
+
+Larangan
+Agham pandaigdig
+Pag-uuri
+Hidrolohiya (Pagtatasa)
+Pangunahing tuon
+Pamamahagi ng tubig-tabang
+Pamamaraan
+Pagmomodelo ng ilog
+Katayuan
+Agham pangkalikasan
+
+Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa hidrolohiya ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+Pakiragdag ang mga pamanahong pagkukulang upang maayos ang artikulo, at pakitanggal ang suleras na ito kapag tapos na ang pagsasapanahon.
+
+Mga katangiang teknikal
+Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira.
+Noong Hulyo 12, 2006 naman, inilabas ng Microsoft ang Windows Fundametals for Legacy PCs. Sa katotohanan, isa lamang itong pinamura at pinababang pagkakalimbag ng Windows XP. At dahil dito, ang hitsura nito ay totoong katulad na katulad pa rin ng Windows XP. Ginawa ng Microsoft ang bersyong ito alang-alang sa mga luma at mababagal na mga kompyuter.
+
+Pag-uuri at paggamit
+Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos.
+Kahon ng Windows 1.0; pansining hindi pa ito nabubuksan, at nakasulat sa kahong isa itong kapaligirang pampamamalakad
+
+Makabagong pananaliksik
+Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal.
+
+Tingnan din
+* Hidrolohiya
+* Agham pandaigdig
+* Pamamahagi ng tubig-tabang
+
+Mga sanggunian
+^ Agham pandaigdig Technical Monograph Series, Vol. 9, Hidrolohiya.
+^ Pagmomodelo ng ilog Standards & Reference Archive (Pagtatasa #205).

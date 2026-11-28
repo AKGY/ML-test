@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Superkonduktivitas, lihat Superkonduktivitas (disambiguasi).
+
+Superkonduktivitas (Sistem 20)
+
+Bidang
+Fisika zat padat
+Klasifikasi
+Superkonduktivitas (Sistem)
+Fokus utama
+Hambatan listrik nol
+Metodologi
+Pendinginan kriogenik
+Status
+Fenomena kuantum
+
+Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam. Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis. Dalam literatur ilmiah modern, kajian sistematis mengenai superkonduktivitas bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu. Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah. Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi. Penerapan praktis memerlukan perhatian cermat terhadap pelepasan panas, kelelahan material, serta jadwal pemeliharaan berkala.
+Pusat keragaman genus Malus adalah di Turki timur. Pohon apel mungkin merupakan tumbuhan awal yang menjadi tanaman pertanian; buah-buahannya diperbaiki melalui proses seleksi selama ribuan tahun. Iskandar Agung dihargai karena menemukan tumbuhan apel kerdil di Asia Kecil pada tahun 300 SM. Apel musim dingin, yang dipetik pada akhir musim gugur dan disimpan dalam suhu yang sedikit melebihi titik beku, telah menjadi makanan penting di Asia dan Eropa selama ribuan tahun, dan juga di Argentina dan Amerika Serikat sejak kedatangan bangsa Eropa.
+
+Karakteristik teknis
+Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya. Berbeda dengan pendekatan heuristik terdahulu, kerangka kerja masa kini menguraikan interaksi kompleks menjadi variabel keadaan yang mengikuti hukum kekekalan. Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai.
+Di alam liar, pohon apel tumbuh cukup mudah dari benih. Akan tetapi, seperti kebanyakan tanaman tahunan, apel biasanya dibiakkan secara aseksual dengan cara okulasi, karena kecambah apel merupakan sejenis "heterozigot ekstrem", yaitu tidak mewarisi DNA dari induk untuk menghasilkan apel baru dengan sifat-sifat induk, dan malah menjadi berbeda dengan induknya. Kebanyakan kultivar apel baru memulai siklus hidup sebagai kecambah yang terjadi secara kebetulan atau dibiakkan dengan menyilangkan kultivar yang memiliki ciri yang diinginkan. Tumbuhan apel juga dapat mengalami mutasi genetik pada tiap cabang pohonnya. Beberapa cabang yang termutasi dapat berkembang menjadi varian yang lebih baik daripada batang induknya. Beberapa diantaranya bahkan dapat dikatakan sebagai jenis pohon apel yang baru.
+
+Klasifikasi dan penerapan
+Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik.
+Apel adalah jenis buah-buahan, atau buah yang dihasilkan dari pohon buah apel. Buah apel biasanya berwarna merah kulitnya jika masak dan (siap dimakan), namun bisa juga kulitnya berwarna hijau atau kuning. Kulit buahnya agak lembek, daging buahnya keras. Buah ini memiliki beberapa biji di dalamnya.
+
+Penelitian modern
+Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya.
+
+Lihat pula
+* Superkonduktivitas
+* Fisika zat padat
+* Hambatan listrik nol
+
+Referensi
+^ Fisika zat padat Technical Monograph Series, Vol. 20, Superkonduktivitas.
+^ Pendinginan kriogenik Standards & Reference Archive (Sistem #487).

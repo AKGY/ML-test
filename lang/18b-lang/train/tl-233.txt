@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Kinetikang ensima, tingnan ang Kinetikang ensima (paglilinaw).
+
+Kinetikang ensima (Sukatan 19)
+
+Larangan
+Biyokimika
+Pag-uuri
+Kinetikang ensima (Sukatan)
+Pangunahing tuon
+Bilis ng reaksyong kemikal
+Pamamaraan
+Pagsusuring espektropotometriko
+Katayuan
+Regulasyong metaboliko
+
+Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa kinetikang ensima ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema.
+Bukod pa rito, ang pinakamalaking pag-aangkin ng Microsoft sa panig ng kaligtasan ay nang sinabi nitong ang Windows Vista ang pinakaligtas na OS magpakailanman. Ang pag-aangking ito ay dahil sa pagkakaroon ng Vista ng User Account Control, Internet Explorer 8, BitLocker Drive Encryption at mga teknolohiyang pampagsasalihim.
+
+Mga katangiang teknikal
+Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan.
+Sa kasalukuyan, ang Windows ang pinakatanyag na kaparaananang pampamamalakad sa buong mundo. Pinanghahawakan sa kasalukuyan ng Microsoft ang 91.13% ng pamilihang pang-OS habang ang hinahawakan ng pinakamalaking katunggali nito sa pamilihan ay 7.82%; ito ang Mac OS ng Apple Inc.. Bagaman sa laki ng agwat na ito, mayroon pa ring ilang nagsasabing ipinapanganiban pa rin ang Windows na bumagsak.
+
+Pag-uuri at paggamit
+Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter.
+Pakiragdag ang mga pamanahong pagkukulang upang maayos ang artikulo, at pakitanggal ang suleras na ito kapag tapos na ang pagsasapanahon.
+
+Makabagong pananaliksik
+Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan.
+
+Tingnan din
+* Kinetikang ensima
+* Biyokimika
+* Bilis ng reaksyong kemikal
+
+Mga sanggunian
+^ Biyokimika Technical Monograph Series, Vol. 19, Kinetikang ensima.
+^ Pagsusuring espektropotometriko Standards & Reference Archive (Sukatan #469).

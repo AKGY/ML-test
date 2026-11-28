@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Enerhiya ng pagtaas ng tubig, tingnan ang Enerhiya ng pagtaas ng tubig (paglilinaw).
+
+Enerhiya ng pagtaas ng tubig (Kontrol 8)
+
+Larangan
+Inhenyeriya pandagat
+Pag-uuri
+Enerhiya ng pagtaas ng tubig (Kontrol)
+Pangunahing tuon
+Paglikha ng kuryente mula sa agos
+Pamamaraan
+Pagmomodelo ng tubig-dagat
+Katayuan
+Nababalik na yaman
+
+Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang masusing pagsusuri sa enerhiya ng pagtaas ng tubig ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon. Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura.
+Ang Windows Defender, dating kilala bilang Windows AntiSpyware, ay isang nakaluklok na programa sa Windows Vista, ngunit maaari ring mailuklok sa Windows XP, na punong panlaban sa mga adwer, ispaywer at ispamwer. Ilan sa mga kagamitan nito ang Microsoft SpyNet, isang lambat-lambat ng Microsoft na kumukuha ng kaalaman mula sa mga kasapi nito upang madaling makaalam ng mga bagong banta at malutas ito, at ang Software Explorer, isang bahagi ng Defender na pinapahintulutan ang mga tagagamit nitong usisain ang mga programang tumatakbo sa kasalukuyan at nang nakatakda sa kanilang kompyuter. Binansagan din ito ng ZDNet bilang pinakamabuting libreng panlabang-ispaywer. Ngunit bagaman dito, mayroong ilang kabagalan ang pagtakbo nito.
+
+Mga katangiang teknikal
+Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales.
+NTFS (Tahasang kawing, Salikop, Mount Point, Hiwalayan, Symbolong kawing, TxF, EFS) · FAT32·FAT16·FAT12 · exFAT · CDFS · UDF · DFS · IFS
+
+Pag-uuri at paggamit
+Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan.
+Arkitektura ng NT · Object Manager · Panimulang proseso (Vista) · I/O PH · Kernel Transaction Manager · Logical Disk Manager · Security Accounts Manager · Windows Resource Protection · LSASS · CSRSS · SMSS
+
+Makabagong pananaliksik
+Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya. Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon.
+
+Tingnan din
+* Enerhiya ng pagtaas ng tubig
+* Inhenyeriya pandagat
+* Paglikha ng kuryente mula sa agos
+
+Mga sanggunian
+^ Inhenyeriya pandagat Technical Monograph Series, Vol. 8, Enerhiya ng pagtaas ng tubig.
+^ Pagmomodelo ng tubig-dagat Standards & Reference Archive (Kontrol #191).

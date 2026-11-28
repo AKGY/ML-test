@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Glasyolohiya, tingnan ang Glasyolohiya (paglilinaw).
+
+Glasyolohiya (Dinamika 7)
+
+Larangan
+Agham ng yelo
+Pag-uuri
+Glasyolohiya (Dinamika)
+Pangunahing tuon
+Balanse ng masa ng glasyer
+Pamamaraan
+Pagsukat gamit ang radar
+Katayuan
+Palatandaan ng klima
+
+Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales. Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo.
+Windows Server · SQL Server · IIS · Exchange · BizTalk · Commerce · ISA Server · Systems Management · System Center · Licensing Services
+
+Mga katangiang teknikal
+Ang masusing pagsusuri sa glasyolohiya ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit. Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura.
+Backup and Restore Center · Calculator · Calendar · Character Map · Cmd.exe · Contacts · Control Panel (Mga bahagi) · Device Manager · Disk Cleanup · Disk Defragmenter · DVD Maker · Event Viewer · Fax and Scan · Internet Explorer (Mga katangian) · Mail · Magnifier · Management Console · Media Center · Meeting Space · Mobile Device Center · Mobility Center · Movie Maker · Narrator · Notepad · Paint · Photo Gallery · PowerShell · Private Character Editor · Problem Reports and Solutions · Remote Assistance · Sidebar · Snipping Tool · Sound Recorder · Sysprep · System Configuration · System File Checker · System Restore · Sistemang Unix · Windows Installer · Windows Media Player · Windows Speech Recognition · Task Manager · Windows Update · WordPad · WinSAT
+
+Pag-uuri at paggamit
+Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya. Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan.
+Noong Enero 2, 2006, napag-alamang ang mga Windows Metafile ay mga maaaring mang-aangkat ng mga birus ng mga kompyuter. Ito ay dahil laging itinuturing ng kaparaanang pampamamalakad ang mga talaksang .wmf, ang daglat ng Windows Metafile (huwag ikalito sa Wikimedia Foundation), bilang mga larawan bagaman mayroong kakayahan ang mga itong magkaroon ng iba pang mga uri ng talaksan sa loob ng mga ito. Ayon sa McAfee, ginagamit ang mga talaksang ito upang magpatakbo ng hanggang 30 sari ng Bifrose, isang uri ng birus, at tumama rin daw ito sa 6% ng mga mamimili ng McAfee.
+
+Makabagong pananaliksik
+Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan. Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi.
+
+Tingnan din
+* Glasyolohiya
+* Agham ng yelo
+* Balanse ng masa ng glasyer
+
+Mga sanggunian
+^ Agham ng yelo Technical Monograph Series, Vol. 7, Glasyolohiya.
+^ Pagsukat gamit ang radar Standards & Reference Archive (Dinamika #161).

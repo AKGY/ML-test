@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Dinamika ng pluwido, tingnan ang Dinamika ng pluwido (paglilinaw).
+
+Dinamika ng pluwido (Pagtatasa 17)
+
+Larangan
+Mekanika ng materya
+Pag-uuri
+Dinamika ng pluwido (Pagtatasa)
+Pangunahing tuon
+Daloy ng hangin at likido
+Pamamaraan
+Pagsusuri sa lagusan ng hangin
+Katayuan
+Agham pisikal
+
+Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento.
+At sinabi ni Bill Gates na ang kaligtasang ito ng Windows ay dulot ng mga mararaming mananadtad at manunulat ng mga birus, at ang Windows ay higit na magiging ligtas kung higit na marami pang mga mamimili ang magluluklok ng mga pagsasaayos.
+
+Mga katangiang teknikal
+Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema.
+Isa sa mga pag-aangkin ng Microsoft na ang kanilang Windows ay higit na ligtas ay higit na ligtas daw ang Windows XP kaysa sa Linux, at ginagawang 15 ulit na higit na ligtas ang pagkakaroon ng SP2 sa Windows XP ang OS.
+
+Pag-uuri at paggamit
+Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay.
+Bukod pa rito, ang pinakamalaking pag-aangkin ng Microsoft sa panig ng kaligtasan ay nang sinabi nitong ang Windows Vista ang pinakaligtas na OS magpakailanman. Ang pag-aangking ito ay dahil sa pagkakaroon ng Vista ng User Account Control, Internet Explorer 8, BitLocker Drive Encryption at mga teknolohiyang pampagsasalihim.
+
+Makabagong pananaliksik
+Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni.
+
+Tingnan din
+* Dinamika ng pluwido
+* Mekanika ng materya
+* Daloy ng hangin at likido
+
+Mga sanggunian
+^ Mekanika ng materya Technical Monograph Series, Vol. 17, Dinamika ng pluwido.
+^ Pagsusuri sa lagusan ng hangin Standards & Reference Archive (Pagtatasa #421).

@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Fonction de hachage (homonymie).
+
+Fonction de hachage (Applications 19)
+
+Domaine
+Sécurité informatique
+Classification
+Fonction de hachage (Applications)
+Objet principal
+Empreinte numérique de taille fixe
+Méthodologie
+Tests de résistance aux collisions
+Statut
+Primitive cryptographique
+
+Les démonstrations théoriques établissent des bornes strictes de performance sous des hypothèses idéalisées servant de référence aux ingénieurs. Les organisations internationales révisent périodiquement les critères d'essai pour intégrer les avancées métrologiques et les exigences de sécurité. Les contraintes économiques et logistiques déterminent fréquemment le rythme d'adoption des nouvelles technologies dans les infrastructures publiques. Les commissions internationales harmonisent la nomenclature afin que la terminologie technique demeure claire dans toutes les régions.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les gestionnaires de réseau coordonnent les unités de production décentralisées grâce à des algorithmes réagissant en quelques millisecondes. Dans les corridors urbains denses, une planification intégrée réduit la congestion, limite la consommation d'énergie et augmente la capacité du réseau. Les plateformes d'observation spatiale acquièrent des images multispectrales révélant de subtils gradients géographiques. Les analyses de cycle de vie prennent en compte l'extraction des matières premières, les émissions en service et le recyclage final.
+↑ « iPhone - Comparer les modèles - Apple (FR) », sur Apple (consulté le 10 octobre 2015)
+
+Caractéristiques techniques
+Des verrouillages de sécurité redondants assurent un fonctionnement dégradé maîtrisé en cas de défaillance imprévue. Les progrès dans la précision de fabrication ont accru la fiabilité des composants tout en réduisant les coûts sur l'ensemble du cycle de vie. Les données empiriques confirment que des améliorations progressives de conception génèrent des gains durables d'efficacité. À travers les archives historiques, les savants ont documenté des cycles récurrents et des anomalies régionales bien avant l'apparition des théories quantitatives.
+↑ Aux États-Unis, plusieurs scandales d'importance sont désignés par un nom se terminant par « gate » : scandale du Watergate, Monicagate ou Irangate.
+
+Classification et applications
+Les procédures diagnostiques associent l'imagerie non invasive à l'inférence statistique pour distinguer les variations normales des anomalies. La restauration du patrimoine s'appuie sur des essais non destructifs permettant d'analyser les matériaux anciens sans altérer l'édifice. Les variations de température ambiante, de pression et de composition entraînent des modifications mesurables des indicateurs physiques et biologiques. Les programmes de conservation privilégient la continuité des habitats et la diversité génétique pour maintenir la résilience écologique.
+↑ « Lesson 2 - Windows NT System Overview », Microsoft TechNet, Microsoft (consulté le 25 novembre 2014)
+
+Recherche contemporaine
+Les évaluations quantitatives prennent en compte aussi bien le rendement immédiat que les effets cumulatifs sur plusieurs années d'observation. Les audits d'infrastructures publiques évaluent régulièrement l'usure mécanique et la conformité aux normes de résilience. La numérisation haute résolution préserve les archives fragiles tout en permettant l'indexation automatisée des textes. L'examen détaillé de fonction de hachage met en évidence des relations complexes entre les propriétés locales et la dynamique globale du système.
+
+Voir aussi
+* Fonction de hachage
+* Sécurité informatique
+* Empreinte numérique de taille fixe
+
+Notes et références
+^ Sécurité informatique Technical Monograph Series, Vol. 19, Fonction de hachage.
+^ Tests de résistance aux collisions Standards & Reference Archive (Applications #468).

@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Metal na transisyon, tingnan ang Metal na transisyon (paglilinaw).
+
+Metal na transisyon (Pagtatasa 16)
+
+Larangan
+Kimikang inorganiko
+Pag-uuri
+Metal na transisyon (Pagtatasa)
+Pangunahing tuon
+Iba't ibang estado ng oksidasyon
+Pamamaraan
+Kompleks na koordinasyon
+Katayuan
+Pangkat sa talahanayan
+
+Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik.
+Sa mga rumaraang taon, ilan nang ulit na iginigiit ng Microsoft na ang kanilang kaparaanang pampamamalakad ay higit na higit na ligtas; mayroong ilang sumasang-ayon sa Microsoft ngunit totoong maraming tumututol.
+
+Mga katangiang teknikal
+Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema.
+Ngayon ang pinakabagong bersyon ng Windows ay isang tagalingkod. Ito ang Windows Server 2008, isang OS na pantagalingkod na inilabas sa ilalim ng walong pagkakalimbag noong Pebrero 27, 2008, bagaman ipinangako ng Microsoft na ilalabas nito ang OS sa huling bahagi ng 2007. Ang OS na ito ay ipinagbuti nang limang taon, at ang kasunod ng Windows Server 2003. Ayon sa Microsoft, nilalayon ng Server 2008 na bawasan ang ginagastos na oras sa pagtatrabaho, tulungang mabilis na makaangkop ang mga bahay-kalakal sa mga pangangailangan, at dagdagan ang kaligtasan. Maganda ang mga kritisismong natanggap ng Windows Server 2008, at totoong nagtatampok ang OS ng dagdag na kaligtasan; isa rito ang pangangangailangan ng pagtatakda ng isang "matatag" na hudyat, isang hudyat na naglalaman ng mga bilang, tanda at titik, bago makalagda sa isang panagutan. Kahit batay ito sa Windows Vista, higit na maayos ang pagtakbo nito.
+
+Pag-uuri at paggamit
+Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan.
+Ayon sa Patnugot ng Estratehiyang Pangkaligatasan Jeff Jones ng Microsoft, higit na ligtas pa rin ang Microsoft kung ihahambing sa ibang mga OS, at dito ipinaghambing niya ang Linux at Apple laban sa Windows; matinding tinutulan ito ng pamayanang Linux. Ayon sa kanila, hindi katulad ng Microsoft, na inaayos ang mga suliranin ng Windows nang patago, inilalathala ng Linux ang bawat pagsasaayos na kanila ginagawa sa Linux kaya, hindi katulad ng Linux, kakaunti lamang ang nakakaalam ng mga suliranin ng Windows, at kung ang isang OS ay ligtas na, hindi na ito nangangailangan pa ng mga pagsasaayos at dagdag mula sa manggagawa nito, isang bagay na sinasalungat palagi ng Microsoft sa kanilang palagiang paglalabas ng mga pagsasaayos sa Windows.
+
+Makabagong pananaliksik
+Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+
+Tingnan din
+* Metal na transisyon
+* Kimikang inorganiko
+* Iba't ibang estado ng oksidasyon
+
+Mga sanggunian
+^ Kimikang inorganiko Technical Monograph Series, Vol. 16, Metal na transisyon.
+^ Kompleks na koordinasyon Standards & Reference Archive (Pagtatasa #384).

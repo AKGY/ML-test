@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Dynamique des fluides (homonymie).
+
+Dynamique des fluides (Principes 1)
+
+Domaine
+Mécanique des milieux continus
+Classification
+Dynamique des fluides (Principes)
+Objet principal
+Écoulements de Navier-Stokes
+Méthodologie
+Essais en soufflerie
+Statut
+Science physique
+
+Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité.
+L'iPhone 4 a été annoncé à la conférence du 7 juin 2010 (en même temps que iOS 4) par Steve Jobs et dispose, par rapport au modèle 3GS, d'une définition d'écran quadruplée (960 × 640 pixels contre 480 × 320 pixels) appelé écran Retina, d'un flash LED, d'une caméra en façade pour la visioconférence via FaceTime (ne fonctionne qu'en Wi-Fi puis en 3G sous iOS 6) et d'un design général revu.
+
+Caractéristiques techniques
+Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables.
+La version 3.1 poussa la qualité un peu plus loin en remplaçant Adobe Type Manager par TrueType. Une version 3.11 (Windows for Workgroups) intégra de façon native l'usage du réseau local.
+
+Classification et applications
+Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure.
+Dans la mise à jour iOS 5 dévoilée le 6 juin 2011 lors de la WWDC 2011, l'application iPod se voit divisée en deux applications : Musique et Vidéos, comme sur l'iPod touch.
+
+Recherche contemporaine
+Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique.
+
+Voir aussi
+* Dynamique des fluides
+* Mécanique des milieux continus
+* Écoulements de Navier-Stokes
+
+Notes et références
+^ Mécanique des milieux continus Technical Monograph Series, Vol. 1, Dynamique des fluides.
+^ Essais en soufflerie Standards & Reference Archive (Principes #21).

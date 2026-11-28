@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Commutation de paquets (homonymie).
+
+Commutation de paquets (Modèles 2)
+
+Domaine
+Réseaux informatiques
+Classification
+Commutation de paquets (Modèles)
+Objet principal
+Acheminement de données
+Méthodologie
+Architecture en couches
+Statut
+Norme mondiale
+
+Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires.
+Le développement de l’iPhone a, selon Steve Jobs, pris deux ans et demi, et le PDG d’Apple a présenté l’appareil le 9 janvier 2007 au discours d’ouverture du salon professionnel Macworld, à San Francisco. La rumeur selon laquelle l’entreprise travaillait sur un téléphone mobile intégrant des fonctionnalités similaires à celle de l’iPod courait depuis déjà près d’un an. En septembre 2005, Apple, Motorola et Cingular avaient présenté le ROKR, un téléphone mobile compatible avec le logiciel iTunes d’Apple. L’appareil n’avait toutefois connu qu’un succès très mitigé, entaché de problèmes techniques de synchronisation avec iTunes (Motorola lança par la suite une nouvelle version de son RAZR, lui aussi compatible avec iTunes, mais sans grande publicité).
+
+Caractéristiques techniques
+Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Dans la littérature scientifique contemporaine, l'étude approfondie de commutation de paquets repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées.
+Windows NT commencé en 1996, permet à Microsoft d'assoir Windows dans les entreprises, suivi par Windows 2000.
+
+Classification et applications
+Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance.
+La deuxième branche, dite branche Windows NT (Windows NT 3.1, NT 4.0, puis Windows 2000), est apparue en 1993. C’est un développement repartant de zéro, destiné aux ordinateurs personnels, aux serveurs et à des ordinateurs non compatibles PC. Elle a d’abord été utilisée dans les entreprises. Avec Windows XP, sorti en 2001, qui continue la branche Windows NT, cette branche est désormais aussi grand public, et se poursuit avec Windows Vista, Windows 7 et Windows 8 et Windows 10 ;
+
+Recherche contemporaine
+Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets.
+
+Voir aussi
+* Commutation de paquets
+* Réseaux informatiques
+* Acheminement de données
+
+Notes et références
+^ Réseaux informatiques Technical Monograph Series, Vol. 2, Commutation de paquets.
+^ Architecture en couches Standards & Reference Archive (Modèles #27).

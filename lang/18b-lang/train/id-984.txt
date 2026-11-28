@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Feromagnetisme, lihat Feromagnetisme (disambiguasi).
+
+Feromagnetisme (Struktur 16)
+
+Bidang
+Elektromagnetisme
+Klasifikasi
+Feromagnetisme (Struktur)
+Fokus utama
+Penyelarasan magnetik spontan
+Metodologi
+Pengukuran histeresis
+Status
+Sifat material
+
+Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa. Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang. Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Apabila gangguan dari luar melampaui ambang batas kritis, sistem akan mengalami peralihan cepat menuju konfigurasi kesetimbangan baru.
+Kultivar apel lama biasanya berbentuk ganjil, serta memiliki berbagai tekstur dan warna. Beberapa orang merasa bahwa apel lama lebih enak daripada kultivar modern, tetapi mengalami masalah lain yang menjadi kurang sesuai untuk diperdagangkan, seperti hasil produksi yang rendah, kerentanan terhadap penyakit, atau kurang tahan lama dalam penyimpanan atau transportasi.
+
+Karakteristik teknis
+Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat. Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier.
+Pusat keragaman genus Malus adalah di Turki timur. Pohon apel mungkin merupakan tumbuhan awal yang menjadi tanaman pertanian; buah-buahannya diperbaiki melalui proses seleksi selama ribuan tahun. Iskandar Agung dihargai karena menemukan tumbuhan apel kerdil di Asia Kecil pada tahun 300 SM. Apel musim dingin, yang dipetik pada akhir musim gugur dan disimpan dalam suhu yang sedikit melebihi titik beku, telah menjadi makanan penting di Asia dan Eropa selama ribuan tahun, dan juga di Argentina dan Amerika Serikat sejak kedatangan bangsa Eropa.
+
+Klasifikasi dan penerapan
+Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam. Arsitektur sistem modular memudahkan penggantian komponen serta pembaruan bertahap tanpa menghentikan operasi utama.
+Orang mulai pertama kali menanam apel di Asia Tengah. Kini apel berkembang di banyak daerah di dunia yang suhu udaranya lebih dingin. Nama ilmiah pohon apel dalam bahasa Latin ialah Malus domestica. Apel budidaya adalah keturunan dari Malus sieversii asal Asia Tengah, dengan sebagian genom dari Malus sylvestris (apel hutan/apel liar).
+
+Penelitian modern
+Berbeda dengan pendekatan heuristik terdahulu, kerangka kerja masa kini menguraikan interaksi kompleks menjadi variabel keadaan yang mengikuti hukum kekekalan. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya. Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya.
+
+Lihat pula
+* Feromagnetisme
+* Elektromagnetisme
+* Penyelarasan magnetik spontan
+
+Referensi
+^ Elektromagnetisme Technical Monograph Series, Vol. 16, Feromagnetisme.
+^ Pengukuran histeresis Standards & Reference Archive (Struktur #391).

@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Ferromagnétisme (homonymie).
+
+Ferromagnétisme (Normes 4)
+
+Domaine
+Électromagnétisme
+Classification
+Ferromagnétisme (Normes)
+Objet principal
+Alignement magnétique spontané
+Méthodologie
+Mesure d'hystérésis
+Statut
+Propriété matérielle
+
+L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales.
+Steve Jobs présente, après des mois de rumeurs et de spéculations, le tout premier iPhone le 9 janvier 2007. Rétroactivement appelé « iPhone EDGE » ou « iPhone 2G », il est lancé aux États-Unis le 29 juin 2007, avant d'être commercialisé dans quelques pays d'Europe à la fin de cette même année. Il est doté d'un GSM quadri-bande, compatible EDGE. Le magazine Time le nomme « Invention de l'année 2007 ». En France, l'iPhone 2G ou EDGE n'était disponible que sur le réseau Orange.
+
+Caractéristiques techniques
+Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Dans la littérature scientifique contemporaine, l'étude approfondie de ferromagnétisme repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux.
+Cette première mouture, connue durant son développement sous le nom de code « Chicago » et sortie sous le nom de Windows 95, a connu plusieurs évolutions, dont Windows 98 et Windows Me (Millennium Edition), qui ont permis de confirmer la popularité des systèmes d’exploitation de Microsoft. Ses différentes versions ont souffert d’une réputation [réf. nécessaire] d’instabilité et de vulnérabilité aux attaques par les réseaux. En 2001, Microsoft a décidé de mettre un terme à cette branche en sortant Windows NT 5.1 connu sous le nom de Windows XP, plus stable et moins vulnérable [réf. nécessaire]. Voir article Windows 9x
+
+Classification et applications
+Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures.
+Sony 8 Mpx avec Flash (LED), capteur rétro-éclairé, ouverture f/2,4, détection des visages, vidéo en 1080p natif, capteur avant inchangé.
+
+Recherche contemporaine
+Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption.
+
+Voir aussi
+* Ferromagnétisme
+* Électromagnétisme
+* Alignement magnétique spontané
+
+Notes et références
+^ Électromagnétisme Technical Monograph Series, Vol. 4, Ferromagnétisme.
+^ Mesure d'hystérésis Standards & Reference Archive (Normes #91).

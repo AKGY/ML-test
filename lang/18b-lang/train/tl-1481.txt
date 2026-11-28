@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Mekanikang orbital, tingnan ang Mekanikang orbital (paglilinaw).
+
+Mekanikang orbital (Mekanismo 3)
+
+Larangan
+Astrodinamika
+Pag-uuri
+Mekanikang orbital (Mekanismo)
+Pangunahing tuon
+Landas ng mga bagay sa kalawakan
+Pamamaraan
+Numerikal na pagsusuri
+Katayuan
+Aktibong disiplina
+
+Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+Noong Hulyo 12, 2006 naman, inilabas ng Microsoft ang Windows Fundametals for Legacy PCs. Sa katotohanan, isa lamang itong pinamura at pinababang pagkakalimbag ng Windows XP. At dahil dito, ang hitsura nito ay totoong katulad na katulad pa rin ng Windows XP. Ginawa ng Microsoft ang bersyong ito alang-alang sa mga luma at mababagal na mga kompyuter.
+
+Mga katangiang teknikal
+Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+Kahon ng Windows 1.0; pansining hindi pa ito nabubuksan, at nakasulat sa kahong isa itong kapaligirang pampamamalakad
+
+Pag-uuri at paggamit
+Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal.
+50 ulit na higit na maaasahan ang Windows 2000 Professional kaysa sa Windows 98, at 17 ulit na higit na maaasahan kaysa sa Windows NT Workstation 4.0.
+
+Makabagong pananaliksik
+Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa mekanikang orbital ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya.
+
+Tingnan din
+* Mekanikang orbital
+* Astrodinamika
+* Landas ng mga bagay sa kalawakan
+
+Mga sanggunian
+^ Astrodinamika Technical Monograph Series, Vol. 3, Mekanikang orbital.
+^ Numerikal na pagsusuri Standards & Reference Archive (Mekanismo #51).

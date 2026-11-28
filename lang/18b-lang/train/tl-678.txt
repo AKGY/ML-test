@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Sonang bentiko, tingnan ang Sonang bentiko (paglilinaw).
+
+Sonang bentiko (Dinamika 10)
+
+Larangan
+Biyolohiyang pandagat
+Pag-uuri
+Sonang bentiko (Dinamika)
+Pangunahing tuon
+Ekosistema sa ilalim ng dagat
+Pamamaraan
+Malalimang pagsusuri
+Katayuan
+Rehiyong ekolohikal
+
+Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales.
+Noong panahong iyon, si Dave Cutler ay isa rating pinunong arkitekto ng kakatigil lamang na proyektong PRISM, isang proyekto alang-alang sa pagpapabuti ng arkitekturang RISC ng Digital Electronics Corporation at Mica, ang paunang bansag sa kaparaanang pampamamalakad ng naturang arkitekturang pangkompyuter. At noong itinapos ng DEC ang proyekto, agad na kinuha ng Microsoft si Dave Cutler upang gawin ang kaparaanang pampamamalakad. Marami ang naghinalang dinala ni Cutler at ng kanyang kawanian ang ilang bahagi ng kodigo alang-alang sa Mica kaya naman binantaang sakdalin ng DEC ang Microsoft kundi nila itutuloy ang pagtaguyod ng Windows NT alang-alang sa DEC Alpha. Bagaman dito, sabay ding inalis ng Microsoft at Compaq, ang bahay-kalakal na bumili ng DEC noong bumagsak ito, ang pagtaguyod sa isa at isa noong Agosto 1999.
+
+Mga katangiang teknikal
+Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa sonang bentiko ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal.
+Ngayon ang pinakabagong bersyon ng Windows ay isang tagalingkod. Ito ang Windows Server 2008, isang OS na pantagalingkod na inilabas sa ilalim ng walong pagkakalimbag noong Pebrero 27, 2008, bagaman ipinangako ng Microsoft na ilalabas nito ang OS sa huling bahagi ng 2007. Ang OS na ito ay ipinagbuti nang limang taon, at ang kasunod ng Windows Server 2003. Ayon sa Microsoft, nilalayon ng Server 2008 na bawasan ang ginagastos na oras sa pagtatrabaho, tulungang mabilis na makaangkop ang mga bahay-kalakal sa mga pangangailangan, at dagdagan ang kaligtasan. Maganda ang mga kritisismong natanggap ng Windows Server 2008, at totoong nagtatampok ang OS ng dagdag na kaligtasan; isa rito ang pangangangailangan ng pagtatakda ng isang "matatag" na hudyat, isang hudyat na naglalaman ng mga bilang, tanda at titik, bago makalagda sa isang panagutan. Kahit batay ito sa Windows Vista, higit na maayos ang pagtakbo nito.
+
+Pag-uuri at paggamit
+Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema.
+Ayon sa Patnugot ng Estratehiyang Pangkaligatasan Jeff Jones ng Microsoft, higit na ligtas pa rin ang Microsoft kung ihahambing sa ibang mga OS, at dito ipinaghambing niya ang Linux at Apple laban sa Windows; matinding tinutulan ito ng pamayanang Linux. Ayon sa kanila, hindi katulad ng Microsoft, na inaayos ang mga suliranin ng Windows nang patago, inilalathala ng Linux ang bawat pagsasaayos na kanila ginagawa sa Linux kaya, hindi katulad ng Linux, kakaunti lamang ang nakakaalam ng mga suliranin ng Windows, at kung ang isang OS ay ligtas na, hindi na ito nangangailangan pa ng mga pagsasaayos at dagdag mula sa manggagawa nito, isang bagay na sinasalungat palagi ng Microsoft sa kanilang palagiang paglalabas ng mga pagsasaayos sa Windows.
+
+Makabagong pananaliksik
+Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya.
+
+Tingnan din
+* Sonang bentiko
+* Biyolohiyang pandagat
+* Ekosistema sa ilalim ng dagat
+
+Mga sanggunian
+^ Biyolohiyang pandagat Technical Monograph Series, Vol. 10, Sonang bentiko.
+^ Malalimang pagsusuri Standards & Reference Archive (Dinamika #232).

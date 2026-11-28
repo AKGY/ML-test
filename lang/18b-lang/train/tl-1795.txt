@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Kartograpiya, tingnan ang Kartograpiya (paglilinaw).
+
+Kartograpiya (Estruktura 13)
+
+Larangan
+Heomatika
+Pag-uuri
+Kartograpiya (Estruktura)
+Pangunahing tuon
+Paggawa ng mapa sa espasyo
+Pamamaraan
+Pagsusukat ng lupa
+Katayuan
+Praktikal na agham
+
+Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa kartograpiya ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal.
+Ang pinakaunang inilabas na kaparaanang pampamamalakad ng Microsoft ay ang Windows NT 3.1, na ginawa sa arkitekturang Windows NT, isang hanay pang-OS ng Microsoft alang-alang sa pamilihang pantanggapan, ay inilabas noong Hulyo 27, 1993, hindi lumaon nang maghiwalay ng landas ang Microsoft at IBM sa paggawa ng kanilang sari-sariling kaparaanang pampamamalakad.
+
+Mga katangiang teknikal
+Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal.
+50 ulit na higit na maaasahan ang Windows 2000 Professional kaysa sa Windows 98, at 17 ulit na higit na maaasahan kaysa sa Windows NT Workstation 4.0.
+
+Pag-uuri at paggamit
+Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos.
+Noong Marso 28, 2003, inilabas ng Microsoft ang Windows Server 2003 sa mga pamilihan. Ayon sa Microsoft, ang kaparaanang pampamamalakad ay dalawang ulit na higit na mabilis sa lahat ng paggawa nito kung ihahambing sa ibang mga OS. Ito rin daw ay nakakatipid ng 20% sa pangkalahatang gastos, at 50% ang matitipid kung ihahambing sa Windows NT Server 4.0. Ilan sa mga bagay na pinagbutihan dito ay ang Active Directory at mga patakarang pampamamahala nito. Bagaman dito, maging sa pinakabagong bersyon nito, walang pagtaguyod ang OS alang-alang sa maraming programang pangkompyuter, lalo na sa mga programang pantagalingkod kahit sa mga gawa ng Microsoft mismo.
+
+Makabagong pananaliksik
+Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+
+Tingnan din
+* Kartograpiya
+* Heomatika
+* Paggawa ng mapa sa espasyo
+
+Mga sanggunian
+^ Heomatika Technical Monograph Series, Vol. 13, Kartograpiya.
+^ Pagsusukat ng lupa Standards & Reference Archive (Estruktura #320).

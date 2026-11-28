@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Gradiyenteng heotermal, tingnan ang Gradiyenteng heotermal (paglilinaw).
+
+Gradiyenteng heotermal (Prinsipyo 13)
+
+Larangan
+Heotermika
+Pag-uuri
+Gradiyenteng heotermal (Prinsipyo)
+Pangunahing tuon
+Daloy ng init sa ilalim ng lupa
+Pamamaraan
+Pagsukat ng temperatura sa balon
+Katayuan
+Katangian ng planeta
+
+Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit. Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon.
+Ang Windows Live OneCare ay isang antimalwer, nangangahulugang pinupuksa nito ang mga programang hindi nakakabuti sa kompyuter, at pangkalahatang pangmatyag ng buong kompyuter. Dahil sa kakayahan nito laban sa mga adwer, ispamwer at ispaywer, at payrwol, ang pagluluklok nito ay nangangahulugan ng pananalanta ng Windows Defender at Windows Firewall. Ito rin ay hindi nakaluklok nang nakatakda kundi binibili bilang isang bahagi ng Windows Live, isang hanay ng mga yari ng Microsoft.
+
+Mga katangiang teknikal
+Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Ang masusing pagsusuri sa gradiyenteng heotermal ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok.
+Dahil sa suliranin ng mga makapangyarihang panagutang pantagapangasiwa, ang mga bersyong Windows Vista at ang mga sumusunod dito ay niluklukan na ng User Account Control. Ito raw, ayon sa Microsoft, ang nagdulot sa Windows Vista sa pagiging pinakaligtas na OS na ginawa ng Microsoft. Bagaman nakaluklok ang UAC sa Windows Vista nang pangkaraniwan, mailuluklok din ito sa mga naunang bersyon ng Windows mula sa websayt ng Microsoft.
+
+Pag-uuri at paggamit
+Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira.
+Naglalaman ang pahinang ito ng mga simbolo ng PPA sa Unicode. Maaaring makakita ng mga kahon, tandang pananong, o iba pang mga simbolo kung walang suporta.
+
+Makabagong pananaliksik
+Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano.
+
+Tingnan din
+* Gradiyenteng heotermal
+* Heotermika
+* Daloy ng init sa ilalim ng lupa
+
+Mga sanggunian
+^ Heotermika Technical Monograph Series, Vol. 13, Gradiyenteng heotermal.
+^ Pagsukat ng temperatura sa balon Standards & Reference Archive (Prinsipyo #325).

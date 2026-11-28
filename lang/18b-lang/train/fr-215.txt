@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Dendrochronologie (homonymie).
+
+Dendrochronologie (Mécanismes 10)
+
+Domaine
+Paléoclimatologie
+Classification
+Dendrochronologie (Mécanismes)
+Objet principal
+Datation par cernes d'arbres
+Méthodologie
+Analyse de carottes
+Statut
+Méthode chronométrique
+
+Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales.
+L'iPhone a été critiqué pour l'absence de certaines fonctionnalités par rapport à des produits concurrents, comme la radio FM, l'impossibilité d'afficher une vue par semaine dans le calendrier, l'absence d'une option « accusé de réception » pour un message, l'absence de support de Flash dans le navigateur (l'ajout futur de cette fonctionnalité est réellement peu probable, au vu de l'opinion qu'avait Steve Jobs sur ces technologies,, ainsi que de l'aveu d'Adobe de son désintérêt pour ce projet).
+
+Caractéristiques techniques
+Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques.
+Windows XP met aussi en évidence les lacunes de sécurité du système et Microsoft est obligé de revoir intégralement le code de Windows en 2003.
+
+Classification et applications
+La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Dans la littérature scientifique contemporaine, l'étude approfondie de dendrochronologie repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux.
+En 2012, les iPhone sont disponibles chez les quatre grands opérateurs français, Orange, SFR, Bouygues Telecom, et Free Mobile (lancé en janvier de cette année) de même que chez Apple pour tout opérateur.
+
+Recherche contemporaine
+Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées.
+
+Voir aussi
+* Dendrochronologie
+* Paléoclimatologie
+* Datation par cernes d'arbres
+
+Notes et références
+^ Paléoclimatologie Technical Monograph Series, Vol. 10, Dendrochronologie.
+^ Analyse de carottes Standards & Reference Archive (Mécanismes #250).

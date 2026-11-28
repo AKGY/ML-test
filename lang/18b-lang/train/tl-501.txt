@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Ponetika, tingnan ang Ponetika (paglilinaw).
+
+Ponetika (Sistema 8)
+
+Larangan
+Lingguwistika
+Pag-uuri
+Ponetika (Sistema)
+Pangunahing tuon
+Paglikha ng tunog ng pananalita
+Pamamaraan
+Pagsusuring akustiko
+Katayuan
+Empirikal na agham
+
+Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa ponetika ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse.
+Ang taong 2001 ang naging pinakamabuting taon sa Windows. Sa Oktubre 25 ng taong ito, inilabas ng Microsoft ang pinakamabiling kaparaanang pampamamalakad sa kasaysayan, ang Windows XP. At maging ngayon, nananatili pa rin itong pinakamatagumpay sa pamilihan bagaman dalawang taon na mula nang inilabas ang higit na bago nitong bersyon, ang Windows Vista. Nagpapakita rin ng panibagong disenyo ang OS, at inilakip na MSN Messenger.
+
+Mga katangiang teknikal
+Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan.
+Bukod pa rito, ang pinakamalaking pag-aangkin ng Microsoft sa panig ng kaligtasan ay nang sinabi nitong ang Windows Vista ang pinakaligtas na OS magpakailanman. Ang pag-aangking ito ay dahil sa pagkakaroon ng Vista ng User Account Control, Internet Explorer 8, BitLocker Drive Encryption at mga teknolohiyang pampagsasalihim.
+
+Pag-uuri at paggamit
+Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan.
+Ang Microsoft Windows ['maɪˌkɹaʊsɒft 'wɪndəʊs], kilala rin sa katawagang Windows ['wɪndəʊs] o MS-Windows ['ɛmɛs 'wɪndəʊs], ay isang kamag-anakan ng mga operating system na ginawa ng Microsoft. Bagaman sa mga unang bersyon nito ang Windows ay ginawa ng Microsoft bilang isang operating environment at pakikihalubilong makikitang pantagagamit lamang habang halos lahat ng mga paglakad ay sa MS-DOS pa rin isinasalalay, lahat na ng mga sumunod na bersyon nito ay mga OS na. At noong simula rin, ang mga bersyon ng Windows ay ginawa alang-alang sa mga tahanan lamang, at ang mga OS namang pantanggapan ay sa mga bersyon ng Windows NT. Ngunit nagtapos ito noong inilabas ang Windows XP, na nagsanib ng dalawang hanay na pang-OS ng Microsoft, ang Microsoft Windows at ang Windows NT.
+
+Makabagong pananaliksik
+Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+
+Tingnan din
+* Ponetika
+* Lingguwistika
+* Paglikha ng tunog ng pananalita
+
+Mga sanggunian
+^ Lingguwistika Technical Monograph Series, Vol. 8, Ponetika.
+^ Pagsusuring akustiko Standards & Reference Archive (Sistema #183).

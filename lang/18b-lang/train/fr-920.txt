@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Pont suspendu (homonymie).
+
+Pont suspendu (Architecture 7)
+
+Domaine
+Génie civil
+Classification
+Pont suspendu (Architecture)
+Objet principal
+Franchissement de grande portée
+Méthodologie
+Analyse des câbles
+Statut
+Infrastructure
+
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Dans la littérature scientifique contemporaine, l'étude approfondie de pont suspendu repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes.
+Le 6 mars 2008, Steve Jobs a présenté lors d’une conférence au siège social d'Apple à Cupertino, un kit de développement (SDK) pour iPhone destiné à la fois aux professionnels et aux particuliers. Ce dernier est téléchargeable gratuitement sur le site d’Apple et permet de développer des applications pour iPhone et iPod Touch et de les tester dans un simulateur. Une inscription payante au « programme de développement » permet de tester les logiciels sur des machines physiques et donne l’accès à la distribution des applications via les serveurs d’Apple. Ce kit est actuellement utilisé pour développer des logiciels de messagerie instantanée (comme AIM ou MSN Messenger), des utilitaires divers (retouches photos, banques de données pour les professionnels) et bien sûr des jeux. On a pu apercevoir lors de la présentation des jeux vidéo comme Spore (EA Games), Super Monkey Ball (SEGA), ou encore Doodle Jump le célèbre jeu ou il faudra faire sauter le personnage de plateformes en plateformes en inclinant l’iPhone.
+
+Caractéristiques techniques
+L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul.
+Windows 10 marque un nouveau tournant : code partagé avec les téléphones, interface revenant à un menu démarrer sur les PC traditionnels, promotion des applications "universelles" (fonctionnant sur PC et smartphones à condition de posséder un matériel compatible). Cette version est aussi une grande nouveauté en termes de gestion de mises à jour : elles sont permanentes et obligatoires (afin de renforcer la sécurité), et une nouvelle version de Windows doit sortir environ tous les six mois. Un nouvel explorateur remplace Internet Explorer : Edge : celui-ci est sécurisé et rapide mais il y manque de nombreux composants et fonctionnalités pour favoriser son adoption...
+
+Classification et applications
+Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance.
+Le 18 janvier 2011, Apple annonce avoir vendu 16 millions d’iPhone pendant le dernier trimestre de 2010 et le 2 mars, durant le discours inaugural de présentation de l'iPad 2, la marque annonce avoir franchi le cap des 100 millions d’iPhone vendus dans le monde.
+
+Recherche contemporaine
+Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension.
+
+Voir aussi
+* Pont suspendu
+* Génie civil
+* Franchissement de grande portée
+
+Notes et références
+^ Génie civil Technical Monograph Series, Vol. 7, Pont suspendu.
+^ Analyse des câbles Standards & Reference Archive (Architecture #156).

@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Supraconductivité (homonymie).
+
+Supraconductivité (Systèmes 5)
+
+Domaine
+Physique de la matière condensée
+Classification
+Supraconductivité (Systèmes)
+Objet principal
+Résistance électrique nulle
+Méthodologie
+Refroidissement cryogénique
+Statut
+Phénomène quantique
+
+Dans la littérature scientifique contemporaine, l'étude approfondie de supraconductivité repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives.
+L'iPhone 4 a été annoncé à la conférence du 7 juin 2010 (en même temps que iOS 4) par Steve Jobs et dispose, par rapport au modèle 3GS, d'une définition d'écran quadruplée (960 × 640 pixels contre 480 × 320 pixels) appelé écran Retina, d'un flash LED, d'une caméra en façade pour la visioconférence via FaceTime (ne fonctionne qu'en Wi-Fi puis en 3G sous iOS 6) et d'un design général revu.
+
+Caractéristiques techniques
+Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées.
+Le téléphone est vendu exclusivement par AT&T aux États-Unis, T-Mobile en Allemagne et O2 au Royaume-Uni. Environ 10 000 exemplaires du mobile se sont vendus la première journée dans chacun de ces deux derniers pays. En France, quatrième pays à recevoir l’iPhone, Orange est le distributeur exclusif à partir du 28 novembre 2007.
+
+Classification et applications
+Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond.
+Les premiers modèles EDGE (2007), 3G (2008), 3GS (2009), 4 (2010), 4s (2011), 5 (2012), 5c (2013) et 5s (2013) ne sont plus en vente. Seul l'iPhone 6 (2014) et ses successeurs sont encore commercialisés. Les iPhone EDGE, 3G, 3GS et 4 ne bénéficient plus des améliorations logicielles d'iOS depuis le passage respectivement à iOS 3.1.3, 4.2.1, 6.1.6 et 7.1.2 disponibles pour les autres modèles à partir de l'iPhone 4s. L'arrivée en septembre 2015 de l'iPhone 6s et l'iPhone 6s Plus coïncide avec celle du nouveau système d'exploitation iOS 9.
+
+Recherche contemporaine
+Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques.
+
+Voir aussi
+* Supraconductivité
+* Physique de la matière condensée
+* Résistance électrique nulle
+
+Notes et références
+^ Physique de la matière condensée Technical Monograph Series, Vol. 5, Supraconductivité.
+^ Refroidissement cryogénique Standards & Reference Archive (Systèmes #112).

@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Roche sédimentaire (homonymie).
+
+Roche sédimentaire (Conception 7)
+
+Domaine
+Géologie
+Classification
+Roche sédimentaire (Conception)
+Objet principal
+Strates de dépôts minéraux
+Méthodologie
+Datation stratigraphique
+Statut
+Classe lithologique
+
+Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension.
+Le développement de l’iPhone a, selon Steve Jobs, pris deux ans et demi, et le PDG d’Apple a présenté l’appareil le 9 janvier 2007 au discours d’ouverture du salon professionnel Macworld, à San Francisco. La rumeur selon laquelle l’entreprise travaillait sur un téléphone mobile intégrant des fonctionnalités similaires à celle de l’iPod courait depuis déjà près d’un an. En septembre 2005, Apple, Motorola et Cingular avaient présenté le ROKR, un téléphone mobile compatible avec le logiciel iTunes d’Apple. L’appareil n’avait toutefois connu qu’un succès très mitigé, entaché de problèmes techniques de synchronisation avec iTunes (Motorola lança par la suite une nouvelle version de son RAZR, lui aussi compatible avec iTunes, mais sans grande publicité).
+
+Caractéristiques techniques
+Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul.
+Siri, l'assistant vocal intégré nativement sur l'iPhone 4s et les versions postérieures.
+
+Classification et applications
+L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques.
+En juin 2014, Apple annonce avoir vendu plus de 500 millions d'iPhone depuis le lancement en 2007.
+
+Recherche contemporaine
+Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Dans la littérature scientifique contemporaine, l'étude approfondie de roche sédimentaire repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux.
+
+Voir aussi
+* Roche sédimentaire
+* Géologie
+* Strates de dépôts minéraux
+
+Notes et références
+^ Géologie Technical Monograph Series, Vol. 7, Roche sédimentaire.
+^ Datation stratigraphique Standards & Reference Archive (Conception #168).

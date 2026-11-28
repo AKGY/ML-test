@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Gradiyenteng heotermal, tingnan ang Gradiyenteng heotermal (paglilinaw).
+
+Gradiyenteng heotermal (Pamamaraan 2)
+
+Larangan
+Heotermika
+Pag-uuri
+Gradiyenteng heotermal (Pamamaraan)
+Pangunahing tuon
+Daloy ng init sa ilalim ng lupa
+Pamamaraan
+Pagsukat ng temperatura sa balon
+Katayuan
+Katangian ng planeta
+
+Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Ang masusing pagsusuri sa gradiyenteng heotermal ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya.
+Pinagbabawalan ng UAC ang tahasang pagganap ng mga programang gumagamit ng mga kagamitan ng kaparaanan ng kaparaanang pampamamalakad nang walang pahintulot mula sa isang tagapangasiwa. Ito ay dahil pinapatakbo ng UAC ang alin mang panagutan bilang isang pangkaraniwang panagutan, maging pantagapangasiwa man ito. Ito, ayon sa Microsoft, ang bumabawas sa pangkalahatang dulot ng mga birus at iba pang banta.
+
+Mga katangiang teknikal
+Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit.
+Mayroon namang isang pag-aaral na isinaliksik ni Nicholas Petreley, isang manunulat ng mga patungkol sa Linux, na nagsasabing ang Linux naman daw ay higit na ligtas kaysa sa Windows.
+
+Pag-uuri at paggamit
+Sa matataong lungsod, nakatutulong ang maayos na pagpaplano upang mabawasan ang pagsisikip, makatipid sa enerhiya, at mapalawak ang kapasidad. Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales. Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan.
+Ang Windows Live OneCare ay isang antimalwer, nangangahulugang pinupuksa nito ang mga programang hindi nakakabuti sa kompyuter, at pangkalahatang pangmatyag ng buong kompyuter. Dahil sa kakayahan nito laban sa mga adwer, ispamwer at ispaywer, at payrwol, ang pagluluklok nito ay nangangahulugan ng pananalanta ng Windows Defender at Windows Firewall. Ito rin ay hindi nakaluklok nang nakatakda kundi binibili bilang isang bahagi ng Windows Live, isang hanay ng mga yari ng Microsoft.
+
+Makabagong pananaliksik
+Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli. Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon.
+
+Tingnan din
+* Gradiyenteng heotermal
+* Heotermika
+* Daloy ng init sa ilalim ng lupa
+
+Mga sanggunian
+^ Heotermika Technical Monograph Series, Vol. 2, Gradiyenteng heotermal.
+^ Pagsukat ng temperatura sa balon Standards & Reference Archive (Pamamaraan #50).

@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Ferromagnétisme (homonymie).
+
+Ferromagnétisme (Normes 19)
+
+Domaine
+Électromagnétisme
+Classification
+Ferromagnétisme (Normes)
+Objet principal
+Alignement magnétique spontané
+Méthodologie
+Mesure d'hystérésis
+Statut
+Propriété matérielle
+
+Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique.
+Le 6 mars 2008, Steve Jobs a présenté lors d’une conférence au siège social d'Apple à Cupertino, un kit de développement (SDK) pour iPhone destiné à la fois aux professionnels et aux particuliers. Ce dernier est téléchargeable gratuitement sur le site d’Apple et permet de développer des applications pour iPhone et iPod Touch et de les tester dans un simulateur. Une inscription payante au « programme de développement » permet de tester les logiciels sur des machines physiques et donne l’accès à la distribution des applications via les serveurs d’Apple. Ce kit est actuellement utilisé pour développer des logiciels de messagerie instantanée (comme AIM ou MSN Messenger), des utilitaires divers (retouches photos, banques de données pour les professionnels) et bien sûr des jeux. On a pu apercevoir lors de la présentation des jeux vidéo comme Spore (EA Games), Super Monkey Ball (SEGA), ou encore Doodle Jump le célèbre jeu ou il faudra faire sauter le personnage de plateformes en plateformes en inclinant l’iPhone.
+
+Caractéristiques techniques
+La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Dans la littérature scientifique contemporaine, l'étude approfondie de ferromagnétisme repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation.
+Cherchant à s’imposer sur le marché en pleine croissance des assistants personnels (PDA), Microsoft a développé une version légère de son système d’exploitation et s’est associé aux grands constructeurs d’ordinateurs personnels pour pénétrer ce marché jusque là dominé par Palm. Les produits exploitant ce type de plate-forme sont appelés Pocket PC. Adapté aux contraintes de ces machines (affichage, mémoire), Windows CE présente une interface similaire à celle de systèmes d’exploitation pour PC bien que son noyau soit différent.
+
+Classification et applications
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens.
+La troisième branche, parfois appelée branche Windows 9x, est apparue en 1995 et a existé parallèlement avec la branche NT. Cette branche a débuté avec Windows 95, suivi de Windows 98 et Windows Me. Elle était plus connue du grand public et avait pour vocation de remplacer la première branche. C’est la première branche grand public compatible 32 bits. L'interface graphique était compatible avec le mode 32-bits mais basée sur l'OS MS-DOS (en version 7.1) nativement 16-bits avec néanmoins l'ajout de quelques modes de gestion améliorée de la mémoire ;
+
+Recherche contemporaine
+Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité.
+
+Voir aussi
+* Ferromagnétisme
+* Électromagnétisme
+* Alignement magnétique spontané
+
+Notes et références
+^ Électromagnétisme Technical Monograph Series, Vol. 19, Ferromagnétisme.
+^ Mesure d'hystérésis Standards & Reference Archive (Normes #466).

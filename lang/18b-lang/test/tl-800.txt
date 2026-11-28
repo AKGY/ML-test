@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Enerhiya ng pagtaas ng tubig, tingnan ang Enerhiya ng pagtaas ng tubig (paglilinaw).
+
+Enerhiya ng pagtaas ng tubig (Kontrol 3)
+
+Larangan
+Inhenyeriya pandagat
+Pag-uuri
+Enerhiya ng pagtaas ng tubig (Kontrol)
+Pangunahing tuon
+Paglikha ng kuryente mula sa agos
+Pamamaraan
+Pagmomodelo ng tubig-dagat
+Katayuan
+Nababalik na yaman
+
+Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya. Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Ang masusing pagsusuri sa enerhiya ng pagtaas ng tubig ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan.
+Ang bagong bersyon ng Internet Explorer na nakaluklok sa Windows Vista ay tumatakbo na sa ilalim ng "Protected Mode", na pumipigil sa mga programa at iba pang galing sa Internet sa paggagalaw sa kompyuter nang walang pahintulot mula sa tagagamit.
+
+Mga katangiang teknikal
+Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura.
+Domains · Active Directory · DNS · Group Policy · Roaming user profiles · Distributed Transaction Coordinator · SharePoint Services · Windows Media Services · Rights Management Services · IIS · Terminal Services · WSUS · Network Access Protection · DFS Replication
+
+Pag-uuri at paggamit
+Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Sa matataong lungsod, nakatutulong ang maayos na pagpaplano upang mabawasan ang pagsisikip, makatipid sa enerhiya, at mapalawak ang kapasidad.
+NTFS (Tahasang kawing, Salikop, Mount Point, Hiwalayan, Symbolong kawing, TxF, EFS) · FAT32·FAT16·FAT12 · exFAT · CDFS · UDF · DFS · IFS
+
+Makabagong pananaliksik
+Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli.
+
+Tingnan din
+* Enerhiya ng pagtaas ng tubig
+* Inhenyeriya pandagat
+* Paglikha ng kuryente mula sa agos
+
+Mga sanggunian
+^ Inhenyeriya pandagat Technical Monograph Series, Vol. 3, Enerhiya ng pagtaas ng tubig.
+^ Pagmomodelo ng tubig-dagat Standards & Reference Archive (Kontrol #66).

@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Bahura ng korales, tingnan ang Bahura ng korales (paglilinaw).
+
+Bahura ng korales (Sintesis 20)
+
+Larangan
+Ekolohiyang pandagat
+Pag-uuri
+Bahura ng korales (Sintesis)
+Pangunahing tuon
+Estrukturang gawa ng mga korales
+Pamamaraan
+Pagsusuri ng buhay-dagat
+Katayuan
+Ekosistema sa baybayin
+
+Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Ang masusing pagsusuri sa bahura ng korales ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema.
+Windows Server · SQL Server · IIS · Exchange · BizTalk · Commerce · ISA Server · Systems Management · System Center · Licensing Services
+
+Mga katangiang teknikal
+Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya.
+NTFS (Tahasang kawing, Salikop, Mount Point, Hiwalayan, Symbolong kawing, TxF, EFS) · FAT32·FAT16·FAT12 · exFAT · CDFS · UDF · DFS · IFS
+
+Pag-uuri at paggamit
+Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo.
+Ang Windows Defender, dating kilala bilang Windows AntiSpyware, ay isang nakaluklok na programa sa Windows Vista, ngunit maaari ring mailuklok sa Windows XP, na punong panlaban sa mga adwer, ispaywer at ispamwer. Ilan sa mga kagamitan nito ang Microsoft SpyNet, isang lambat-lambat ng Microsoft na kumukuha ng kaalaman mula sa mga kasapi nito upang madaling makaalam ng mga bagong banta at malutas ito, at ang Software Explorer, isang bahagi ng Defender na pinapahintulutan ang mga tagagamit nitong usisain ang mga programang tumatakbo sa kasalukuyan at nang nakatakda sa kanilang kompyuter. Binansagan din ito ng ZDNet bilang pinakamabuting libreng panlabang-ispaywer. Ngunit bagaman dito, mayroong ilang kabagalan ang pagtakbo nito.
+
+Makabagong pananaliksik
+Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan.
+
+Tingnan din
+* Bahura ng korales
+* Ekolohiyang pandagat
+* Estrukturang gawa ng mga korales
+
+Mga sanggunian
+^ Ekolohiyang pandagat Technical Monograph Series, Vol. 20, Bahura ng korales.
+^ Pagsusuri ng buhay-dagat Standards & Reference Archive (Sintesis #498).

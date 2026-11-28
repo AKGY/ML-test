@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Estwaryo, tingnan ang Estwaryo (paglilinaw).
+
+Estwaryo (Sukatan 2)
+
+Larangan
+Heograpiyang baybayin
+Pag-uuri
+Estwaryo (Sukatan)
+Pangunahing tuon
+Paghahalo ng tubig-tabang at alat
+Pamamaraan
+Pagsusuri ng latak
+Katayuan
+Sona ng paglipat
+
+Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+Naglabas din ng mga pagpapabuti ang Microsoft alang-alang sa Windows. Ang Windows 3.11 ay halos kaparang-kapara ng Windows 3.1, at nagdagdag lamang ng ilang mga talaksan. Bagaman dito, marami pa ring mga sirang matatagpuan sa Windows 3.1 ang matatagpuan pa rin sa Windows 3.11.
+
+Mga katangiang teknikal
+Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan.
+50 ulit na higit na maaasahan ang Windows 2000 Professional kaysa sa Windows 98, at 17 ulit na higit na maaasahan kaysa sa Windows NT Workstation 4.0.
+
+Pag-uuri at paggamit
+Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo.
+Sa kasalukuyan, ang Windows ang pinakatanyag na kaparaananang pampamamalakad sa buong mundo. Pinanghahawakan sa kasalukuyan ng Microsoft ang 91.13% ng pamilihang pang-OS habang ang hinahawakan ng pinakamalaking katunggali nito sa pamilihan ay 7.82%; ito ang Mac OS ng Apple Inc.. Bagaman sa laki ng agwat na ito, mayroon pa ring ilang nagsasabing ipinapanganiban pa rin ang Windows na bumagsak.
+
+Makabagong pananaliksik
+Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan.
+
+Tingnan din
+* Estwaryo
+* Heograpiyang baybayin
+* Paghahalo ng tubig-tabang at alat
+
+Mga sanggunian
+^ Heograpiyang baybayin Technical Monograph Series, Vol. 2, Estwaryo.
+^ Pagsusuri ng latak Standards & Reference Archive (Sukatan #40).

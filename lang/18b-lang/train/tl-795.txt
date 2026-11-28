@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Semaporo, tingnan ang Semaporo (paglilinaw).
+
+Semaporo (Modelo 17)
+
+Larangan
+Sabayang pagkompyut
+Pag-uuri
+Semaporo (Modelo)
+Pangunahing tuon
+Pagtutugma ng mga proseso
+Pamamaraan
+Atomikong kandado sa memorya
+Katayuan
+Bahagi ng sistema
+
+Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+Ang arkitektura ay ginawa sa ilalim ng pamumuno ni Dave Cutler, ang punong arkitekto sa paggawa ng Windows NT. Ginawa ang Windows NT sa utos ng Microsoft na gumawa siya ng isang bitbiting, magagamit sa iba-ibang mga arkitekturang pangkompyuter, OS/2, at isa ring bitbiting pamalit sa Windows na nananalig sa isang DOS. Ngunit nang ang kanyang pulutong ay matapos, iba na ang kaparaanang kanilang nagawa.
+
+Mga katangiang teknikal
+Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+Ang Apple Inc. (NASDAQ: AAPL), dating Apple Computer Inc., ay isang Amerikanong korporasyong multinasyunal na nakatuon sa pagbalangkas at paggawa ng mga elektronikong pang-konsyumer at produktong software na may kaugnayan dito. Natatag sa Cupertino, California noong 1 Abril 1976, ang Apple ay gumagawa, nagbebenta, at sumusuporta sa isang serye ng mga personal na kompyuter, portable media players, cellphones, computer software, computer hardware at aksesoryang hardware. Noong Setyembre 2007, nagpapatakbo ang kompanya ng mga 200 tingiang tindahan sa limang mga bansa, at isang tindahang nasa internet kung saan tinitinda ang produktong hardware at software. Mabibili naman sa iTunes Store ang mga musika, audiobook, mga laro pang-iPod, bidyong pang-musika, mga kabanata ng mga palabas sa telebisyon, at pelikula na maaaring kunin mula sa web sa pamamagitan ng iTunes sa Mac o Windows, at gayon din sa iPod touch at ang iPhone. Ilan sa mga kilalang produktong hardware ng kompanya ang mga linya ng mga personal na kompyuter na Macintosh, ang mga linya ng mga portable media player na iPod, at ang iPhone. Ilan sa mga produktong software ng Apple ang Mac OS X na operating system, ang iLife na isang software na pang-midya, at Final Cut Studio, isang software panggawa ng propesyunal na pelikula o awdyo.
+
+Pag-uuri at paggamit
+Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales.
+Isa sa mga pag-aangkin ng Microsoft na ang kanilang Windows ay higit na ligtas ay higit na ligtas daw ang Windows XP kaysa sa Linux, at ginagawang 15 ulit na higit na ligtas ang pagkakaroon ng SP2 sa Windows XP ang OS.
+
+Makabagong pananaliksik
+Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento.
+
+Tingnan din
+* Semaporo
+* Sabayang pagkompyut
+* Pagtutugma ng mga proseso
+
+Mga sanggunian
+^ Sabayang pagkompyut Technical Monograph Series, Vol. 17, Semaporo.
+^ Atomikong kandado sa memorya Standards & Reference Archive (Modelo #422).

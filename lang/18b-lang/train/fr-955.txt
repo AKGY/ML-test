@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Ferromagnétisme (homonymie).
+
+Ferromagnétisme (Structure 11)
+
+Domaine
+Électromagnétisme
+Classification
+Ferromagnétisme (Structure)
+Objet principal
+Alignement magnétique spontané
+Méthodologie
+Mesure d'hystérésis
+Statut
+Propriété matérielle
+
+Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques.
+Cherchant à s’imposer sur le marché en pleine croissance des assistants personnels (PDA), Microsoft a développé une version légère de son système d’exploitation et s’est associé aux grands constructeurs d’ordinateurs personnels pour pénétrer ce marché jusque là dominé par Palm. Les produits exploitant ce type de plate-forme sont appelés Pocket PC. Adapté aux contraintes de ces machines (affichage, mémoire), Windows CE présente une interface similaire à celle de systèmes d’exploitation pour PC bien que son noyau soit différent.
+
+Caractéristiques techniques
+Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive.
+L'iPhone a été critiqué pour l'absence de certaines fonctionnalités par rapport à des produits concurrents, comme la radio FM, l'impossibilité d'afficher une vue par semaine dans le calendrier, l'absence d'une option « accusé de réception » pour un message, l'absence de support de Flash dans le navigateur (l'ajout futur de cette fonctionnalité est réellement peu probable, au vu de l'opinion qu'avait Steve Jobs sur ces technologies,, ainsi que de l'aveu d'Adobe de son désintérêt pour ce projet).
+
+Classification et applications
+Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables.
+La version suivante de l’iPhone, l’iPhone 3G, est annoncée le 9 juin 2008 lors de la Worldwide Developers Conference d’Apple. Il reprend presque la même architecture que la première mouture avec en plus le support de la 3G et un GPS fonctionnant avec Google Maps. Il est sorti dans de nombreux pays le 11 juillet 2008 et en France le 17 juillet 2008. Il remplace totalement la première version dès sa sortie.
+
+Recherche contemporaine
+Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Dans la littérature scientifique contemporaine, l'étude approfondie de ferromagnétisme repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension.
+
+Voir aussi
+* Ferromagnétisme
+* Électromagnétisme
+* Alignement magnétique spontané
+
+Notes et références
+^ Électromagnétisme Technical Monograph Series, Vol. 11, Ferromagnétisme.
+^ Mesure d'hystérésis Standards & Reference Archive (Structure #266).

@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Katalisis, tingnan ang Katalisis (paglilinaw).
+
+Katalisis (Aplikasyon 12)
+
+Larangan
+Pisikal na kimika
+Pag-uuri
+Katalisis (Aplikasyon)
+Pangunahing tuon
+Pagpapababa ng enerhiya
+Pamamaraan
+Kinetika sa ibabaw
+Katayuan
+Sintesis sa industriya
+
+Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan.
+Ang mga katangian ng Windows 3.0 ay pinagbutihan pa noong, Abril 6, 1992, inilabas ng Microsoft ang Windows 3.1, isang bagong OS ng Microsoft na batay sa Windows 3.0, na mayroong dagdag na pagsasaayos sa mga suliranin ng Windows 3.0, at pagtaguyod sa mga midya at TrueType. Bagaman marami pa rin itong kulang na katangiang mahahalagang, katulad ng mahahabang pangalang pantalaksan, isang hapag-gawaan, o isang kaparaanang pananggalang mula sa mga talaksang mapanira, matatagpuan lahat sa katunggali nitong OS/2, isang OS na tinulungan ding pagbutihin dati ng Microsoft, ng IBM, naging matagumpay pa rin ito sa pamilihang pang-OS. Ang pangunahing nagdulot nito ay ang kasikatan ng nauna pa nitong bersyon, ang Windows 3.0.
+
+Mga katangiang teknikal
+Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon.
+Noong Mayo 22, 1990, inilabas ng Microsoft ang Windows 3.0, ang ikaapat na bersyon ng Microsoft Windows. Agad itong naging isa sa mga pinakatanyag at mabiling kaparaanang pampamamalakad sa kasaysayan ng Microsoft Windows at ng buong pamilihang pang-OS, at ang mayroong pinakamalaking naiambag sa pagsikat ng Microsoft at Microsoft Windows sa pamilihang panteknolohiya. At malamang ang mga pangunahing dahilan nito ay ito lamang ang nag-iisang bersyon ng Microsoft Windows na mayroong kakayahang tumakbo sa tatlong magkakaibang uri ng alaala.
+
+Pag-uuri at paggamit
+Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa katalisis ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal.
+Sumunod namang inilabas ng Microsoft Windows ang Windows 98 noong Hunyo 25, 1998, unang ginawa noong Mayo 15, 1998. Walang masyadong nagbago sa GUI ng bersyong ito. At nagdagdag lamang ng ilang katangian sa Windows 95, katulad ng higit na malawak na pagtaguyod sa mga hardwer, at paggamit ng Internet Explorer, kung saan sa bersyong ito ay malawak na inilakip sa mga programa ng Microsoft Windows, maging sa Windows Explorer. Ngunit mayroong isang inhinyerong pangkompyuter, na si Shane Brooks, na gumawa ng isang manluluklok, nagngangalang 98Lite, noong Nobyembre 22, 1998 na mayroong kakayahang alisin ang nakalakip na Internet Explorer sa Windows Explorer sa iba-ibang mga bersyon ng Windows, at nagpatunay na kayang tumakbo ng Windows 98 at iba pang mga bersyon ng Windows nang walang Internet Explorer at iba pang inilakip na programa; pinabilis din nito ang pagtakbo ng Windows. Napasinungalingan ang mga pag-aangkin ng Microsoft na hindi maaalis ang Internet Explorer mula sa Windows 98, kung maalis man ito, hindi ito gagana, at kung gumana man ito, tatakbo ito nang napakabagal. Sa katotohanan, ang pag-aalis ng Internet Explorer ay nagbigay ng kabaligtaran ng mga sinabi ng Microsoft, bagaman sa pag-aalis na ito ay hindi na magagamit ang mga bersyon ng Notepad at Wordpad alang-alang sa Windows 98, ngunit malulutas naman ito kung gagamitin ang Notepad at Wordpad alang-alang sa Windows 95 sa Windows 98, at mawawala rin ang Windows Update, na malulutas din sa madaling paraan.
+
+Makabagong pananaliksik
+Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter.
+
+Tingnan din
+* Katalisis
+* Pisikal na kimika
+* Pagpapababa ng enerhiya
+
+Mga sanggunian
+^ Pisikal na kimika Technical Monograph Series, Vol. 12, Katalisis.
+^ Kinetika sa ibabaw Standards & Reference Archive (Aplikasyon #289).

@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Katalisis, tingnan ang Katalisis (paglilinaw).
+
+Katalisis (Modelo 8)
+
+Larangan
+Pisikal na kimika
+Pag-uuri
+Katalisis (Modelo)
+Pangunahing tuon
+Pagpapababa ng enerhiya
+Pamamaraan
+Kinetika sa ibabaw
+Katayuan
+Sintesis sa industriya
+
+Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse.
+Ang taong 2001 ang naging pinakamabuting taon sa Windows. Sa Oktubre 25 ng taong ito, inilabas ng Microsoft ang pinakamabiling kaparaanang pampamamalakad sa kasaysayan, ang Windows XP. At maging ngayon, nananatili pa rin itong pinakamatagumpay sa pamilihan bagaman dalawang taon na mula nang inilabas ang higit na bago nitong bersyon, ang Windows Vista. Nagpapakita rin ng panibagong disenyo ang OS, at inilakip na MSN Messenger.
+
+Mga katangiang teknikal
+Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema.
+Noong Nobyembre 5, 2007 naman, naglabas ang Microsoft ng isang OS na pantagalingkod, ngunit sa pagkakataong ito, ito ay alang-alang naman sa mga tahanan hindi sa mga tanggapan, ito ang Windows Home Server, ang pinakaunang Windows na pantagalingkod na ginawa alang-alang sa mga tahanan. Unang ipinakilala ito ng Microsoft sa Consumer Electronics Show noong Enero 8, 2007. Ilan sa mga itinatampok sa bagong OS ay ang kakayahan nitong gumawa ng mga bak-ap araw-araw ng mga kompyuter alang-alang sa madaliang pagbangon sakaling masira man, at, ayon sa Microsoft, ang pagkakaroon ng isang higit na nakapagitna at buong daan sa mga kompyuter at talaksan nitong nakaugnay sa kompyuter na mayroong Windows Home Server. Ayon din sa Microsoft, ito raw ang sagot sa panininop kung mayroong malaking katipunan ng mga retrato, musika at bidyo.
+
+Pag-uuri at paggamit
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan.
+Isa sa mga pag-aangkin ng Microsoft na ang kanilang Windows ay higit na ligtas ay higit na ligtas daw ang Windows XP kaysa sa Linux, at ginagawang 15 ulit na higit na ligtas ang pagkakaroon ng SP2 sa Windows XP ang OS.
+
+Makabagong pananaliksik
+Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni.
+
+Tingnan din
+* Katalisis
+* Pisikal na kimika
+* Pagpapababa ng enerhiya
+
+Mga sanggunian
+^ Pisikal na kimika Technical Monograph Series, Vol. 8, Katalisis.
+^ Kinetika sa ibabaw Standards & Reference Archive (Modelo #189).

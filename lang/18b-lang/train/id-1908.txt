@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Dinamika fluida, lihat Dinamika fluida (disambiguasi).
+
+Dinamika fluida (Evaluasi 2)
+
+Bidang
+Mekanika kontinuum
+Klasifikasi
+Dinamika fluida (Evaluasi)
+Fokus utama
+Aliran Navier-Stokes
+Metodologi
+Pengujian terowongan angin
+Status
+Ilmu fisika
+
+Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Dalam literatur ilmiah modern, kajian sistematis mengenai dinamika fluida bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa. Penerapan praktis memerlukan perhatian cermat terhadap pelepasan panas, kelelahan material, serta jadwal pemeliharaan berkala. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai.
+Pohon apel merupakan pohon yang kecil dan berdaun gugur, mencapai ketinggian 3 hingga 12 meter, dengan tajuk yang lebar dan biasanya sangat beranting. Daun-daunnya berbentuk lonjong dengan panjang 5 – 12 cm dan lebar 3 - 6 centimeter. Bunga apel mekar di musim semi, bersamaan dengan percambahan daun. Bunganya putih dengan baur merah jambu yang berangsur pudar. Pada bunga, terdapat lima kelopak, dan mencapai diameter 2.5 hingga 3.5 cm. Buahnya masak pada musim gugur, dan biasanya berdiameter 5 hingga 9 centimeter. Inti buah apel memiliki lima gynoecium yang tersusun seperti bintang lima mata, masing-masing berisi satu hingga tiga biji.
+
+Karakteristik teknis
+Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat.
+Kultivar apel lama biasanya berbentuk ganjil, serta memiliki berbagai tekstur dan warna. Beberapa orang merasa bahwa apel lama lebih enak daripada kultivar modern, tetapi mengalami masalah lain yang menjadi kurang sesuai untuk diperdagangkan, seperti hasil produksi yang rendah, kerentanan terhadap penyakit, atau kurang tahan lama dalam penyimpanan atau transportasi.
+
+Klasifikasi dan penerapan
+Tabel referensi lengkap merangkum tetapan terverifikasi, faktor konversi satuan, dan koefisien empiris untuk keperluan rujukan cepat. Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan. Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu. Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang.
+Kultivar apel komersial biasanya lembut tetapi renyah. Selain itu, apel komersial memiliki kulit yang berwarna terang, tidak pirang, mudah diangkut, dapat disimpan lama-lama, produksi tinggi, tahan penyakit, berbentuk 'Red Delicious', dan terasa enak.
+
+Penelitian modern
+Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang. Apabila gangguan dari luar melampaui ambang batas kritis, sistem akan mengalami peralihan cepat menuju konfigurasi kesetimbangan baru. Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Arsitektur sistem modular memudahkan penggantian komponen serta pembaruan bertahap tanpa menghentikan operasi utama.
+
+Lihat pula
+* Dinamika fluida
+* Mekanika kontinuum
+* Aliran Navier-Stokes
+
+Referensi
+^ Mekanika kontinuum Technical Monograph Series, Vol. 2, Dinamika fluida.
+^ Pengujian terowongan angin Standards & Reference Archive (Evaluasi #46).

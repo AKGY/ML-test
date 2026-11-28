@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Potosintesis, tingnan ang Potosintesis (paglilinaw).
+
+Potosintesis (Sintesis 5)
+
+Larangan
+Pisyolohiya ng halaman
+Pag-uuri
+Potosintesis (Sintesis)
+Pangunahing tuon
+Pagbabago ng enerhiya ng liwanag
+Pamamaraan
+Prosesong biokimikal
+Katayuan
+Pangunahing proseso
+
+Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa potosintesis ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema.
+Sumunod namang inilabas ng Microsoft Windows ang Windows 98 noong Hunyo 25, 1998, unang ginawa noong Mayo 15, 1998. Walang masyadong nagbago sa GUI ng bersyong ito. At nagdagdag lamang ng ilang katangian sa Windows 95, katulad ng higit na malawak na pagtaguyod sa mga hardwer, at paggamit ng Internet Explorer, kung saan sa bersyong ito ay malawak na inilakip sa mga programa ng Microsoft Windows, maging sa Windows Explorer. Ngunit mayroong isang inhinyerong pangkompyuter, na si Shane Brooks, na gumawa ng isang manluluklok, nagngangalang 98Lite, noong Nobyembre 22, 1998 na mayroong kakayahang alisin ang nakalakip na Internet Explorer sa Windows Explorer sa iba-ibang mga bersyon ng Windows, at nagpatunay na kayang tumakbo ng Windows 98 at iba pang mga bersyon ng Windows nang walang Internet Explorer at iba pang inilakip na programa; pinabilis din nito ang pagtakbo ng Windows. Napasinungalingan ang mga pag-aangkin ng Microsoft na hindi maaalis ang Internet Explorer mula sa Windows 98, kung maalis man ito, hindi ito gagana, at kung gumana man ito, tatakbo ito nang napakabagal. Sa katotohanan, ang pag-aalis ng Internet Explorer ay nagbigay ng kabaligtaran ng mga sinabi ng Microsoft, bagaman sa pag-aalis na ito ay hindi na magagamit ang mga bersyon ng Notepad at Wordpad alang-alang sa Windows 98, ngunit malulutas naman ito kung gagamitin ang Notepad at Wordpad alang-alang sa Windows 95 sa Windows 98, at mawawala rin ang Windows Update, na malulutas din sa madaling paraan.
+
+Mga katangiang teknikal
+Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal.
+Noong Marso 28, 2003, inilabas ng Microsoft ang Windows Server 2003 sa mga pamilihan. Ayon sa Microsoft, ang kaparaanang pampamamalakad ay dalawang ulit na higit na mabilis sa lahat ng paggawa nito kung ihahambing sa ibang mga OS. Ito rin daw ay nakakatipid ng 20% sa pangkalahatang gastos, at 50% ang matitipid kung ihahambing sa Windows NT Server 4.0. Ilan sa mga bagay na pinagbutihan dito ay ang Active Directory at mga patakarang pampamamahala nito. Bagaman dito, maging sa pinakabagong bersyon nito, walang pagtaguyod ang OS alang-alang sa maraming programang pangkompyuter, lalo na sa mga programang pantagalingkod kahit sa mga gawa ng Microsoft mismo.
+
+Pag-uuri at paggamit
+Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni.
+Noong Pebrero 17, 2000, inilabas ng Microsoft ang Windows 2000, isang kaparaanang pampamamalakad na batay sa arkitekturang NT.. Bagaman noong una, pinagpipilitan ng Microsoft na ilalabas nila ang OS nang Oktubre 6, 1999, o nang alin mang petsa sa 1999. Lubhang ipinagmamalaki ng Microsoft ang OS, kagaya ng nakasaad sa itaas, ngunit walang masyadong nagbago sa OS sa larangan ng GUI, at ang hitsura nito ay kamukhang-kamukha pa rin ng Windows 98 at NT 4.0. Mariin ding iginigiit ng Microsoft na ang Windows 2000 ay alang-alang sa mga tanggapan, at hindi ipinapayo alang-alang sa mga tahanan. Ang dahilang ito ay, bagaman mayroong dagdag na pagtaguyod ang Windows 2000 alang-alang sa hardwer, marami pa ring mga larong pangkompyuter at hardwer ang hindi itinataguyod ng Windows 2000.
+
+Makabagong pananaliksik
+Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal.
+
+Tingnan din
+* Potosintesis
+* Pisyolohiya ng halaman
+* Pagbabago ng enerhiya ng liwanag
+
+Mga sanggunian
+^ Pisyolohiya ng halaman Technical Monograph Series, Vol. 5, Potosintesis.
+^ Prosesong biokimikal Standards & Reference Archive (Sintesis #103).

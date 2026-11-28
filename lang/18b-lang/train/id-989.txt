@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Basis data relasional, lihat Basis data relasional (disambiguasi).
+
+Basis data relasional (Proses 6)
+
+Bidang
+Ilmu komputer
+Klasifikasi
+Basis data relasional (Proses)
+Fokus utama
+Penyimpanan kueri terstruktur
+Metodologi
+Normalisasi himpunan
+Status
+Standar industri
+
+Dalam literatur ilmiah modern, kajian sistematis mengenai basis data relasional bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah. Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Berbeda dengan pendekatan heuristik terdahulu, kerangka kerja masa kini menguraikan interaksi kompleks menjadi variabel keadaan yang mengikuti hukum kekekalan. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa. Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya.
+Meskipun buah terlarang dalam Kitab Kejadian tidak diidentifikasi, namun banyak penganut Kristen percaya bahwa buah itu adalah apel yang digunakan Hawa untuk membujuk Adam agar mencobanya. Hal ini mungkin merupakan akibat dari para pelukis zaman Renaissance yang menambahkan unsur mitologi Yunani dalam adegan Injil (meskipun adakalanya apel diganti oleh buah delima menurut interpretasi pihak tertentu). Dalam hal ini, buah terlarang Firdaus menjadi apel karena dipengaruhi kisah apel emas dari Kebun Hesperides. Justru itu, dalam kisah Kejadian, apel menjadi lambang pengetahuan, hidup abadi, godaan, kejatuhan manusia karena dosa, dan dosa itu sendiri. Dalam bahasa Latin, kata untuk "apel" dan "kejahatan" adalah serupa dalam bentuk tunggal (malus-apel, malum-jahat), dan identik dalam bentuk jamak (mala), dan mungkin ini juga yang memengaruhi gagasan apel sebagai buah terlarang dalam Alkitab.
+
+Karakteristik teknis
+Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat. Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Arsitektur sistem modular memudahkan penggantian komponen serta pembaruan bertahap tanpa menghentikan operasi utama.
+Atalanta, juga dari mitologi Yunani, berlomba dengan teman pelamarnya dalam upaya menghindari pernikahan. Ia mengatasi mereka semua kecuali Hippomenes (atau Melanion, nama yang mungkin berasal darimelon, yaitu kata Yunani yang berarti "apel" atau buah-buahan umumnya), yang mengalahkannya bukan karena kecepatan tetapi dengan cara licik. Hippomenes sadar bahwa dirinya tidak dapat memenangkan perlombaan secara adil, sehingga ia menggunakan tiga apel emas (karunia Aphrodite, dewi cinta) untuk memindahkan perhatian Atalanta. Setelah berlari secepat mungkin sambil memanfaatkan ketiga apel itu, Hippomenes akhirnya berhasil memenangkan perlombaan dan hati Atalanta.
+
+Klasifikasi dan penerapan
+Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam. Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis.
+Lebih jauh lagi, Davidson menunjuk frasa "Apel Hel" yang digunakan dalam puisi abad ke-11 buatan skald Thorbiorn Brúnarson. Ia menyatakan bahwa frasa tersebut mungkin merupakan tanda bahwa apel diduga sebagai makanan orang mati oleh sang skald. Lebih lagi, Davidson mencatat bahwa dewi Jermanik Nehalennia kadang-kadang digambarkan dengan apel dan paralelnya ada pada kisah-kisah Irlandia awal. Ia menyatakan bahwa sementara penanaman apel di Eropa Utara telah ada semenjak masa Kekaisaran Romawi dan datang ke Eropa dari Timur Dekat, varietas apel yang tumbuh di Eropa Utara berbentuk kecil dan terasa pahit. Davidson menyimpulkan bahwa dalam figur Iðunn, "kita harus memiliki bayangan kabur mengenai simbol lama: dewi pelindung buah pemberi kehidupan dari dunia lain."
+
+Penelitian modern
+Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu. Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi. Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan. Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang.
+
+Lihat pula
+* Basis data relasional
+* Ilmu komputer
+* Penyimpanan kueri terstruktur
+
+Referensi
+^ Ilmu komputer Technical Monograph Series, Vol. 6, Basis data relasional.
+^ Normalisasi himpunan Standards & Reference Archive (Proses #136).

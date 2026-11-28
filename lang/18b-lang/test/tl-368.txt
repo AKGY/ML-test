@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Espektroskopiya, tingnan ang Espektroskopiya (paglilinaw).
+
+Espektroskopiya (Prinsipyo 16)
+
+Larangan
+Kimikang analitiko
+Pag-uuri
+Espektroskopiya (Prinsipyo)
+Pangunahing tuon
+Ugnayan ng liwanag at materya
+Pamamaraan
+Paghihiwalay ng haba ng daluyong
+Katayuan
+Paraang diagnostiko
+
+Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Sa matataong lungsod, nakatutulong ang maayos na pagpaplano upang mabawasan ang pagsisikip, makatipid sa enerhiya, at mapalawak ang kapasidad.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo.
+Ballmer · Cash · Dublon · Gates · Gilmartin · Hastings · Marquardt · Noski · Panke · Shirley
+
+Mga katangiang teknikal
+Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit.
+UAC · BitLocker · Defender · DEP · Protected Media Path · Mandatory Integrity Control · UIPI · Windows Firewall · Security Center
+
+Pag-uuri at paggamit
+Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya.
+Dahil sa Windows Life-Cycle Policy, isang patakaran pampagtaguyod ng Microsoft, pinapatid ng Microsoft ang pagtaguyod sa mga bersyon ng Windows matapos ang 4 na taon pagkatapos ng malawakang pagkaroon nito sa pamilihan. Bagaman mayroong ilang kataliwasan kung saan pinapahaba pa ng Microsoft ang pagtaguyod sa mga bersyon ng Windows na totoong mabili nang ilang taon, kagaya ng Windows 2000, na ang pagtaguyod mula sa Microsoft ay pinahaba hanggang Hunyo 30, 2010.
+
+Makabagong pananaliksik
+Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan. Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira.
+
+Tingnan din
+* Espektroskopiya
+* Kimikang analitiko
+* Ugnayan ng liwanag at materya
+
+Mga sanggunian
+^ Kimikang analitiko Technical Monograph Series, Vol. 16, Espektroskopiya.
+^ Paghihiwalay ng haba ng daluyong Standards & Reference Archive (Prinsipyo #396).

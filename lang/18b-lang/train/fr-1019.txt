@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Thermodynamique (homonymie).
+
+Thermodynamique (Normes 8)
+
+Domaine
+Physique classique
+Classification
+Thermodynamique (Normes)
+Objet principal
+Transferts thermiques
+Méthodologie
+Mécanique statistique
+Statut
+Loi fondamentale
+
+Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées.
+Dès juin 2008, les développeurs distribuent leurs applications à travers un portail dédié sur iPhone : App Store. Les développeurs ont le choix du prix sachant qu'Apple prélève une commission de 30 %, cependant Apple propose aux développeurs qui désirent distribuer leurs applications gratuitement de pouvoir le faire sans aucuns frais autres que l’inscription au « programme de développement » (99 USD).
+
+Caractéristiques techniques
+Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation.
+Appels : en touchant du doigt et en faisant glisser noms et numéros dans la liste de contacts, des favoris, des appels récents.
+
+Classification et applications
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures.
+Le développement de l’iPhone a, selon Steve Jobs, pris deux ans et demi, et le PDG d’Apple a présenté l’appareil le 9 janvier 2007 au discours d’ouverture du salon professionnel Macworld, à San Francisco. La rumeur selon laquelle l’entreprise travaillait sur un téléphone mobile intégrant des fonctionnalités similaires à celle de l’iPod courait depuis déjà près d’un an. En septembre 2005, Apple, Motorola et Cingular avaient présenté le ROKR, un téléphone mobile compatible avec le logiciel iTunes d’Apple. L’appareil n’avait toutefois connu qu’un succès très mitigé, entaché de problèmes techniques de synchronisation avec iTunes (Motorola lança par la suite une nouvelle version de son RAZR, lui aussi compatible avec iTunes, mais sans grande publicité).
+
+Recherche contemporaine
+Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre.
+
+Voir aussi
+* Thermodynamique
+* Physique classique
+* Transferts thermiques
+
+Notes et références
+^ Physique classique Technical Monograph Series, Vol. 8, Thermodynamique.
+^ Mécanique statistique Standards & Reference Archive (Normes #179).

@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Fotosintesis, lihat Fotosintesis (disambiguasi).
+
+Fotosintesis (Dinamika 13)
+
+Bidang
+Fisiologi tumbuhan
+Klasifikasi
+Fotosintesis (Dinamika)
+Fokus utama
+Konversi energi cahaya
+Metodologi
+Jalur biokimia
+Status
+Proses fundamental
+
+Dalam literatur ilmiah modern, kajian sistematis mengenai fotosintesis bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya. Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa.
+Kisah apel terdapat dalam berbagai tradisi keagamaan, baik sebagai benda mistik maupun terlarang. Salah satu masalah yang dihadapi ketika mengidentifikasi apel dalam keagamaan, mitologi dan cerita rakyat, adalah bahwa kata "apel" digunakan sebagai istilah umum untuk segala buah-buahan asing selain berry, dan termasuk kacang, hingga abad ke-17. Misalnya, dalam mitologi Yunani, Herakles diharuskan pergi ke Kebun Hesperides untuk memetik apel emas dari Pokok Kehidupan di tengah-tengah kebun itu sebagai satu dari dua belas tugasnya.
+
+Karakteristik teknis
+Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi. Berbeda dengan pendekatan heuristik terdahulu, kerangka kerja masa kini menguraikan interaksi kompleks menjadi variabel keadaan yang mengikuti hukum kekekalan.
+Dewi perselisihan Yunani, Eris, kecewa setelah disisihkan dari upacara pernikahan Peleus dan Thetis, lalu membalas dengan melontarkan apel emas yang terukir kata Καλλίστη (Kalliste, 'untuk yang tercantik'), ke dalam pernikahan itu. Apel itu dituntut oleh tiga dewi, yaitu Hera, Athena, dan Aphrodite. Paris dari Troy diangkat untuk memilih penerimanya. Setelah disuap oleh Hera dan Athena, Aphrodite memikat Paris dengan perempuan paling jelita di dunia, yaitu Helen dari Sparta. Paris memberikan apel itu ke Aphrodite, maka secara tidak langsung memicu Perang Troya.
+
+Klasifikasi dan penerapan
+Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang. Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Apabila gangguan dari luar melampaui ambang batas kritis, sistem akan mengalami peralihan cepat menuju konfigurasi kesetimbangan baru.
+Di Yunani kuno, apel adalah buah suci dewi Aphrodite, maka tindakan melempar apel ke arah seseorang adalah simbol pernyataan cinta kepadanya; begitu juga, orang menyambut apel merupakan lambang penerimaan cinta.
+
+Penelitian modern
+Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat. Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis.
+
+Lihat pula
+* Fotosintesis
+* Fisiologi tumbuhan
+* Konversi energi cahaya
+
+Referensi
+^ Fisiologi tumbuhan Technical Monograph Series, Vol. 13, Fotosintesis.
+^ Jalur biokimia Standards & Reference Archive (Dinamika #303).

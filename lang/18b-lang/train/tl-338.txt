@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Sonang bentiko, tingnan ang Sonang bentiko (paglilinaw).
+
+Sonang bentiko (Proseso 14)
+
+Larangan
+Biyolohiyang pandagat
+Pag-uuri
+Sonang bentiko (Proseso)
+Pangunahing tuon
+Ekosistema sa ilalim ng dagat
+Pamamaraan
+Malalimang pagsusuri
+Katayuan
+Rehiyong ekolohikal
+
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon.
+At sinabi ni Bill Gates na ang kaligtasang ito ng Windows ay dulot ng mga mararaming mananadtad at manunulat ng mga birus, at ang Windows ay higit na magiging ligtas kung higit na marami pang mga mamimili ang magluluklok ng mga pagsasaayos.
+
+Mga katangiang teknikal
+Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento.
+50 ulit na higit na maaasahan ang Windows 2000 Professional kaysa sa Windows 98, at 17 ulit na higit na maaasahan kaysa sa Windows NT Workstation 4.0.
+
+Pag-uuri at paggamit
+Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan.
+Noong Nobyembre 5, 2007 naman, naglabas ang Microsoft ng isang OS na pantagalingkod, ngunit sa pagkakataong ito, ito ay alang-alang naman sa mga tahanan hindi sa mga tanggapan, ito ang Windows Home Server, ang pinakaunang Windows na pantagalingkod na ginawa alang-alang sa mga tahanan. Unang ipinakilala ito ng Microsoft sa Consumer Electronics Show noong Enero 8, 2007. Ilan sa mga itinatampok sa bagong OS ay ang kakayahan nitong gumawa ng mga bak-ap araw-araw ng mga kompyuter alang-alang sa madaliang pagbangon sakaling masira man, at, ayon sa Microsoft, ang pagkakaroon ng isang higit na nakapagitna at buong daan sa mga kompyuter at talaksan nitong nakaugnay sa kompyuter na mayroong Windows Home Server. Ayon din sa Microsoft, ito raw ang sagot sa panininop kung mayroong malaking katipunan ng mga retrato, musika at bidyo.
+
+Makabagong pananaliksik
+Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo.
+
+Tingnan din
+* Sonang bentiko
+* Biyolohiyang pandagat
+* Ekosistema sa ilalim ng dagat
+
+Mga sanggunian
+^ Biyolohiyang pandagat Technical Monograph Series, Vol. 14, Sonang bentiko.
+^ Malalimang pagsusuri Standards & Reference Archive (Proseso #332).

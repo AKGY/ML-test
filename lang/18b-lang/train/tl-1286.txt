@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Peromagnetismo, tingnan ang Peromagnetismo (paglilinaw).
+
+Peromagnetismo (Kontrol 13)
+
+Larangan
+Elektromagnetismo
+Pag-uuri
+Peromagnetismo (Kontrol)
+Pangunahing tuon
+Kusang pagkakahanay ng magnetismo
+Pamamaraan
+Pagsukat ng histeresis
+Katayuan
+Katangian ng materyal
+
+Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+Ang pinakaunang inilabas na kaparaanang pampamamalakad ng Microsoft ay ang Windows NT 3.1, na ginawa sa arkitekturang Windows NT, isang hanay pang-OS ng Microsoft alang-alang sa pamilihang pantanggapan, ay inilabas noong Hulyo 27, 1993, hindi lumaon nang maghiwalay ng landas ang Microsoft at IBM sa paggawa ng kanilang sari-sariling kaparaanang pampamamalakad.
+
+Mga katangiang teknikal
+Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon.
+Pakiragdag ang mga pamanahong pagkukulang upang maayos ang artikulo, at pakitanggal ang suleras na ito kapag tapos na ang pagsasapanahon.
+
+Pag-uuri at paggamit
+Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema.
+Noong Pebrero 17, 2000, inilabas ng Microsoft ang Windows 2000, isang kaparaanang pampamamalakad na batay sa arkitekturang NT.. Bagaman noong una, pinagpipilitan ng Microsoft na ilalabas nila ang OS nang Oktubre 6, 1999, o nang alin mang petsa sa 1999. Lubhang ipinagmamalaki ng Microsoft ang OS, kagaya ng nakasaad sa itaas, ngunit walang masyadong nagbago sa OS sa larangan ng GUI, at ang hitsura nito ay kamukhang-kamukha pa rin ng Windows 98 at NT 4.0. Mariin ding iginigiit ng Microsoft na ang Windows 2000 ay alang-alang sa mga tanggapan, at hindi ipinapayo alang-alang sa mga tahanan. Ang dahilang ito ay, bagaman mayroong dagdag na pagtaguyod ang Windows 2000 alang-alang sa hardwer, marami pa ring mga larong pangkompyuter at hardwer ang hindi itinataguyod ng Windows 2000.
+
+Makabagong pananaliksik
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa peromagnetismo ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema.
+
+Tingnan din
+* Peromagnetismo
+* Elektromagnetismo
+* Kusang pagkakahanay ng magnetismo
+
+Mga sanggunian
+^ Elektromagnetismo Technical Monograph Series, Vol. 13, Peromagnetismo.
+^ Pagsukat ng histeresis Standards & Reference Archive (Kontrol #316).

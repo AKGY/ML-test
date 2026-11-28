@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Dendrochronologie (homonymie).
+
+Dendrochronologie (Évaluation 4)
+
+Domaine
+Paléoclimatologie
+Classification
+Dendrochronologie (Évaluation)
+Objet principal
+Datation par cernes d'arbres
+Méthodologie
+Analyse de carottes
+Statut
+Méthode chronométrique
+
+Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique.
+Les systèmes Windows 95 et suivants furent des évolutions hybrides 16/32 bits des versions Windows 3.0 et 3.1. Ils sont tous construits sur le même modèle de pilotes : les VxD. En 1995, Windows 95 apporta plusieurs améliorations : le multitâche préemptif, la couche réseau inspirée de celle de NT, une interface graphique nouvelle. Ce n’est pas un nouveau système d’exploitation, mais une évolution de Windows 3.1. Windows 95 devait pouvoir fonctionner sur des configurations d’entrée de gamme avec 4 Mo de mémoire vive. La version OSR2 de Windows 95 apporta la prise en charge de l’USB et de FAT32.
+
+Caractéristiques techniques
+Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures.
+Sa disponibilité pour le grand public a eu lieu avec la sortie de Windows XP, première version familiale à être fondée sur cette branche unifiée après le succès de Windows 2000 dans sa version professionnelle.
+
+Classification et applications
+Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires.
+Windows XP (octobre 2001) marque un tournant : la fusion des systèmes grand public (Windows 98 / Me) et professionnels (Windows NT, 2000). L'adoption de celui-ci est progressive mais sa durée de vie en fera un système toujours répandu 10 ans après sa sortie.
+
+Recherche contemporaine
+Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension.
+
+Voir aussi
+* Dendrochronologie
+* Paléoclimatologie
+* Datation par cernes d'arbres
+
+Notes et références
+^ Paléoclimatologie Technical Monograph Series, Vol. 4, Dendrochronologie.
+^ Analyse de carottes Standards & Reference Archive (Évaluation #100).

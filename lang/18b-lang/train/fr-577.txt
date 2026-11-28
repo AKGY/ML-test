@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Hydrologie (homonymie).
+
+Hydrologie (Théorie 11)
+
+Domaine
+Sciences de la Terre
+Classification
+Hydrologie (Théorie)
+Objet principal
+Cycle de l'eau douce
+Méthodologie
+Modélisation des bassins
+Statut
+Science environnementale
+
+Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure.
+Vente d’iPhone par trimestre dans le monde (en million d’appareils vendus). Q1 correspond à octobre-décembre. iPhone EDGE, iPhone 3G, iPhone 3GS, iPhone 4.
+
+Caractéristiques techniques
+Dans la littérature scientifique contemporaine, l'étude approfondie de hydrologie repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond.
+Le 9 septembre 2015, Apple présente l'iPhone 6s et l'iPhone 6s Plus, équipés d'un processeur A9 et un coprocesseur de mouvement M9 intégré à la puce A9 permettant une réduction de la diminution de la batterie. Il est aussi équipé d'un tout nouvel appareil photo iSight de 12 mégapixels et d'une caméra FaceTime de 5 mégapixels avec le tout nouveau Rétina flash et la superbe nouveauté de pouvoir filmer en 4K (3 840 × 2 160) à 30 i/s mais également Live Photos permettant de rendre plus vivante que jamais une photo, le panorama lui se voit pousser pour atteindre les 63 mégapixels. Il sort aussi équipé du nouvel iOS 9 sortie le 16 septembre 2015. À la suite du « Bendgate » de l'iPhone 6 et 6 Plus (allégations selon lesquelles ce téléphones se plieraient dans les poches de leurs utilisateurs), Apple a renforcé ses derniers iPhone avec un aluminium 7000 Série, le même que celui pour l'Apple Watch, trois fois plus solide selon le constructeur. L'écran lui est équipé d'un écran Rétina HD avec 3D Touch et un nouveau multi-touch, 3D Touch marche par le même principe que Force Touch sur l'Apple Watch. L'iPhone 6s et 6s Plus sont tous deux disponibles en quatre coloris : or, or rose, argent et gris sidéral. Ils sont dotés de 16 Go, 64 Go ou 128 Go de capacité.
+
+Classification et applications
+Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques.
+Windows XP (Whistler, né de la fusion du projet grand public Neptune et du projet professionnel Odyssey) : 25 octobre 2001
+
+Recherche contemporaine
+Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption.
+
+Voir aussi
+* Hydrologie
+* Sciences de la Terre
+* Cycle de l'eau douce
+
+Notes et références
+^ Sciences de la Terre Technical Monograph Series, Vol. 11, Hydrologie.
+^ Modélisation des bassins Standards & Reference Archive (Théorie #255).

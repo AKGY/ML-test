@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Commutation de paquets (homonymie).
+
+Commutation de paquets (Conception 19)
+
+Domaine
+Réseaux informatiques
+Classification
+Commutation de paquets (Conception)
+Objet principal
+Acheminement de données
+Méthodologie
+Architecture en couches
+Statut
+Norme mondiale
+
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques.
+Application Google Maps dédiée permettant la visualisation de cartes, d’images satellites, d’informations de navigation routière et de trafic (remplacée par Plans depuis iOS 6).
+
+Caractéristiques techniques
+Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Dans la littérature scientifique contemporaine, l'étude approfondie de commutation de paquets repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens.
+Système d’exploitation multi-tâche (depuis iOS 4 et ne concerne que les iPhone 3GS et postérieurs).
+
+Classification et applications
+Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives.
+Le noyau serait inspiré de VAX VMS et d’Unix et apporte des concepts nouveaux, comme la notion d’objet permettant une utilisation uniforme. Conçu à l’origine pour les processeurs de famille x86 (à partir de l’Intel 80386), MIPS, DEC Alpha et PowerPC. Il n’existait pour ces processeurs que des versions 32 bits, bien que certains soient en 64 bits. Aujourd’hui, les familles x86, x86-64 et Itanium sont supportées, en 64 bits pour les deux dernières. L’arrêt successif du support des différents processeurs est dû à des raisons économiques.
+
+Recherche contemporaine
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes.
+
+Voir aussi
+* Commutation de paquets
+* Réseaux informatiques
+* Acheminement de données
+
+Notes et références
+^ Réseaux informatiques Technical Monograph Series, Vol. 19, Commutation de paquets.
+^ Architecture en couches Standards & Reference Archive (Conception #452).

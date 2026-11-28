@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Kartografi, lihat Kartografi (disambiguasi).
+
+Kartografi (Kendali 10)
+
+Bidang
+Geomatika
+Klasifikasi
+Kartografi (Kendali)
+Fokus utama
+Pemetaan proyeksi spasial
+Metodologi
+Survei geodetik
+Status
+Disiplin terapan
+
+Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Penerapan praktis memerlukan perhatian cermat terhadap pelepasan panas, kelelahan material, serta jadwal pemeliharaan berkala. Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Arsitektur sistem modular memudahkan penggantian komponen serta pembaruan bertahap tanpa menghentikan operasi utama.
+Meskipun buah terlarang dalam Kitab Kejadian tidak diidentifikasi, namun banyak penganut Kristen percaya bahwa buah itu adalah apel yang digunakan Hawa untuk membujuk Adam agar mencobanya. Hal ini mungkin merupakan akibat dari para pelukis zaman Renaissance yang menambahkan unsur mitologi Yunani dalam adegan Injil (meskipun adakalanya apel diganti oleh buah delima menurut interpretasi pihak tertentu). Dalam hal ini, buah terlarang Firdaus menjadi apel karena dipengaruhi kisah apel emas dari Kebun Hesperides. Justru itu, dalam kisah Kejadian, apel menjadi lambang pengetahuan, hidup abadi, godaan, kejatuhan manusia karena dosa, dan dosa itu sendiri. Dalam bahasa Latin, kata untuk "apel" dan "kejahatan" adalah serupa dalam bentuk tunggal (malus-apel, malum-jahat), dan identik dalam bentuk jamak (mala), dan mungkin ini juga yang memengaruhi gagasan apel sebagai buah terlarang dalam Alkitab.
+
+Karakteristik teknis
+Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat. Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang. Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis.
+Microsoft Windows atau yang lebih dikenal dengan sebutan Windows adalah keluarga sistem operasi. yang dikembangkan oleh Microsoft, dengan menggunakan antarmuka pengguna grafis.
+
+Klasifikasi dan penerapan
+Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa. Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang.
+Pusat keragaman genus Malus adalah di Turki timur. Pohon apel mungkin merupakan tumbuhan awal yang menjadi tanaman pertanian; buah-buahannya diperbaiki melalui proses seleksi selama ribuan tahun. Iskandar Agung dihargai karena menemukan tumbuhan apel kerdil di Asia Kecil pada tahun 300 SM. Apel musim dingin, yang dipetik pada akhir musim gugur dan disimpan dalam suhu yang sedikit melebihi titik beku, telah menjadi makanan penting di Asia dan Eropa selama ribuan tahun, dan juga di Argentina dan Amerika Serikat sejak kedatangan bangsa Eropa.
+
+Penelitian modern
+Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya. Dalam literatur ilmiah modern, kajian sistematis mengenai kartografi bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis. Berbeda dengan pendekatan heuristik terdahulu, kerangka kerja masa kini menguraikan interaksi kompleks menjadi variabel keadaan yang mengikuti hukum kekekalan. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam.
+
+Lihat pula
+* Kartografi
+* Geomatika
+* Pemetaan proyeksi spasial
+
+Referensi
+^ Geomatika Technical Monograph Series, Vol. 10, Kartografi.
+^ Survei geodetik Standards & Reference Archive (Kendali #245).

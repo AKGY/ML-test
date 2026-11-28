@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Superkonduktibidad, tingnan ang Superkonduktibidad (paglilinaw).
+
+Superkonduktibidad (Pamantayan 2)
+
+Larangan
+Pisika ng materya
+Pag-uuri
+Superkonduktibidad (Pamantayan)
+Pangunahing tuon
+Walang resistensiyang kuryente
+Pamamaraan
+Napakalamig na sistema
+Katayuan
+Kwantum na penomeno
+
+Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse.
+Noong Setyembre 14, 2000 naman, at ayon sa ilan, ang kaunahang balak ay Mayo 26, inilabas ang Windows Me, OS na ginawa ng Microsoft alang-alang sa mga tahanan. Walang masyadong nagbago sa Windows Me kung ihahambing sa Windows 2000 at 98, at nagkaroon lamang ito ng higit na bagong bersyon ng Internet Explorer at Windows Media Player. Isinama rin dito ang pinakaunang bersyon ng Windows Movie Maker. Ngunit bagaman iyon, marami ring nagsasabing ang Windows Me ay isa sa mga pinakamapanganib na bersyon ng Windows. Ang pangungutiyang ito ay dahil mabagal daw ito, palaging namamatay, at maraming hindi pinapatakbong programa.
+
+Mga katangiang teknikal
+Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+50 ulit na higit na maaasahan ang Windows 2000 Professional kaysa sa Windows 98, at 17 ulit na higit na maaasahan kaysa sa Windows NT Workstation 4.0.
+
+Pag-uuri at paggamit
+Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos.
+Ang Microsoft Windows ['maɪˌkɹaʊsɒft 'wɪndəʊs], kilala rin sa katawagang Windows ['wɪndəʊs] o MS-Windows ['ɛmɛs 'wɪndəʊs], ay isang kamag-anakan ng mga operating system na ginawa ng Microsoft. Bagaman sa mga unang bersyon nito ang Windows ay ginawa ng Microsoft bilang isang operating environment at pakikihalubilong makikitang pantagagamit lamang habang halos lahat ng mga paglakad ay sa MS-DOS pa rin isinasalalay, lahat na ng mga sumunod na bersyon nito ay mga OS na. At noong simula rin, ang mga bersyon ng Windows ay ginawa alang-alang sa mga tahanan lamang, at ang mga OS namang pantanggapan ay sa mga bersyon ng Windows NT. Ngunit nagtapos ito noong inilabas ang Windows XP, na nagsanib ng dalawang hanay na pang-OS ng Microsoft, ang Microsoft Windows at ang Windows NT.
+
+Makabagong pananaliksik
+Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik.
+
+Tingnan din
+* Superkonduktibidad
+* Pisika ng materya
+* Walang resistensiyang kuryente
+
+Mga sanggunian
+^ Pisika ng materya Technical Monograph Series, Vol. 2, Superkonduktibidad.
+^ Napakalamig na sistema Standards & Reference Archive (Pamantayan #37).

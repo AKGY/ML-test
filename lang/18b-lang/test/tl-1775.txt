@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Sintetisador, tingnan ang Sintetisador (paglilinaw).
+
+Sintetisador (Arkitektura 11)
+
+Larangan
+Musikang elektroniko
+Pag-uuri
+Sintetisador (Arkitektura)
+Pangunahing tuon
+Paghubog ng alon ng tunog
+Pamamaraan
+Pagsala ng dalas
+Katayuan
+Instrumentong pangmusika
+
+Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo.
+↑ "Listing of available Windows 10 language packs". Msdn.microsoft.com. http://msdn.microsoft.com/goglobal/ee461121#AvailableLanguagePacks. Hinango noong january 5, 2015.
+
+Mga katangiang teknikal
+Ang masusing pagsusuri sa sintetisador ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham. Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan.
+Chess Titans · FreeCell · Hearts · Hold 'Em · InkBall · Mahjong Titans · Minesweeper · Purble Place · Solitaire · Spider Solitaire
+
+Pag-uuri at paggamit
+Sa matataong lungsod, nakatutulong ang maayos na pagpaplano upang mabawasan ang pagsisikip, makatipid sa enerhiya, at mapalawak ang kapasidad. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi.
+Pinagbabawalan ng UAC ang tahasang pagganap ng mga programang gumagamit ng mga kagamitan ng kaparaanan ng kaparaanang pampamamalakad nang walang pahintulot mula sa isang tagapangasiwa. Ito ay dahil pinapatakbo ng UAC ang alin mang panagutan bilang isang pangkaraniwang panagutan, maging pantagapangasiwa man ito. Ito, ayon sa Microsoft, ang bumabawas sa pangkalahatang dulot ng mga birus at iba pang banta.
+
+Makabagong pananaliksik
+Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok.
+
+Tingnan din
+* Sintetisador
+* Musikang elektroniko
+* Paghubog ng alon ng tunog
+
+Mga sanggunian
+^ Musikang elektroniko Technical Monograph Series, Vol. 11, Sintetisador.
+^ Pagsala ng dalas Standards & Reference Archive (Arkitektura #264).

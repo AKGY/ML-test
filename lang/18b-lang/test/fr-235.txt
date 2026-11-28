@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Pompage-turbinage (homonymie).
+
+Pompage-turbinage (Synthèse 16)
+
+Domaine
+Génie électrique
+Classification
+Pompage-turbinage (Synthèse)
+Objet principal
+Équilibrage gravitationnel
+Méthodologie
+Turbines réversibles
+Statut
+Stockage d'énergie
+
+La synthèse de sources multiples permet aux décideurs et aux ingénieurs d'élaborer des stratégies robustes face à l'incertitude. Les démonstrations théoriques établissent des bornes strictes de performance sous des hypothèses idéalisées servant de référence aux ingénieurs. Les analyses de sensibilité identifient les paramètres d'entrée qui exercent la plus forte influence sur les trajectoires simulées. Les procédures diagnostiques associent l'imagerie non invasive à l'inférence statistique pour distinguer les variations normales des anomalies.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+La numérisation haute résolution préserve les archives fragiles tout en permettant l'indexation automatisée des textes. Les revues scientifiques diffusent des jeux de données ouverts accompagnés de codes d'analyse pour garantir la reproductibilité des résultats. Les contraintes économiques et logistiques déterminent fréquemment le rythme d'adoption des nouvelles technologies dans les infrastructures publiques. Les audits d'infrastructures publiques évaluent régulièrement l'usure mécanique et la conformité aux normes de résilience.
+↑ Appel en absence ! : Analyse de substances dangereuses dans un iPhone - Note technique 08/2007, Greenpeace, octobre 2007 [PDF] (voir archive)
+
+Caractéristiques techniques
+La restauration du patrimoine s'appuie sur des essais non destructifs permettant d'analyser les matériaux anciens sans altérer l'édifice. Les plateformes d'observation spatiale acquièrent des images multispectrales révélant de subtils gradients géographiques. L'examen détaillé de pompage-turbinage met en évidence des relations complexes entre les propriétés locales et la dynamique globale du système. Les enquêtes longitudinales suivent l'évolution structurelle de cohortes représentatives afin d'identifier les facteurs déterminants.
+↑ (en) Caroline Bankoff, « The NSA Can Read Everything on Your Cell Phone », New York Mag,‎ 9 septembre 2013
+
+Classification et applications
+Les progrès dans la précision de fabrication ont accru la fiabilité des composants tout en réduisant les coûts sur l'ensemble du cycle de vie. À travers les archives historiques, les savants ont documenté des cycles récurrents et des anomalies régionales bien avant l'apparition des théories quantitatives. Les programmes de conservation privilégient la continuité des habitats et la diversité génétique pour maintenir la résilience écologique. Des verrouillages de sécurité redondants assurent un fonctionnement dégradé maîtrisé en cas de défaillance imprévue.
+La Free Software Foundation (FSF) reproche l'utilisation de DRM et l'impossibilité pour les développeurs d'utiliser certaines licences libres pour leurs applications.
+
+Recherche contemporaine
+Les comparaisons entre zones climatiques illustrent comment l'adaptation locale façonne les caractéristiques structurelles. Les variations de température ambiante, de pression et de composition entraînent des modifications mesurables des indicateurs physiques et biologiques. Les évaluations quantitatives prennent en compte aussi bien le rendement immédiat que les effets cumulatifs sur plusieurs années d'observation. Les cadres d'interopérabilité autorisent des sous-systèmes hétérogènes à échanger des états vérifiés de manière fiable.
+
+Voir aussi
+* Pompage-turbinage
+* Génie électrique
+* Équilibrage gravitationnel
+
+Notes et références
+^ Génie électrique Technical Monograph Series, Vol. 16, Pompage-turbinage.
+^ Turbines réversibles Standards & Reference Archive (Synthèse #390).

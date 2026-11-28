@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Pagpapalit ng pakete, tingnan ang Pagpapalit ng pakete (paglilinaw).
+
+Pagpapalit ng pakete (Modelo 2)
+
+Larangan
+Network ng kompyuter
+Pag-uuri
+Pagpapalit ng pakete (Modelo)
+Pangunahing tuon
+Pagpapadala ng datos
+Pamamaraan
+Arkitekturang may patong
+Katayuan
+Pamantayang sistema
+
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal.
+Ang mga katangian ng Windows 3.0 ay pinagbutihan pa noong, Abril 6, 1992, inilabas ng Microsoft ang Windows 3.1, isang bagong OS ng Microsoft na batay sa Windows 3.0, na mayroong dagdag na pagsasaayos sa mga suliranin ng Windows 3.0, at pagtaguyod sa mga midya at TrueType. Bagaman marami pa rin itong kulang na katangiang mahahalagang, katulad ng mahahabang pangalang pantalaksan, isang hapag-gawaan, o isang kaparaanang pananggalang mula sa mga talaksang mapanira, matatagpuan lahat sa katunggali nitong OS/2, isang OS na tinulungan ding pagbutihin dati ng Microsoft, ng IBM, naging matagumpay pa rin ito sa pamilihang pang-OS. Ang pangunahing nagdulot nito ay ang kasikatan ng nauna pa nitong bersyon, ang Windows 3.0.
+
+Mga katangiang teknikal
+Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik.
+50 ulit na higit na maaasahan ang Windows 2000 Professional kaysa sa Windows 98, at 17 ulit na higit na maaasahan kaysa sa Windows NT Workstation 4.0.
+
+Pag-uuri at paggamit
+Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema.
+Noong Hulyo 12, 2006 naman, inilabas ng Microsoft ang Windows Fundametals for Legacy PCs. Sa katotohanan, isa lamang itong pinamura at pinababang pagkakalimbag ng Windows XP. At dahil dito, ang hitsura nito ay totoong katulad na katulad pa rin ng Windows XP. Ginawa ng Microsoft ang bersyong ito alang-alang sa mga luma at mababagal na mga kompyuter.
+
+Makabagong pananaliksik
+Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan.
+
+Tingnan din
+* Pagpapalit ng pakete
+* Network ng kompyuter
+* Pagpapadala ng datos
+
+Mga sanggunian
+^ Network ng kompyuter Technical Monograph Series, Vol. 2, Pagpapalit ng pakete.
+^ Arkitekturang may patong Standards & Reference Archive (Modelo #27).

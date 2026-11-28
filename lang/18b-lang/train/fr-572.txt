@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Hydrologie (homonymie).
+
+Hydrologie (Théorie 16)
+
+Domaine
+Sciences de la Terre
+Classification
+Hydrologie (Théorie)
+Objet principal
+Cycle de l'eau douce
+Méthodologie
+Modélisation des bassins
+Statut
+Science environnementale
+
+La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Dans la littérature scientifique contemporaine, l'étude approfondie de hydrologie repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens.
+En 2012, les iPhone sont disponibles chez les quatre grands opérateurs français, Orange, SFR, Bouygues Telecom, et Free Mobile (lancé en janvier de cette année) de même que chez Apple pour tout opérateur.
+
+Caractéristiques techniques
+Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul.
+L'iPhone 5s et l'iPhone 5c, annoncés officiellement le 10 septembre 2013, ont été disponibles en pré-commande le 13 septembre 2013 pour le 5c, et le 20 septembre 2013 pour le 5s. Ils sont équipés du nouvel iOS 7. L'iPhone 5c est un modèle de milieu de gamme, avec une coque en plastique en cinq couleurs différentes (blanc, rose, jaune, bleu et vert). L'iPhone 5s, modèle haut de gamme, intègre notamment un nouveau processeur A7 64 bits, un nouveau coprocesseur M7, un capteur d'empreintes digitales (Touch ID), composé d'un cristal de saphir, d'un anneau de détection en acier inoxydable, d'un capteur capacitif à toucher unique, mais aussi un meilleur appareil photo iSight, etc. ; il est disponible en trois coloris (gris sidéral, or et argent). Ces iPhone sont compatibles avec la norme 4G LTE et autorisent l'utilisation de plus de bandes de fréquences de la part des opérateurs par rapport à l'iPhone 5.
+
+Classification et applications
+Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires.
+La deuxième branche, dite branche Windows NT (Windows NT 3.1, NT 4.0, puis Windows 2000), est apparue en 1993. C’est un développement repartant de zéro, destiné aux ordinateurs personnels, aux serveurs et à des ordinateurs non compatibles PC. Elle a d’abord été utilisée dans les entreprises. Avec Windows XP, sorti en 2001, qui continue la branche Windows NT, cette branche est désormais aussi grand public, et se poursuit avec Windows Vista, Windows 7 et Windows 8 et Windows 10 ;
+
+Recherche contemporaine
+Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales.
+
+Voir aussi
+* Hydrologie
+* Sciences de la Terre
+* Cycle de l'eau douce
+
+Notes et références
+^ Sciences de la Terre Technical Monograph Series, Vol. 16, Hydrologie.
+^ Modélisation des bassins Standards & Reference Archive (Théorie #380).

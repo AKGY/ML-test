@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Kriptograpikong hash, tingnan ang Kriptograpikong hash (paglilinaw).
+
+Kriptograpikong hash (Pangkalahatang-ideya 6)
+
+Larangan
+Seguridad ng impormasyon
+Pag-uuri
+Kriptograpikong hash (Pangkalahatang-ideya)
+Pangunahing tuon
+Tatak digital na may tiyak na haba
+Pamamaraan
+Pagsusuri ng pagkakapareho
+Katayuan
+Batayang kriptograpiko
+
+Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya.
+Sa kadalian ng pagnanakaw ng mga hudyat mula sa Windows, ang naging malaking suliranin rito ay kapag nanakaw ang hudyat alang-alang sa isang panagutang pantagapangasiwa, ang pinakamakapangyarihang panagutan, lagot na ang kompyuter na pinatatakbuhan ng Windows..
+
+Mga katangiang teknikal
+Ang masusing pagsusuri sa kriptograpikong hash ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan.
+Ayon sa isang ulat, walang gaanong nagbago sa Windows Vista kung ihahambing sa Windows XP. Ang Vista ay katulad na katulad pa rin daw ng XP sa kaligtasan nito, na sinasabing mababa, at ang Vista ay nag-iba lamang ng hitsura. Ang Windows Vista raw ay marami pa ring mga butas sa kaligtasan nito, at walang pinagkaiba sa pagsasanggalang nito mula sa mga birus.
+
+Pag-uuri at paggamit
+Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales.
+Ang bagong bersyon ng Internet Explorer na nakaluklok sa Windows Vista ay tumatakbo na sa ilalim ng "Protected Mode", na pumipigil sa mga programa at iba pang galing sa Internet sa paggagalaw sa kompyuter nang walang pahintulot mula sa tagagamit.
+
+Makabagong pananaliksik
+Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura.
+
+Tingnan din
+* Kriptograpikong hash
+* Seguridad ng impormasyon
+* Tatak digital na may tiyak na haba
+
+Mga sanggunian
+^ Seguridad ng impormasyon Technical Monograph Series, Vol. 6, Kriptograpikong hash.
+^ Pagsusuri ng pagkakapareho Standards & Reference Archive (Pangkalahatang-ideya #143).

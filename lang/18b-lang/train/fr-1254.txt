@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Thermodynamique (homonymie).
+
+Thermodynamique (Structure 10)
+
+Domaine
+Physique classique
+Classification
+Thermodynamique (Structure)
+Objet principal
+Transferts thermiques
+Méthodologie
+Mécanique statistique
+Statut
+Loi fondamentale
+
+La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Dans la littérature scientifique contemporaine, l'étude approfondie de thermodynamique repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets.
+L'iPhone 5, animé par iOS 6 avec la nouvelle puce A6, a été présenté lors du discours inaugural du 12 septembre 2012. Son écran est plus long avec 8,85 cm mais de même largeur que tous ses prédécesseurs avec 4,99 cm. La définition est 1 136 × 640, format 16/9. Il est plus fin (7,6 mm), plus léger (112 g) et a une surface d'affichage plus grande avec 44 cm2. Il est également, avec la nouvelle génération d'iPod et d'iPad, l'un des premiers appareils mobiles d'Apple à abandonner le connecteur 30 broches (utilisé pour la connexion par USB), existant depuis 2003, pour le remplacer par une nouvelle connectique appelée Lightning, réversible et plus petite. Le dos de l'iPhone 5 est fait d'aluminium anodisé de la série 6000 avec des inserts en céramique vitrifiée dans le haut et le bas du boîtier (pour le modèle blanc-argenté) ou de verre teinté (pour le modèle noir-ardoise). Phil Schiller d'Apple a présenté l'appareil comme « l'iPhone le plus fin à ce jour ». La capacité de la batterie est quasi identique avec 1 440 mAh. Il supporte la norme 4G LTE, mais n'est pas compatible avec tous les réseaux, selon le choix des bandes de fréquence utilisées dans chaque pays.
+
+Caractéristiques techniques
+Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance.
+Inspirées d'interfaces comme l'Alto de Xerox, puis du Lisa et du Macintosh d'Apple, les premières versions de Windows, en 16 bits, s'appuyaient sur l'OS existant : MS-DOS. Celui-ci ayant été conçu monotâche, on y lançait Windows comme un simple programme, qui incorporait dès lors quelques-unes de ses fonctions (comme le tracking de la souris au système). La limitation intrinsèque propre au monotâche, ainsi que le côté marginal de Windows 1 (dont les fenêtres ne faisaient que partager l'écran sans superpositions), puis Windows 2 (permettant les superpositions, mais de faible performances) n'inquiétèrent pas alors le rival Apple, plus préoccupé de la stratégie d'IBM.
+
+Classification et applications
+Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive.
+La branche NT (Nouvelle Technologie), est une famille de systèmes d’exploitation redéveloppée à partir de zéro, bien qu’elle soit une évolution de l’API de Windows souvent appelée Win32. Windows NT est né du divorce de Microsoft et d’IBM sur le développement du système d’exploitation OS/2. Windows NT a été développé pour concurrencer les systèmes utilisés en entreprise.
+
+Recherche contemporaine
+Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables.
+
+Voir aussi
+* Thermodynamique
+* Physique classique
+* Transferts thermiques
+
+Notes et références
+^ Physique classique Technical Monograph Series, Vol. 10, Thermodynamique.
+^ Mécanique statistique Standards & Reference Archive (Structure #229).

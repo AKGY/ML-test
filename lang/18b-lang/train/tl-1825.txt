@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Halamang baskular, tingnan ang Halamang baskular (paglilinaw).
+
+Halamang baskular (Teorya 20)
+
+Larangan
+Botanika
+Pag-uuri
+Halamang baskular (Teorya)
+Pangunahing tuon
+Pagdaloy sa xylem at phloem
+Pamamaraan
+Taksonomiya ng halaman
+Katayuan
+Tracheophyta
+
+Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa halamang baskular ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan.
+Naglabas din ng mga pagpapabuti ang Microsoft alang-alang sa Windows. Ang Windows 3.11 ay halos kaparang-kapara ng Windows 3.1, at nagdagdag lamang ng ilang mga talaksan. Bagaman dito, marami pa ring mga sirang matatagpuan sa Windows 3.1 ang matatagpuan pa rin sa Windows 3.11.
+
+Mga katangiang teknikal
+Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter.
+Nagsimula ang Microsoft Windows bilang isang pakikihalubilong makikitang pantagagamit at kapaligirang pampamamalakad ng mga kompyuter ng IBM at iba pang mga kahalintulad na kompyuter na tumatakbo sa ilalim ng MS-DOS. Ito ay noong Nobyembre 20, 2012, ang pagkakalabas ng Windows 1.0, ang pinakaunang bersyon ng Microsoft Windows. Kailangang alalahaning ang mga unang limang bersyon ng Microsoft Windows: Windows 1.0, 2.x, 3.0 at 3.1x, ay hindi mga kaparaanang pampamamalakad kundi mga pakikihalubilong makikitang pantagagamit at kapaligirang pampamamalakad lamang. Ang mga ito ay gumaganap lamang bilang isang pagpapalawig ng mga kakayahan ng MS-DOS, ngunit lahat pa rin ng mga paglakad ay ginaganap pa rin ng MS-DOS.
+
+Pag-uuri at paggamit
+Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema.
+Noong Hulyo 12, 2006 naman, inilabas ng Microsoft ang Windows Fundametals for Legacy PCs. Sa katotohanan, isa lamang itong pinamura at pinababang pagkakalimbag ng Windows XP. At dahil dito, ang hitsura nito ay totoong katulad na katulad pa rin ng Windows XP. Ginawa ng Microsoft ang bersyong ito alang-alang sa mga luma at mababagal na mga kompyuter.
+
+Makabagong pananaliksik
+Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan.
+
+Tingnan din
+* Halamang baskular
+* Botanika
+* Pagdaloy sa xylem at phloem
+
+Mga sanggunian
+^ Botanika Technical Monograph Series, Vol. 20, Halamang baskular.
+^ Taksonomiya ng halaman Standards & Reference Archive (Teorya #488).

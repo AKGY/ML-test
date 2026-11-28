@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Jembatan gantung, lihat Jembatan gantung (disambiguasi).
+
+Jembatan gantung (Arsitektur 2)
+
+Bidang
+Teknik sipil
+Klasifikasi
+Jembatan gantung (Arsitektur)
+Fokus utama
+Struktur bentang panjang
+Metodologi
+Analisis tegangan kabel
+Status
+Infrastruktur
+
+Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa. Tabel referensi lengkap merangkum tetapan terverifikasi, faktor konversi satuan, dan koefisien empiris untuk keperluan rujukan cepat. Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik.
+Logo Microsoft Windows yang didesain ulang oleh Microsoft saat merilis Windows XP, yang digunakan hingga 4 Desember 2006
+
+Karakteristik teknis
+Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya. Apabila gangguan dari luar melampaui ambang batas kritis, sistem akan mengalami peralihan cepat menuju konfigurasi kesetimbangan baru. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah.
+Di alam liar, pohon apel tumbuh cukup mudah dari benih. Akan tetapi, seperti kebanyakan tanaman tahunan, apel biasanya dibiakkan secara aseksual dengan cara okulasi, karena kecambah apel merupakan sejenis "heterozigot ekstrem", yaitu tidak mewarisi DNA dari induk untuk menghasilkan apel baru dengan sifat-sifat induk, dan malah menjadi berbeda dengan induknya. Kebanyakan kultivar apel baru memulai siklus hidup sebagai kecambah yang terjadi secara kebetulan atau dibiakkan dengan menyilangkan kultivar yang memiliki ciri yang diinginkan. Tumbuhan apel juga dapat mengalami mutasi genetik pada tiap cabang pohonnya. Beberapa cabang yang termutasi dapat berkembang menjadi varian yang lebih baik daripada batang induknya. Beberapa diantaranya bahkan dapat dikatakan sebagai jenis pohon apel yang baru.
+
+Klasifikasi dan penerapan
+Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai. Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi.
+Masih ada beberapa kultivar lama yang diproduksi secara besar-besaran, tetapi biasanya diaktifkan oleh pekebun rumah dan petani yang menjual langsung ke pasar setempat. Banyak kultivar apel yang memiliki rasa dan rupa tersendiri yang masih ada, kampanye konservasi apel diluncurkan di seluruh dunia untuk melestarikan kultivar-kultivar tersebut dari kepunahan.
+
+Penelitian modern
+Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang. Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi. Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis.
+
+Lihat pula
+* Jembatan gantung
+* Teknik sipil
+* Struktur bentang panjang
+
+Referensi
+^ Teknik sipil Technical Monograph Series, Vol. 2, Jembatan gantung.
+^ Analisis tegangan kabel Standards & Reference Archive (Arsitektur #31).

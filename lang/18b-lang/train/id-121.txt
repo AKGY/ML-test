@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Dinamika fluida, lihat Dinamika fluida (disambiguasi).
+
+Dinamika fluida (Prinsip 6)
+
+Bidang
+Mekanika kontinuum
+Klasifikasi
+Dinamika fluida (Prinsip)
+Fokus utama
+Aliran Navier-Stokes
+Metodologi
+Pengujian terowongan angin
+Status
+Ilmu fisika
+
+Tabel referensi lengkap merangkum tetapan terverifikasi, faktor konversi satuan, dan koefisien empiris untuk keperluan rujukan cepat. Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan. Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah. Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi. Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam.
+Apel dibawa masuk ke Amerika Utara bersama kolonis pada abad ke-17. Pada abad ke-20, proyek irigasi di negeri Washington dilancarkan untuk memacu pembangunan industri buah bernilai ribuan jutaan dolar, yang dipelopori oleh spesies apel. Hingga abad ke-20, petani menyimpan apel dalam bilik-bilik antibeku pada musim dingin untuk mereka jual sendiri. Transportasi apel segar oleh kereta dan jalan yang terus berkembang berhasil menghilangkan kebutuhan untuk penyimpanan.
+
+Karakteristik teknis
+Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Dalam literatur ilmiah modern, kajian sistematis mengenai dinamika fluida bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa.
+Pengguna yang telah memiliki akun dianjurkan untuk masuk log terlebih dahulu, sedangkan yang belum memiliki akun dianjurkan untuk mendaftar dan berinteraksi di artikel-artikel lainnya terlebih dulu atau ber-eksperimen lewat bak pasir.
+
+Klasifikasi dan penerapan
+Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat.
+Dewi perselisihan Yunani, Eris, kecewa setelah disisihkan dari upacara pernikahan Peleus dan Thetis, lalu membalas dengan melontarkan apel emas yang terukir kata Καλλίστη (Kalliste, 'untuk yang tercantik'), ke dalam pernikahan itu. Apel itu dituntut oleh tiga dewi, yaitu Hera, Athena, dan Aphrodite. Paris dari Troy diangkat untuk memilih penerimanya. Setelah disuap oleh Hera dan Athena, Aphrodite memikat Paris dengan perempuan paling jelita di dunia, yaitu Helen dari Sparta. Paris memberikan apel itu ke Aphrodite, maka secara tidak langsung memicu Perang Troya.
+
+Penelitian modern
+Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis.
+
+Lihat pula
+* Dinamika fluida
+* Mekanika kontinuum
+* Aliran Navier-Stokes
+
+Referensi
+^ Mekanika kontinuum Technical Monograph Series, Vol. 6, Dinamika fluida.
+^ Pengujian terowongan angin Standards & Reference Archive (Prinsip #146).

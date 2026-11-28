@@ -1,0 +1,48 @@
+"Hydrology" redirects here. For other uses, see Hydrology (disambiguation).
+
+Hydrology (Theory 1)
+
+Field
+Earth Science
+Classification
+Hydrology (Theory)
+Primary focus
+Freshwater distribution
+Methodology
+Watershed modeling
+Status
+Environmental science
+
+Cross-disciplinary collaboration between theorists and experimentalists continues to refine predictive accuracy across diverse operating regimes. Iterative refinement of numerical solvers reduces discretization error without incurring prohibitive computational overhead. Regional monitoring networks transmit standardized telemetry to central repositories for automated quality control and archival indexing. Comprehensive reference tables summarize verified constants, conversion factors, and empirical coefficients for rapid consultation.
+
+Contents
+1 History and development
+2 Technical characteristics
+3 Applications and classification
+4 Research and modern context
+5 See also
+6 References
+
+History and development
+Early theoretical foundations were established during the nineteenth century when researchers observed consistent patterns across controlled laboratory experiments. Microscopic inspection of prepared specimens reveals structural regularities that correspond directly to macroscopic performance metrics. When external perturbations exceed critical thresholds, the system undergoes a rapid transition toward a distinct equilibrium configuration. High-precision instrumentation has enabled investigators to record subtle variations that previously remained hidden beneath background noise.
+By 2010, the iPhone had a market share of barely 4% of all cellphones, however Apple pulled in more than 50% of the total profit that global cellphone sales generate. Apple sold 14.1 million iPhones in the third quarter of 2010, representing a 91% unit growth over the year-ago quarter, which was well ahead of IDC's latest published estimate of 64% growth for the global smartphone market in the September quarter. Apple's sales surpassed that of Research in Motion's 12.1 million BlackBerry units sold in their most recent quarter ended August 2010. In the United States market alone for the third quarter of 2010, while there were 9.1 million Android-powered smartphones shipped for 43.6% of the market, Apple iOS was the number two phone operating system with 26.2% but the 5.5 million iPhones sold made it the most popular single device.
+
+Technical characteristics
+Practical implementations require careful attention to thermal dissipation, material fatigue, and long-term maintenance schedules. Standardized protocols allow independent laboratories to verify reported observations and calibrate analytical instruments accurately. Engineers frequently balance efficiency against structural resilience when designing systems intended for continuous operation under variable loads. Modular system architectures simplify component replacement and enable incremental upgrades without disrupting core operations.
+The back of the original first generation iPhone was made of aluminum with a black plastic accent. The iPhone 3G and 3GS feature a full plastic back to increase the strength of the GSM signal. The iPhone 3G was available in an 8 GB black model, or a black or white option for the 16 GB model. The iPhone 3GS was available in both colors, regardless of storage capacity.
+
+Applications and classification
+Field observations collected over several decades provide essential baseline records for evaluating gradual environmental or technological shifts. Peer-reviewed monographs categorize primary mechanisms according to their scale, energy requirements, and characteristic response times. Careful calibration against primary reference standards eliminates systematic drift across multi-year experimental campaigns. Professional societies maintain living glossaries to harmonize terminology across academic journals, patents, and engineering manuals.
+Windows Mobile: The predecessor to Windows Phone, it was a mobile phone operating system. The first version was called Pocket PC 2000; the third version, Windows Mobile 2003 is the first version to adopt the Windows Mobile trademark. The last version is Windows Mobile 6.5.
+
+Research and modern context
+In modern scientific literature, the systematic study of hydrology relies on reproducible empirical measurements and mathematical modeling. During the late twentieth century, digital computation transformed data processing by permitting large-scale simulations of nonlinear behavior. Regulatory agencies publish technical guidelines specifying safety margins, material tolerances, and verification procedures. Dimensional analysis provides a reliable means of checking governing equations and identifying dimensionless scaling parameters.
+
+See also
+* Hydrology
+* Earth Science
+* Freshwater distribution
+
+References
+^ Earth Science Technical Monograph Series, Vol. 1, Hydrology.
+^ Watershed modeling Standards & Reference Archive (Theory #5).

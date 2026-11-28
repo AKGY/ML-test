@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Arkitekturang Gotiko, tingnan ang Arkitekturang Gotiko (paglilinaw).
+
+Arkitekturang Gotiko (Teorya 8)
+
+Larangan
+Kasaysayan ng sining
+Pag-uuri
+Arkitekturang Gotiko (Teorya)
+Pangunahing tuon
+Matutulis na arko at bubong
+Pamamaraan
+Pagsusuri ng batong gusali
+Katayuan
+Estilong medyebal
+
+Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli.
+Ang Windows Live OneCare ay isang antimalwer, nangangahulugang pinupuksa nito ang mga programang hindi nakakabuti sa kompyuter, at pangkalahatang pangmatyag ng buong kompyuter. Dahil sa kakayahan nito laban sa mga adwer, ispamwer at ispaywer, at payrwol, ang pagluluklok nito ay nangangahulugan ng pananalanta ng Windows Defender at Windows Firewall. Ito rin ay hindi nakaluklok nang nakatakda kundi binibili bilang isang bahagi ng Windows Live, isang hanay ng mga yari ng Microsoft.
+
+Mga katangiang teknikal
+Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano.
+Mayroon namang isang pag-aaral na isinaliksik ni Nicholas Petreley, isang manunulat ng mga patungkol sa Linux, na nagsasabing ang Linux naman daw ay higit na ligtas kaysa sa Windows.
+
+Pag-uuri at paggamit
+Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok.
+Batay sa dalawang nagsasariling pag-aaral, ang OneCare lamang ang tanging programang bumagsak sa 17 mga antibirus na sinulit. Natagpuan lamang ng OneCare ang 82.4% sa 500,000 mga birus na iniharap.
+
+Makabagong pananaliksik
+Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo.
+
+Tingnan din
+* Arkitekturang Gotiko
+* Kasaysayan ng sining
+* Matutulis na arko at bubong
+
+Mga sanggunian
+^ Kasaysayan ng sining Technical Monograph Series, Vol. 8, Arkitekturang Gotiko.
+^ Pagsusuri ng batong gusali Standards & Reference Archive (Teorya #184).

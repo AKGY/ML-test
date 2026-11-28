@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Distilasi, lihat Distilasi (disambiguasi).
+
+Distilasi (Kerangka 14)
+
+Bidang
+Teknik kimia
+Klasifikasi
+Distilasi (Kerangka)
+Fokus utama
+Pemisahan fase termal
+Metodologi
+Kolom fraksinasi
+Status
+Proses pemurnian
+
+Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Arsitektur sistem modular memudahkan penggantian komponen serta pembaruan bertahap tanpa menghentikan operasi utama. Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya. Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Tabel referensi lengkap merangkum tetapan terverifikasi, faktor konversi satuan, dan koefisien empiris untuk keperluan rujukan cepat. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai.
+2006 - Windows Vista (Versi 6.0 Build 6000) (Versi pertama yang mendukung tema mode Aero)
+
+Karakteristik teknis
+Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan. Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah. Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi.
+Kisah apel terdapat dalam berbagai tradisi keagamaan, baik sebagai benda mistik maupun terlarang. Salah satu masalah yang dihadapi ketika mengidentifikasi apel dalam keagamaan, mitologi dan cerita rakyat, adalah bahwa kata "apel" digunakan sebagai istilah umum untuk segala buah-buahan asing selain berry, dan termasuk kacang, hingga abad ke-17. Misalnya, dalam mitologi Yunani, Herakles diharuskan pergi ke Kebun Hesperides untuk memetik apel emas dari Pokok Kehidupan di tengah-tengah kebun itu sebagai satu dari dua belas tugasnya.
+
+Klasifikasi dan penerapan
+Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi. Apabila gangguan dari luar melampaui ambang batas kritis, sistem akan mengalami peralihan cepat menuju konfigurasi kesetimbangan baru. Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang. Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik.
+Ada lebih 7.500 kultivar apel yang diketahui sejauh ini di wilayah beriklim sedang dan subtropis. Kebanyakan kultivar apel ini ditanam untuk dimakan segar, dimasak atau dijadikan cider. Apel untuk cider biasanya terlalu masam dan sepat untuk dimakan segar, tetapi memberikan rasa yang cukup memuaskan (dan tidak tertanding oleh apel segar) dalam cider.
+
+Penelitian modern
+Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu.
+
+Lihat pula
+* Distilasi
+* Teknik kimia
+* Pemisahan fase termal
+
+Referensi
+^ Teknik kimia Technical Monograph Series, Vol. 14, Distilasi.
+^ Kolom fraksinasi Standards & Reference Archive (Kerangka #349).

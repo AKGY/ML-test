@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Pagpapalit ng pakete, tingnan ang Pagpapalit ng pakete (paglilinaw).
+
+Pagpapalit ng pakete (Pangkalahatang-ideya 13)
+
+Larangan
+Network ng kompyuter
+Pag-uuri
+Pagpapalit ng pakete (Pangkalahatang-ideya)
+Pangunahing tuon
+Pagpapadala ng datos
+Pamamaraan
+Arkitekturang may patong
+Katayuan
+Pamantayang sistema
+
+Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon.
+Bukod pa rito, ang pinakamalaking pag-aangkin ng Microsoft sa panig ng kaligtasan ay nang sinabi nitong ang Windows Vista ang pinakaligtas na OS magpakailanman. Ang pag-aangking ito ay dahil sa pagkakaroon ng Vista ng User Account Control, Internet Explorer 8, BitLocker Drive Encryption at mga teknolohiyang pampagsasalihim.
+
+Mga katangiang teknikal
+Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon.
+Ayon sa Patnugot ng Estratehiyang Pangkaligatasan Jeff Jones ng Microsoft, higit na ligtas pa rin ang Microsoft kung ihahambing sa ibang mga OS, at dito ipinaghambing niya ang Linux at Apple laban sa Windows; matinding tinutulan ito ng pamayanang Linux. Ayon sa kanila, hindi katulad ng Microsoft, na inaayos ang mga suliranin ng Windows nang patago, inilalathala ng Linux ang bawat pagsasaayos na kanila ginagawa sa Linux kaya, hindi katulad ng Linux, kakaunti lamang ang nakakaalam ng mga suliranin ng Windows, at kung ang isang OS ay ligtas na, hindi na ito nangangailangan pa ng mga pagsasaayos at dagdag mula sa manggagawa nito, isang bagay na sinasalungat palagi ng Microsoft sa kanilang palagiang paglalabas ng mga pagsasaayos sa Windows.
+
+Pag-uuri at paggamit
+Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan.
+Noong Marso 28, 2003, inilabas ng Microsoft ang Windows Server 2003 sa mga pamilihan. Ayon sa Microsoft, ang kaparaanang pampamamalakad ay dalawang ulit na higit na mabilis sa lahat ng paggawa nito kung ihahambing sa ibang mga OS. Ito rin daw ay nakakatipid ng 20% sa pangkalahatang gastos, at 50% ang matitipid kung ihahambing sa Windows NT Server 4.0. Ilan sa mga bagay na pinagbutihan dito ay ang Active Directory at mga patakarang pampamamahala nito. Bagaman dito, maging sa pinakabagong bersyon nito, walang pagtaguyod ang OS alang-alang sa maraming programang pangkompyuter, lalo na sa mga programang pantagalingkod kahit sa mga gawa ng Microsoft mismo.
+
+Makabagong pananaliksik
+Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa pagpapalit ng pakete ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon.
+
+Tingnan din
+* Pagpapalit ng pakete
+* Network ng kompyuter
+* Pagpapadala ng datos
+
+Mga sanggunian
+^ Network ng kompyuter Technical Monograph Series, Vol. 13, Pagpapalit ng pakete.
+^ Arkitekturang may patong Standards & Reference Archive (Pangkalahatang-ideya #302).

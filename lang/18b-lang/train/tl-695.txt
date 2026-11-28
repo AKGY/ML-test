@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Batong sedimentaryo, tingnan ang Batong sedimentaryo (paglilinaw).
+
+Batong sedimentaryo (Arkitektura 3)
+
+Larangan
+Heolohiya
+Pag-uuri
+Batong sedimentaryo (Arkitektura)
+Pangunahing tuon
+Mga patong ng naipong mineral
+Pamamaraan
+Pagpepetsang estratigrapiko
+Katayuan
+Uri ng bato
+
+Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos.
+Noong Pebrero 17, 2000, inilabas ng Microsoft ang Windows 2000, isang kaparaanang pampamamalakad na batay sa arkitekturang NT.. Bagaman noong una, pinagpipilitan ng Microsoft na ilalabas nila ang OS nang Oktubre 6, 1999, o nang alin mang petsa sa 1999. Lubhang ipinagmamalaki ng Microsoft ang OS, kagaya ng nakasaad sa itaas, ngunit walang masyadong nagbago sa OS sa larangan ng GUI, at ang hitsura nito ay kamukhang-kamukha pa rin ng Windows 98 at NT 4.0. Mariin ding iginigiit ng Microsoft na ang Windows 2000 ay alang-alang sa mga tanggapan, at hindi ipinapayo alang-alang sa mga tahanan. Ang dahilang ito ay, bagaman mayroong dagdag na pagtaguyod ang Windows 2000 alang-alang sa hardwer, marami pa ring mga larong pangkompyuter at hardwer ang hindi itinataguyod ng Windows 2000.
+
+Mga katangiang teknikal
+Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+Sumunod namang inilabas ng Microsoft Windows ang Windows 98 noong Hunyo 25, 1998, unang ginawa noong Mayo 15, 1998. Walang masyadong nagbago sa GUI ng bersyong ito. At nagdagdag lamang ng ilang katangian sa Windows 95, katulad ng higit na malawak na pagtaguyod sa mga hardwer, at paggamit ng Internet Explorer, kung saan sa bersyong ito ay malawak na inilakip sa mga programa ng Microsoft Windows, maging sa Windows Explorer. Ngunit mayroong isang inhinyerong pangkompyuter, na si Shane Brooks, na gumawa ng isang manluluklok, nagngangalang 98Lite, noong Nobyembre 22, 1998 na mayroong kakayahang alisin ang nakalakip na Internet Explorer sa Windows Explorer sa iba-ibang mga bersyon ng Windows, at nagpatunay na kayang tumakbo ng Windows 98 at iba pang mga bersyon ng Windows nang walang Internet Explorer at iba pang inilakip na programa; pinabilis din nito ang pagtakbo ng Windows. Napasinungalingan ang mga pag-aangkin ng Microsoft na hindi maaalis ang Internet Explorer mula sa Windows 98, kung maalis man ito, hindi ito gagana, at kung gumana man ito, tatakbo ito nang napakabagal. Sa katotohanan, ang pag-aalis ng Internet Explorer ay nagbigay ng kabaligtaran ng mga sinabi ng Microsoft, bagaman sa pag-aalis na ito ay hindi na magagamit ang mga bersyon ng Notepad at Wordpad alang-alang sa Windows 98, ngunit malulutas naman ito kung gagamitin ang Notepad at Wordpad alang-alang sa Windows 95 sa Windows 98, at mawawala rin ang Windows Update, na malulutas din sa madaling paraan.
+
+Pag-uuri at paggamit
+Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+Noong Nobyembre 5, 2007 naman, naglabas ang Microsoft ng isang OS na pantagalingkod, ngunit sa pagkakataong ito, ito ay alang-alang naman sa mga tahanan hindi sa mga tanggapan, ito ang Windows Home Server, ang pinakaunang Windows na pantagalingkod na ginawa alang-alang sa mga tahanan. Unang ipinakilala ito ng Microsoft sa Consumer Electronics Show noong Enero 8, 2007. Ilan sa mga itinatampok sa bagong OS ay ang kakayahan nitong gumawa ng mga bak-ap araw-araw ng mga kompyuter alang-alang sa madaliang pagbangon sakaling masira man, at, ayon sa Microsoft, ang pagkakaroon ng isang higit na nakapagitna at buong daan sa mga kompyuter at talaksan nitong nakaugnay sa kompyuter na mayroong Windows Home Server. Ayon din sa Microsoft, ito raw ang sagot sa panininop kung mayroong malaking katipunan ng mga retrato, musika at bidyo.
+
+Makabagong pananaliksik
+Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa batong sedimentaryo ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal.
+
+Tingnan din
+* Batong sedimentaryo
+* Heolohiya
+* Mga patong ng naipong mineral
+
+Mga sanggunian
+^ Heolohiya Technical Monograph Series, Vol. 3, Batong sedimentaryo.
+^ Pagpepetsang estratigrapiko Standards & Reference Archive (Arkitektura #68).

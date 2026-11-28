@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Distillation (homonymie).
+
+Distillation (Systèmes 6)
+
+Domaine
+Génie chimique
+Classification
+Distillation (Systèmes)
+Objet principal
+Séparation thermique de phases
+Méthodologie
+Colonnes de fractionnement
+Statut
+Procédé de raffinage
+
+Dans la littérature scientifique contemporaine, l'étude approfondie de distillation repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique.
+Depuis le début de la commercialisation de l’iPhone, des écouteurs avec micro intégré sont vendus avec le terminal.
+
+Caractéristiques techniques
+Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance.
+Au 31 mai 2016, treize modèles différents d'iPhone ont été commercialisés depuis 2007 : un par an jusqu'en 2012, et deux en 2013, 2014 et 2015. Ils sont à chaque fois accompagnés d'une nouvelle mouture du système d'exploitation iOS qui en est à sa version 9.3.5. Au mois de janvier 2015, on compte plus de 1,21 million d'applications disponibles pour la plateforme iOS.
+
+Classification et applications
+Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation.
+L’iPhone est annoncé le 9 janvier 2007, et commercialisé le 29 juin 2007 aux États-Unis, le 9 novembre 2007 en Allemagne et au Royaume-Uni, et le 28 novembre 2007 en France. Puis durant l’année 2008 en Asie, dans le reste de l’Europe et au Canada.
+
+Recherche contemporaine
+Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures.
+
+Voir aussi
+* Distillation
+* Génie chimique
+* Séparation thermique de phases
+
+Notes et références
+^ Génie chimique Technical Monograph Series, Vol. 6, Distillation.
+^ Colonnes de fractionnement Standards & Reference Archive (Systèmes #149).

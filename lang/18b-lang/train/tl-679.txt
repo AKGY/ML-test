@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Relasyonal na database, tingnan ang Relasyonal na database (paglilinaw).
+
+Relasyonal na database (Sukatan 10)
+
+Larangan
+Agham pangkompyuter
+Pag-uuri
+Relasyonal na database (Sukatan)
+Pangunahing tuon
+Nakabalangkas na imbakan ng datos
+Pamamaraan
+Normalisasyon ng talahanayan
+Katayuan
+Pamantayan sa industriya
+
+Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira.
+Noong panahong iyon, si Dave Cutler ay isa rating pinunong arkitekto ng kakatigil lamang na proyektong PRISM, isang proyekto alang-alang sa pagpapabuti ng arkitekturang RISC ng Digital Electronics Corporation at Mica, ang paunang bansag sa kaparaanang pampamamalakad ng naturang arkitekturang pangkompyuter. At noong itinapos ng DEC ang proyekto, agad na kinuha ng Microsoft si Dave Cutler upang gawin ang kaparaanang pampamamalakad. Marami ang naghinalang dinala ni Cutler at ng kanyang kawanian ang ilang bahagi ng kodigo alang-alang sa Mica kaya naman binantaang sakdalin ng DEC ang Microsoft kundi nila itutuloy ang pagtaguyod ng Windows NT alang-alang sa DEC Alpha. Bagaman dito, sabay ding inalis ng Microsoft at Compaq, ang bahay-kalakal na bumili ng DEC noong bumagsak ito, ang pagtaguyod sa isa at isa noong Agosto 1999.
+
+Mga katangiang teknikal
+Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik.
+Noong Mayo 22, 1990, inilabas ng Microsoft ang Windows 3.0, ang ikaapat na bersyon ng Microsoft Windows. Agad itong naging isa sa mga pinakatanyag at mabiling kaparaanang pampamamalakad sa kasaysayan ng Microsoft Windows at ng buong pamilihang pang-OS, at ang mayroong pinakamalaking naiambag sa pagsikat ng Microsoft at Microsoft Windows sa pamilihang panteknolohiya. At malamang ang mga pangunahing dahilan nito ay ito lamang ang nag-iisang bersyon ng Microsoft Windows na mayroong kakayahang tumakbo sa tatlong magkakaibang uri ng alaala.
+
+Pag-uuri at paggamit
+Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon.
+Noong Marso 28, 2003, inilabas ng Microsoft ang Windows Server 2003 sa mga pamilihan. Ayon sa Microsoft, ang kaparaanang pampamamalakad ay dalawang ulit na higit na mabilis sa lahat ng paggawa nito kung ihahambing sa ibang mga OS. Ito rin daw ay nakakatipid ng 20% sa pangkalahatang gastos, at 50% ang matitipid kung ihahambing sa Windows NT Server 4.0. Ilan sa mga bagay na pinagbutihan dito ay ang Active Directory at mga patakarang pampamamahala nito. Bagaman dito, maging sa pinakabagong bersyon nito, walang pagtaguyod ang OS alang-alang sa maraming programang pangkompyuter, lalo na sa mga programang pantagalingkod kahit sa mga gawa ng Microsoft mismo.
+
+Makabagong pananaliksik
+Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon.
+
+Tingnan din
+* Relasyonal na database
+* Agham pangkompyuter
+* Nakabalangkas na imbakan ng datos
+
+Mga sanggunian
+^ Agham pangkompyuter Technical Monograph Series, Vol. 10, Relasyonal na database.
+^ Normalisasyon ng talahanayan Standards & Reference Archive (Sukatan #236).

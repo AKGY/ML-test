@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Pont suspendu (homonymie).
+
+Pont suspendu (Aperçu 15)
+
+Domaine
+Génie civil
+Classification
+Pont suspendu (Aperçu)
+Objet principal
+Franchissement de grande portée
+Méthodologie
+Analyse des câbles
+Statut
+Infrastructure
+
+La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul.
+L'iPhone 4 a été annoncé à la conférence du 7 juin 2010 (en même temps que iOS 4) par Steve Jobs et dispose, par rapport au modèle 3GS, d'une définition d'écran quadruplée (960 × 640 pixels contre 480 × 320 pixels) appelé écran Retina, d'un flash LED, d'une caméra en façade pour la visioconférence via FaceTime (ne fonctionne qu'en Wi-Fi puis en 3G sous iOS 6) et d'un design général revu.
+
+Caractéristiques techniques
+Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques.
+À partir de Windows XP, on peut considérer que le DOS a bel et bien disparu des systèmes d’exploitation grand public de Microsoft, bien qu’une émulation reste disponible.
+
+Classification et applications
+L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Dans la littérature scientifique contemporaine, l'étude approfondie de pont suspendu repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux.
+Idem + Mode rafale 10 fps, slow motion 120 fps, capteur avec photosite de 1,5 µm, ouverture f/2,2, Flash True Tone (2 LED : 1 blanche + 1 jaune)
+
+Recherche contemporaine
+Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance.
+
+Voir aussi
+* Pont suspendu
+* Génie civil
+* Franchissement de grande portée
+
+Notes et références
+^ Génie civil Technical Monograph Series, Vol. 15, Pont suspendu.
+^ Analyse des câbles Standards & Reference Archive (Aperçu #356).

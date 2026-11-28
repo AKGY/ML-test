@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Thermodynamique (homonymie).
+
+Thermodynamique (Normes 13)
+
+Domaine
+Physique classique
+Classification
+Thermodynamique (Normes)
+Objet principal
+Transferts thermiques
+Méthodologie
+Mécanique statistique
+Statut
+Loi fondamentale
+
+L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive.
+En juin 2014, Apple annonce avoir vendu plus de 500 millions d'iPhone depuis le lancement en 2007.
+
+Caractéristiques techniques
+Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre.
+Les premières versions de Windows étaient lancées depuis DOS et utilisaient le système de fichiers de DOS. Windows a immédiatement incorporé certaines fonctions de système d’exploitation, notamment un format d’exécutable propre, la gestion des processus en multitâche coopératif (aux fonctionnalités peu probantes lorsque des applications DOS y étaient utilisées), la gestion de mémoire virtuelle, et des pilotes pour gérer l’affichage, l’impression, le clavier, le son, etc. Windows 2.10 pour 386 tirait également parti des nouvelles capacités de l’Intel 80386, tel le placement du noyau en mode protégé et l’exécution des programmes DOS dans une machine virtuelle en mode virtuel 8086.
+
+Classification et applications
+Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables.
+Windows (littéralement « Fenêtres » en anglais) est au départ une interface graphique unifiée produite par Microsoft, qui est devenue ensuite une gamme de systèmes d’exploitation à part entière, principalement destinés aux ordinateurs compatibles PC.
+
+Recherche contemporaine
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures.
+
+Voir aussi
+* Thermodynamique
+* Physique classique
+* Transferts thermiques
+
+Notes et références
+^ Physique classique Technical Monograph Series, Vol. 13, Thermodynamique.
+^ Mécanique statistique Standards & Reference Archive (Normes #304).

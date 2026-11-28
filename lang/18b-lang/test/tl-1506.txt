@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Bangko sentral, tingnan ang Bangko sentral (paglilinaw).
+
+Bangko sentral (Balangkas 14)
+
+Larangan
+Makroekonomika
+Pag-uuri
+Bangko sentral (Balangkas)
+Pangunahing tuon
+Patakaran sa pananalapi
+Pamamaraan
+Pamamahala ng pondo
+Katayuan
+Institusyong pinansyal
+
+Sa matataong lungsod, nakatutulong ang maayos na pagpaplano upang mabawasan ang pagsisikip, makatipid sa enerhiya, at mapalawak ang kapasidad. Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Ang masusing pagsusuri sa bangko sentral ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon.
+Dahil sa suliranin ng mga makapangyarihang panagutang pantagapangasiwa, ang mga bersyong Windows Vista at ang mga sumusunod dito ay niluklukan na ng User Account Control. Ito raw, ayon sa Microsoft, ang nagdulot sa Windows Vista sa pagiging pinakaligtas na OS na ginawa ng Microsoft. Bagaman nakaluklok ang UAC sa Windows Vista nang pangkaraniwan, mailuluklok din ito sa mga naunang bersyon ng Windows mula sa websayt ng Microsoft.
+
+Mga katangiang teknikal
+Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli. Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid.
+Ang Windows Defender, dating kilala bilang Windows AntiSpyware, ay isang nakaluklok na programa sa Windows Vista, ngunit maaari ring mailuklok sa Windows XP, na punong panlaban sa mga adwer, ispaywer at ispamwer. Ilan sa mga kagamitan nito ang Microsoft SpyNet, isang lambat-lambat ng Microsoft na kumukuha ng kaalaman mula sa mga kasapi nito upang madaling makaalam ng mga bagong banta at malutas ito, at ang Software Explorer, isang bahagi ng Defender na pinapahintulutan ang mga tagagamit nitong usisain ang mga programang tumatakbo sa kasalukuyan at nang nakatakda sa kanilang kompyuter. Binansagan din ito ng ZDNet bilang pinakamabuting libreng panlabang-ispaywer. Ngunit bagaman dito, mayroong ilang kabagalan ang pagtakbo nito.
+
+Pag-uuri at paggamit
+Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi.
+Sa kadalian ng pagnanakaw ng mga hudyat mula sa Windows, ang naging malaking suliranin rito ay kapag nanakaw ang hudyat alang-alang sa isang panagutang pantagapangasiwa, ang pinakamakapangyarihang panagutan, lagot na ang kompyuter na pinatatakbuhan ng Windows..
+
+Makabagong pananaliksik
+Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon. Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok.
+
+Tingnan din
+* Bangko sentral
+* Makroekonomika
+* Patakaran sa pananalapi
+
+Mga sanggunian
+^ Makroekonomika Technical Monograph Series, Vol. 14, Bangko sentral.
+^ Pamamahala ng pondo Standards & Reference Archive (Balangkas #329).

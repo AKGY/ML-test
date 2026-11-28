@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Ferromagnétisme (homonymie).
+
+Ferromagnétisme (Systèmes 12)
+
+Domaine
+Électromagnétisme
+Classification
+Ferromagnétisme (Systèmes)
+Objet principal
+Alignement magnétique spontané
+Méthodologie
+Mesure d'hystérésis
+Statut
+Propriété matérielle
+
+Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Dans la littérature scientifique contemporaine, l'étude approfondie de ferromagnétisme repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables.
+En 2012, les iPhone sont disponibles chez les quatre grands opérateurs français, Orange, SFR, Bouygues Telecom, et Free Mobile (lancé en janvier de cette année) de même que chez Apple pour tout opérateur.
+
+Caractéristiques techniques
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive.
+Les premiers modèles EDGE (2007), 3G (2008), 3GS (2009), 4 (2010), 4s (2011), 5 (2012), 5c (2013) et 5s (2013) ne sont plus en vente. Seul l'iPhone 6 (2014) et ses successeurs sont encore commercialisés. Les iPhone EDGE, 3G, 3GS et 4 ne bénéficient plus des améliorations logicielles d'iOS depuis le passage respectivement à iOS 3.1.3, 4.2.1, 6.1.6 et 7.1.2 disponibles pour les autres modèles à partir de l'iPhone 4s. L'arrivée en septembre 2015 de l'iPhone 6s et l'iPhone 6s Plus coïncide avec celle du nouveau système d'exploitation iOS 9.
+
+Classification et applications
+Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité.
+IBM ne pensait pas l'usage du mode graphique viable avec la limitation à 640 K du DOS ni la faible résolution des écrans de l'époque et s'orienta vers un multi-fenêtrage en mode texte, Topview, très réactif, mais gardant malheureusement l'inconfort du DOS.
+
+Recherche contemporaine
+Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure.
+
+Voir aussi
+* Ferromagnétisme
+* Électromagnétisme
+* Alignement magnétique spontané
+
+Notes et références
+^ Électromagnétisme Technical Monograph Series, Vol. 12, Ferromagnétisme.
+^ Mesure d'hystérésis Standards & Reference Archive (Systèmes #291).

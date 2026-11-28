@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Halamang baskular, tingnan ang Halamang baskular (paglilinaw).
+
+Halamang baskular (Teorya 15)
+
+Larangan
+Botanika
+Pag-uuri
+Halamang baskular (Teorya)
+Pangunahing tuon
+Pagdaloy sa xylem at phloem
+Pamamaraan
+Taksonomiya ng halaman
+Katayuan
+Tracheophyta
+
+Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema.
+Kahon ng Windows 1.0; pansining hindi pa ito nabubuksan, at nakasulat sa kahong isa itong kapaligirang pampamamalakad
+
+Mga katangiang teknikal
+Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa halamang baskular ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos.
+Noong panahong iyon, si Dave Cutler ay isa rating pinunong arkitekto ng kakatigil lamang na proyektong PRISM, isang proyekto alang-alang sa pagpapabuti ng arkitekturang RISC ng Digital Electronics Corporation at Mica, ang paunang bansag sa kaparaanang pampamamalakad ng naturang arkitekturang pangkompyuter. At noong itinapos ng DEC ang proyekto, agad na kinuha ng Microsoft si Dave Cutler upang gawin ang kaparaanang pampamamalakad. Marami ang naghinalang dinala ni Cutler at ng kanyang kawanian ang ilang bahagi ng kodigo alang-alang sa Mica kaya naman binantaang sakdalin ng DEC ang Microsoft kundi nila itutuloy ang pagtaguyod ng Windows NT alang-alang sa DEC Alpha. Bagaman dito, sabay ding inalis ng Microsoft at Compaq, ang bahay-kalakal na bumili ng DEC noong bumagsak ito, ang pagtaguyod sa isa at isa noong Agosto 1999.
+
+Pag-uuri at paggamit
+Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad.
+Noong Pebrero 17, 2000, inilabas ng Microsoft ang Windows 2000, isang kaparaanang pampamamalakad na batay sa arkitekturang NT.. Bagaman noong una, pinagpipilitan ng Microsoft na ilalabas nila ang OS nang Oktubre 6, 1999, o nang alin mang petsa sa 1999. Lubhang ipinagmamalaki ng Microsoft ang OS, kagaya ng nakasaad sa itaas, ngunit walang masyadong nagbago sa OS sa larangan ng GUI, at ang hitsura nito ay kamukhang-kamukha pa rin ng Windows 98 at NT 4.0. Mariin ding iginigiit ng Microsoft na ang Windows 2000 ay alang-alang sa mga tanggapan, at hindi ipinapayo alang-alang sa mga tahanan. Ang dahilang ito ay, bagaman mayroong dagdag na pagtaguyod ang Windows 2000 alang-alang sa hardwer, marami pa ring mga larong pangkompyuter at hardwer ang hindi itinataguyod ng Windows 2000.
+
+Makabagong pananaliksik
+Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay.
+
+Tingnan din
+* Halamang baskular
+* Botanika
+* Pagdaloy sa xylem at phloem
+
+Mga sanggunian
+^ Botanika Technical Monograph Series, Vol. 15, Halamang baskular.
+^ Taksonomiya ng halaman Standards & Reference Archive (Teorya #363).

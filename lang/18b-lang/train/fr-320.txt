@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Cartographie (homonymie).
+
+Cartographie (Contrôle 10)
+
+Domaine
+Géomatique
+Classification
+Cartographie (Contrôle)
+Objet principal
+Projection spatiale
+Méthodologie
+Levés géodésiques
+Statut
+Discipline appliquée
+
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Dans la littérature scientifique contemporaine, l'étude approfondie de cartographie repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques.
+La gamme Windows est composée de plusieurs branches (voir la section Branches techniques de Windows) :
+
+Caractéristiques techniques
+La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux.
+On pouvait utiliser Windows avec d’autres DOS que le MS-DOS de Microsoft, comme PC-DOS d’IBM ou DR-DOS, sous réserve de passer outre les messages de dissuasion émis lors de l’installation. À partir de Windows 95, l’interface graphique est devenue commercialement associée à MS-DOS. Cela a motivé un procès entre Caldera, éditeur à l’époque de DR-DOS, qui permettait également de faire tourner Windows, et Microsoft. Caldera estimait en effet que Microsoft adoptait ainsi une pratique anticoncurrentielle de vente forcée, sans fondement technique réel.
+
+Classification et applications
+Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond.
+L'iPhone 4s, d'apparence identique à l'iPhone 4, a été présenté au siège d'Apple à Cupertino par Tim Cook, nouveau CEO de la firme, le 4 octobre 2011. Doté d'une nouvelle puce « A5 bicœur », il présente comme principales innovations un appareil photo 8 Mpx et l'assistant personnel à reconnaissance vocale Siri, en étant animé par le système d'exploitation iOS 5 dont la commercialisation s'effectue concomitamment le 14 octobre 2011. Le « S » de 4s signifie « Siri » et non « speed » comme pour le 3GS[réf. insuffisante].
+
+Recherche contemporaine
+Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées.
+
+Voir aussi
+* Cartographie
+* Géomatique
+* Projection spatiale
+
+Notes et références
+^ Géomatique Technical Monograph Series, Vol. 10, Cartographie.
+^ Levés géodésiques Standards & Reference Archive (Contrôle #245).

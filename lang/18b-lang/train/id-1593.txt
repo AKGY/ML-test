@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Dinamika fluida, lihat Dinamika fluida (disambiguasi).
+
+Dinamika fluida (Teori 14)
+
+Bidang
+Mekanika kontinuum
+Klasifikasi
+Dinamika fluida (Teori)
+Fokus utama
+Aliran Navier-Stokes
+Metodologi
+Pengujian terowongan angin
+Status
+Ilmu fisika
+
+Dalam literatur ilmiah modern, kajian sistematis mengenai dinamika fluida bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis. Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi. Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan. Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Apabila gangguan dari luar melampaui ambang batas kritis, sistem akan mengalami peralihan cepat menuju konfigurasi kesetimbangan baru. Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Tabel referensi lengkap merangkum tetapan terverifikasi, faktor konversi satuan, dan koefisien empiris untuk keperluan rujukan cepat.
+Kebanyakan apel bagus dimakan mentah-mentah (tak dimasak), dan juga digunakan banyak jenis makanan pesta. Apel dimasak sampai lembek untuk dibuat saus apel. Apel juga dibuat untuk menjadi minuman sari buah apel.
+
+Karakteristik teknis
+Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu. Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat.
+Kelompok A - Berbunga awal musim, 1 hingga 3 Mei di Inggris (Gravenstein, Red Astrachan)
+
+Klasifikasi dan penerapan
+Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang. Penerapan praktis memerlukan perhatian cermat terhadap pelepasan panas, kelelahan material, serta jadwal pemeliharaan berkala. Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang.
+Ada lebih 7.500 kultivar apel yang diketahui sejauh ini di wilayah beriklim sedang dan subtropis. Kebanyakan kultivar apel ini ditanam untuk dimakan segar, dimasak atau dijadikan cider. Apel untuk cider biasanya terlalu masam dan sepat untuk dimakan segar, tetapi memberikan rasa yang cukup memuaskan (dan tidak tertanding oleh apel segar) dalam cider.
+
+Penelitian modern
+Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam. Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya.
+
+Lihat pula
+* Dinamika fluida
+* Mekanika kontinuum
+* Aliran Navier-Stokes
+
+Referensi
+^ Mekanika kontinuum Technical Monograph Series, Vol. 14, Dinamika fluida.
+^ Pengujian terowongan angin Standards & Reference Archive (Teori #346).

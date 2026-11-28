@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Kompilator, lihat Kompilator (disambiguasi).
+
+Kompilator (Evaluasi 15)
+
+Bidang
+Rekayasa perangkat lunak
+Klasifikasi
+Kompilator (Evaluasi)
+Fokus utama
+Penerjemahan kode sumber
+Metodologi
+Optimasi pohon sintaksis
+Status
+Perangkat lunak sistem
+
+Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang. Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Tabel referensi lengkap merangkum tetapan terverifikasi, faktor konversi satuan, dan koefisien empiris untuk keperluan rujukan cepat.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Apabila gangguan dari luar melampaui ambang batas kritis, sistem akan mengalami peralihan cepat menuju konfigurasi kesetimbangan baru.
+Atalanta, juga dari mitologi Yunani, berlomba dengan teman pelamarnya dalam upaya menghindari pernikahan. Ia mengatasi mereka semua kecuali Hippomenes (atau Melanion, nama yang mungkin berasal darimelon, yaitu kata Yunani yang berarti "apel" atau buah-buahan umumnya), yang mengalahkannya bukan karena kecepatan tetapi dengan cara licik. Hippomenes sadar bahwa dirinya tidak dapat memenangkan perlombaan secara adil, sehingga ia menggunakan tiga apel emas (karunia Aphrodite, dewi cinta) untuk memindahkan perhatian Atalanta. Setelah berlari secepat mungkin sambil memanfaatkan ketiga apel itu, Hippomenes akhirnya berhasil memenangkan perlombaan dan hati Atalanta.
+
+Karakteristik teknis
+Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat. Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya. Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik.
+Masih ada beberapa kultivar lama yang diproduksi secara besar-besaran, tetapi biasanya diaktifkan oleh pekebun rumah dan petani yang menjual langsung ke pasar setempat. Banyak kultivar apel yang memiliki rasa dan rupa tersendiri yang masih ada, kampanye konservasi apel diluncurkan di seluruh dunia untuk melestarikan kultivar-kultivar tersebut dari kepunahan.
+
+Klasifikasi dan penerapan
+Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis. Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya. Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu. Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah.
+Penanam apel menghasilkan apel yang lebih kuat melalui proses penyilangan. Misalnya, sejak 1930-an, Excelsior Experiment Station di Universitas Minnesota telah memperkenalkan kultivar apel kuat penting yang ditanam secara luas di seluruh negeri Minnesota dan Wisconsin, baik secara komersial maupun pribadi. Contoh kultivar-kultivar baru itu adalah Haralson, Wealthy, Honeygold, dan Honeycrisp.
+
+Penelitian modern
+Arsitektur sistem modular memudahkan penggantian komponen serta pembaruan bertahap tanpa menghentikan operasi utama. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai. Berbeda dengan pendekatan heuristik terdahulu, kerangka kerja masa kini menguraikan interaksi kompleks menjadi variabel keadaan yang mengikuti hukum kekekalan.
+
+Lihat pula
+* Kompilator
+* Rekayasa perangkat lunak
+* Penerjemahan kode sumber
+
+Referensi
+^ Rekayasa perangkat lunak Technical Monograph Series, Vol. 15, Kompilator.
+^ Optimasi pohon sintaksis Standards & Reference Archive (Evaluasi #367).

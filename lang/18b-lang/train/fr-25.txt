@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Roche sédimentaire (homonymie).
+
+Roche sédimentaire (Conception 2)
+
+Domaine
+Géologie
+Classification
+Roche sédimentaire (Conception)
+Objet principal
+Strates de dépôts minéraux
+Méthodologie
+Datation stratigraphique
+Statut
+Classe lithologique
+
+Dans la littérature scientifique contemporaine, l'étude approfondie de roche sédimentaire repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens.
+En Chine, il est distribué par China Unicom depuis 2009 avec toutefois des limitations au niveau des fonctionnalités, entre autres les iPhone distribués en Chine ne sont pas équipés de la technologie Wi-Fi.
+
+Caractéristiques techniques
+Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul.
+La deuxième branche, dite branche Windows NT (Windows NT 3.1, NT 4.0, puis Windows 2000), est apparue en 1993. C’est un développement repartant de zéro, destiné aux ordinateurs personnels, aux serveurs et à des ordinateurs non compatibles PC. Elle a d’abord été utilisée dans les entreprises. Avec Windows XP, sorti en 2001, qui continue la branche Windows NT, cette branche est désormais aussi grand public, et se poursuit avec Windows Vista, Windows 7 et Windows 8 et Windows 10 ;
+
+Classification et applications
+Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures.
+La quatrième branche, dite branche Windows CE, apparue en 1996 avec Windows CE 1.0. Elle est destinée aux systèmes embarqués et matériels légers et portables (assistant personnel, téléphone portable). C’est la base de Windows Mobile et Pocket PC ;
+
+Recherche contemporaine
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation.
+
+Voir aussi
+* Roche sédimentaire
+* Géologie
+* Strates de dépôts minéraux
+
+Notes et références
+^ Géologie Technical Monograph Series, Vol. 2, Roche sédimentaire.
+^ Datation stratigraphique Standards & Reference Archive (Conception #43).

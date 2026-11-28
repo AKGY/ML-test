@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Superkonduktibidad, tingnan ang Superkonduktibidad (paglilinaw).
+
+Superkonduktibidad (Estruktura 9)
+
+Larangan
+Pisika ng materya
+Pag-uuri
+Superkonduktibidad (Estruktura)
+Pangunahing tuon
+Walang resistensiyang kuryente
+Pamamaraan
+Napakalamig na sistema
+Katayuan
+Kwantum na penomeno
+
+Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa superkonduktibidad ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni.
+Noong Pebrero 17, 2000, inilabas ng Microsoft ang Windows 2000, isang kaparaanang pampamamalakad na batay sa arkitekturang NT.. Bagaman noong una, pinagpipilitan ng Microsoft na ilalabas nila ang OS nang Oktubre 6, 1999, o nang alin mang petsa sa 1999. Lubhang ipinagmamalaki ng Microsoft ang OS, kagaya ng nakasaad sa itaas, ngunit walang masyadong nagbago sa OS sa larangan ng GUI, at ang hitsura nito ay kamukhang-kamukha pa rin ng Windows 98 at NT 4.0. Mariin ding iginigiit ng Microsoft na ang Windows 2000 ay alang-alang sa mga tanggapan, at hindi ipinapayo alang-alang sa mga tahanan. Ang dahilang ito ay, bagaman mayroong dagdag na pagtaguyod ang Windows 2000 alang-alang sa hardwer, marami pa ring mga larong pangkompyuter at hardwer ang hindi itinataguyod ng Windows 2000.
+
+Mga katangiang teknikal
+Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon.
+Ang mga katangian ng Windows 3.0 ay pinagbutihan pa noong, Abril 6, 1992, inilabas ng Microsoft ang Windows 3.1, isang bagong OS ng Microsoft na batay sa Windows 3.0, na mayroong dagdag na pagsasaayos sa mga suliranin ng Windows 3.0, at pagtaguyod sa mga midya at TrueType. Bagaman marami pa rin itong kulang na katangiang mahahalagang, katulad ng mahahabang pangalang pantalaksan, isang hapag-gawaan, o isang kaparaanang pananggalang mula sa mga talaksang mapanira, matatagpuan lahat sa katunggali nitong OS/2, isang OS na tinulungan ding pagbutihin dati ng Microsoft, ng IBM, naging matagumpay pa rin ito sa pamilihang pang-OS. Ang pangunahing nagdulot nito ay ang kasikatan ng nauna pa nitong bersyon, ang Windows 3.0.
+
+Pag-uuri at paggamit
+Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+Naglabas din ng mga pagpapabuti ang Microsoft alang-alang sa Windows. Ang Windows 3.11 ay halos kaparang-kapara ng Windows 3.1, at nagdagdag lamang ng ilang mga talaksan. Bagaman dito, marami pa ring mga sirang matatagpuan sa Windows 3.1 ang matatagpuan pa rin sa Windows 3.11.
+
+Makabagong pananaliksik
+Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+
+Tingnan din
+* Superkonduktibidad
+* Pisika ng materya
+* Walang resistensiyang kuryente
+
+Mga sanggunian
+^ Pisika ng materya Technical Monograph Series, Vol. 9, Superkonduktibidad.
+^ Napakalamig na sistema Standards & Reference Archive (Estruktura #212).

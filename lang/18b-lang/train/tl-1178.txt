@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Hidrolohiya, tingnan ang Hidrolohiya (paglilinaw).
+
+Hidrolohiya (Prinsipyo 13)
+
+Larangan
+Agham pandaigdig
+Pag-uuri
+Hidrolohiya (Prinsipyo)
+Pangunahing tuon
+Pamamahagi ng tubig-tabang
+Pamamaraan
+Pagmomodelo ng ilog
+Katayuan
+Agham pangkalikasan
+
+Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon.
+Ang arkitektura ay ginawa sa ilalim ng pamumuno ni Dave Cutler, ang punong arkitekto sa paggawa ng Windows NT. Ginawa ang Windows NT sa utos ng Microsoft na gumawa siya ng isang bitbiting, magagamit sa iba-ibang mga arkitekturang pangkompyuter, OS/2, at isa ring bitbiting pamalit sa Windows na nananalig sa isang DOS. Ngunit nang ang kanyang pulutong ay matapos, iba na ang kaparaanang kanilang nagawa.
+
+Mga katangiang teknikal
+Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan.
+Ang mga katangian ng Windows 3.0 ay pinagbutihan pa noong, Abril 6, 1992, inilabas ng Microsoft ang Windows 3.1, isang bagong OS ng Microsoft na batay sa Windows 3.0, na mayroong dagdag na pagsasaayos sa mga suliranin ng Windows 3.0, at pagtaguyod sa mga midya at TrueType. Bagaman marami pa rin itong kulang na katangiang mahahalagang, katulad ng mahahabang pangalang pantalaksan, isang hapag-gawaan, o isang kaparaanang pananggalang mula sa mga talaksang mapanira, matatagpuan lahat sa katunggali nitong OS/2, isang OS na tinulungan ding pagbutihin dati ng Microsoft, ng IBM, naging matagumpay pa rin ito sa pamilihang pang-OS. Ang pangunahing nagdulot nito ay ang kasikatan ng nauna pa nitong bersyon, ang Windows 3.0.
+
+Pag-uuri at paggamit
+Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay.
+Naglabas din ng mga pagpapabuti ang Microsoft alang-alang sa Windows. Ang Windows 3.11 ay halos kaparang-kapara ng Windows 3.1, at nagdagdag lamang ng ilang mga talaksan. Bagaman dito, marami pa ring mga sirang matatagpuan sa Windows 3.1 ang matatagpuan pa rin sa Windows 3.11.
+
+Makabagong pananaliksik
+Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema.
+
+Tingnan din
+* Hidrolohiya
+* Agham pandaigdig
+* Pamamahagi ng tubig-tabang
+
+Mga sanggunian
+^ Agham pandaigdig Technical Monograph Series, Vol. 13, Hidrolohiya.
+^ Pagmomodelo ng ilog Standards & Reference Archive (Prinsipyo #305).

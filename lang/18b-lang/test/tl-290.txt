@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Kriptograpikong hash, tingnan ang Kriptograpikong hash (paglilinaw).
+
+Kriptograpikong hash (Arkitektura 3)
+
+Larangan
+Seguridad ng impormasyon
+Pag-uuri
+Kriptograpikong hash (Arkitektura)
+Pangunahing tuon
+Tatak digital na may tiyak na haba
+Pamamaraan
+Pagsusuri ng pagkakapareho
+Katayuan
+Batayang kriptograpiko
+
+Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon.
+Dahil sa Windows Life-Cycle Policy, isang patakaran pampagtaguyod ng Microsoft, pinapatid ng Microsoft ang pagtaguyod sa mga bersyon ng Windows matapos ang 4 na taon pagkatapos ng malawakang pagkaroon nito sa pamilihan. Bagaman mayroong ilang kataliwasan kung saan pinapahaba pa ng Microsoft ang pagtaguyod sa mga bersyon ng Windows na totoong mabili nang ilang taon, kagaya ng Windows 2000, na ang pagtaguyod mula sa Microsoft ay pinahaba hanggang Hunyo 30, 2010.
+
+Mga katangiang teknikal
+Ang masusing pagsusuri sa kriptograpikong hash ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok.
+↑ "Listing of available Windows 10 language packs". Msdn.microsoft.com. http://msdn.microsoft.com/goglobal/ee461121#AvailableLanguagePacks. Hinango noong january 5, 2015.
+
+Pag-uuri at paggamit
+Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham. Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon.
+Mayroon namang isang pag-aaral na isinaliksik ni Nicholas Petreley, isang manunulat ng mga patungkol sa Linux, na nagsasabing ang Linux naman daw ay higit na ligtas kaysa sa Windows.
+
+Makabagong pananaliksik
+Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales.
+
+Tingnan din
+* Kriptograpikong hash
+* Seguridad ng impormasyon
+* Tatak digital na may tiyak na haba
+
+Mga sanggunian
+^ Seguridad ng impormasyon Technical Monograph Series, Vol. 3, Kriptograpikong hash.
+^ Pagsusuri ng pagkakapareho Standards & Reference Archive (Arkitektura #68).

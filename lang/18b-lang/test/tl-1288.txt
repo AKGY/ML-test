@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Tipograpiya, tingnan ang Tipograpiya (paglilinaw).
+
+Tipograpiya (Estruktura 15)
+
+Larangan
+Disenyong grapiko
+Pag-uuri
+Tipograpiya (Estruktura)
+Pangunahing tuon
+Linaw ng titik at pagkakaayos
+Pamamaraan
+Sukat ng pagitan ng letra
+Katayuan
+Komunikasyong biswal
+
+Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan. Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Sa matataong lungsod, nakatutulong ang maayos na pagpaplano upang mabawasan ang pagsisikip, makatipid sa enerhiya, at mapalawak ang kapasidad.
+Dahil sa suliranin ng mga makapangyarihang panagutang pantagapangasiwa, ang mga bersyong Windows Vista at ang mga sumusunod dito ay niluklukan na ng User Account Control. Ito raw, ayon sa Microsoft, ang nagdulot sa Windows Vista sa pagiging pinakaligtas na OS na ginawa ng Microsoft. Bagaman nakaluklok ang UAC sa Windows Vista nang pangkaraniwan, mailuluklok din ito sa mga naunang bersyon ng Windows mula sa websayt ng Microsoft.
+
+Mga katangiang teknikal
+Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Ang masusing pagsusuri sa tipograpiya ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya.
+Pinagbabawalan ng UAC ang tahasang pagganap ng mga programang gumagamit ng mga kagamitan ng kaparaanan ng kaparaanang pampamamalakad nang walang pahintulot mula sa isang tagapangasiwa. Ito ay dahil pinapatakbo ng UAC ang alin mang panagutan bilang isang pangkaraniwang panagutan, maging pantagapangasiwa man ito. Ito, ayon sa Microsoft, ang bumabawas sa pangkalahatang dulot ng mga birus at iba pang banta.
+
+Pag-uuri at paggamit
+Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura.
+Ntoskrnl.exe · hal.dll · Paggawang pampagtigil ng sistema · Svchost.exe · Registry · Windows service · Service Control Manager · WOW/WOW64 · DLL · EXE · NTLDR/Windows Boot Manager · Winlogon · Recovery Console · P/A · WinRE · WinPE · Kernel Patch Protection
+
+Makabagong pananaliksik
+Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo.
+
+Tingnan din
+* Tipograpiya
+* Disenyong grapiko
+* Linaw ng titik at pagkakaayos
+
+Mga sanggunian
+^ Disenyong grapiko Technical Monograph Series, Vol. 15, Tipograpiya.
+^ Sukat ng pagitan ng letra Standards & Reference Archive (Estruktura #374).

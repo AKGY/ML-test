@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Catalyse (homonymie).
+
+Catalyse (Aperçu 19)
+
+Domaine
+Chimie physique
+Classification
+Catalyse (Aperçu)
+Objet principal
+Abaissement d'énergie d'activation
+Méthodologie
+Cinétique de surface
+Statut
+Synthèse industrielle
+
+Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre.
+Le 7 juin 2010, Apple annonce que 225 000 applications sont disponibles sur l’App Store. Chaque semaine, 15 000 applications sont soumises et 95 % sont acceptées. Depuis le lancement de l’App Store, 1 milliard de dollars ont alors (juin 2010) été reversé aux développeurs.
+
+Caractéristiques techniques
+La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance.
+Le 9 mars 2015, Apple annonce avoir vendu plus de 700 millions d'iPhone depuis le lancement en 2007.
+
+Classification et applications
+Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive.
+La version 3.1 poussa la qualité un peu plus loin en remplaçant Adobe Type Manager par TrueType. Une version 3.11 (Windows for Workgroups) intégra de façon native l'usage du réseau local.
+
+Recherche contemporaine
+Dans la littérature scientifique contemporaine, l'étude approfondie de catalyse repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique.
+
+Voir aussi
+* Catalyse
+* Chimie physique
+* Abaissement d'énergie d'activation
+
+Notes et références
+^ Chimie physique Technical Monograph Series, Vol. 19, Catalyse.
+^ Cinétique de surface Standards & Reference Archive (Aperçu #464).

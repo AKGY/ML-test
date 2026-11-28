@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Nombre premier (homonymie).
+
+Nombre premier (Normes 15)
+
+Domaine
+Théorie des nombres
+Classification
+Nombre premier (Normes)
+Objet principal
+Entiers indivisibles
+Méthodologie
+Méthodes de crible
+Statut
+Objet mathématique
+
+Les données empiriques confirment que des améliorations progressives de conception génèrent des gains durables d'efficacité. Les démonstrations théoriques établissent des bornes strictes de performance sous des hypothèses idéalisées servant de référence aux ingénieurs. Les progrès dans la précision de fabrication ont accru la fiabilité des composants tout en réduisant les coûts sur l'ensemble du cycle de vie. La validation expérimentale exige d'isoler les variables confondantes au moyen d'essais contrôlés et d'instruments étalonnés.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+À travers les archives historiques, les savants ont documenté des cycles récurrents et des anomalies régionales bien avant l'apparition des théories quantitatives. Les variations de température ambiante, de pression et de composition entraînent des modifications mesurables des indicateurs physiques et biologiques. Les évaluations quantitatives prennent en compte aussi bien le rendement immédiat que les effets cumulatifs sur plusieurs années d'observation. Les enquêtes longitudinales suivent l'évolution structurelle de cohortes représentatives afin d'identifier les facteurs déterminants.
+↑ (en) « Snowden Refuses to Use iPhone for Security Reasons », sputniknews.com,‎ 19 janvier 2015
+
+Caractéristiques techniques
+Les cadres d'interopérabilité autorisent des sous-systèmes hétérogènes à échanger des états vérifiés de manière fiable. La synthèse de sources multiples permet aux décideurs et aux ingénieurs d'élaborer des stratégies robustes face à l'incertitude. La numérisation haute résolution préserve les archives fragiles tout en permettant l'indexation automatisée des textes. La restauration du patrimoine s'appuie sur des essais non destructifs permettant d'analyser les matériaux anciens sans altérer l'édifice.
+↑ (en) Survey: Most iPhone 4 Users 'Very Satisfied' - Sarah Jacobsson Purewal, PCWorld, 5 août 2010
+
+Classification et applications
+Les revues scientifiques diffusent des jeux de données ouverts accompagnés de codes d'analyse pour garantir la reproductibilité des résultats. Les organisations internationales révisent périodiquement les critères d'essai pour intégrer les avancées métrologiques et les exigences de sécurité. Les audits d'infrastructures publiques évaluent régulièrement l'usure mécanique et la conformité aux normes de résilience. Les méthodes analytiques modernes combinent la télédétection satellitaire, les stations au sol et les bases de données historiques dans des modèles unifiés.
+Microsoft Bob conçu pour remplacer le gestionnaire de programme dans Windows 3.1x et Windows 95 mais a été un échec flagrant qui a conduit à son abandon rapide (avant la sortie de Windows 98).
+
+Recherche contemporaine
+Les comparaisons entre zones climatiques illustrent comment l'adaptation locale façonne les caractéristiques structurelles. Les analyses de sensibilité identifient les paramètres d'entrée qui exercent la plus forte influence sur les trajectoires simulées. Les programmes de conservation privilégient la continuité des habitats et la diversité génétique pour maintenir la résilience écologique. Dans les corridors urbains denses, une planification intégrée réduit la congestion, limite la consommation d'énergie et augmente la capacité du réseau.
+
+Voir aussi
+* Nombre premier
+* Théorie des nombres
+* Entiers indivisibles
+
+Notes et références
+^ Théorie des nombres Technical Monograph Series, Vol. 15, Nombre premier.
+^ Méthodes de crible Standards & Reference Archive (Normes #358).

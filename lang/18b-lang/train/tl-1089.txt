@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Polinasyon, tingnan ang Polinasyon (paglilinaw).
+
+Polinasyon (Sintesis 10)
+
+Larangan
+Ekolohiyang ebolusyonaryo
+Pag-uuri
+Polinasyon (Sintesis)
+Pangunahing tuon
+Paglilipat ng polen ng halaman
+Pamamaraan
+Pagsubaybay sa mga tagadala
+Katayuan
+Ugnayang pangkalikasan
+
+Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa polinasyon ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik.
+Ang arkitektura ay ginawa sa ilalim ng pamumuno ni Dave Cutler, ang punong arkitekto sa paggawa ng Windows NT. Ginawa ang Windows NT sa utos ng Microsoft na gumawa siya ng isang bitbiting, magagamit sa iba-ibang mga arkitekturang pangkompyuter, OS/2, at isa ring bitbiting pamalit sa Windows na nananalig sa isang DOS. Ngunit nang ang kanyang pulutong ay matapos, iba na ang kaparaanang kanilang nagawa.
+
+Mga katangiang teknikal
+Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon.
+Inilabas ang Windows Vista noong Enero 30, 2007 sa buong daigdig; inilabas naman ito sa mga malalaking mangangalakal sa isang higit na maagang petsa ng Nobyembre 30, 2006. Bago pa ang paglalabas na ito, ilang ulit na ring ipinahayag ng Microsoft ang paglalabas ng Windows Vista nang simula pa noong Hulyo ng 2006, at nangako rin sila rating ilalabas nila ito nang Disyembre 2006 ngunit hindi natuparan ng Microsoft ang mga petsang ito. Naglakip ito ng mararaming pagbabago lalo na sa GUI nito. Isa na rito ang inibang Start Menu, at ang bagong disenyong Aero na nagbibigay ng napapaglagusang-liwanag na mga dungawan, ngunit nakakabagal ito ng pagtakbo ng kaparaanang pampamamalakad. Bagaman dito, maraming nagsasabing pangit ang OS na ito dahil sa laki ng kinakain nitong kagamitan at alaalang pangkompyuter, at sa kawalang-pagtaguyod nito sa napakaraming sopwer at hardwer. Kasama rin sa bersyong ito ang pangangailangan ipasugid" ang Windows Vista, isang kayarian laban sa pamimirata. Kundi gagawin matapos ang 30 araw na palugit mula sa araw ng pagkaluklok sa kompyuter, maraming kagamitan ng OS ang mamamatay at babagal.  Bagaman mayroon nang ganito, madali pa ring mababaliwala ang katangiang ito sa pamamagitan ng mga napakaraming pangwarak na ipinamimigay nang libre sa Internet.
+
+Pag-uuri at paggamit
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran.
+Bukod pa rito, ang pinakamalaking pag-aangkin ng Microsoft sa panig ng kaligtasan ay nang sinabi nitong ang Windows Vista ang pinakaligtas na OS magpakailanman. Ang pag-aangking ito ay dahil sa pagkakaroon ng Vista ng User Account Control, Internet Explorer 8, BitLocker Drive Encryption at mga teknolohiyang pampagsasalihim.
+
+Makabagong pananaliksik
+Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema.
+
+Tingnan din
+* Polinasyon
+* Ekolohiyang ebolusyonaryo
+* Paglilipat ng polen ng halaman
+
+Mga sanggunian
+^ Ekolohiyang ebolusyonaryo Technical Monograph Series, Vol. 10, Polinasyon.
+^ Pagsubaybay sa mga tagadala Standards & Reference Archive (Sintesis #248).

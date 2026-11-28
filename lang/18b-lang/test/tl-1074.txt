@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Kadena ng suplay, tingnan ang Kadena ng suplay (paglilinaw).
+
+Kadena ng suplay (Disenyo 9)
+
+Larangan
+Pamamahala ng operasyon
+Pag-uuri
+Kadena ng suplay (Disenyo)
+Pangunahing tuon
+Daloy ng lohistika at produkto
+Pamamaraan
+Pagsasaayos ng imbentaryo
+Katayuan
+Sistemang pang-industriya
+
+Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Ang mga limitasyon sa ekonomiya at lohistika ay madalas na nagtatakda kung gaano kabilis tinatanggap ang mga bagong teknolohiya sa imprastraktura. Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales. Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham.
+Dahil sa Windows Life-Cycle Policy, isang patakaran pampagtaguyod ng Microsoft, pinapatid ng Microsoft ang pagtaguyod sa mga bersyon ng Windows matapos ang 4 na taon pagkatapos ng malawakang pagkaroon nito sa pamilihan. Bagaman mayroong ilang kataliwasan kung saan pinapahaba pa ng Microsoft ang pagtaguyod sa mga bersyon ng Windows na totoong mabili nang ilang taon, kagaya ng Windows 2000, na ang pagtaguyod mula sa Microsoft ay pinahaba hanggang Hunyo 30, 2010.
+
+Mga katangiang teknikal
+Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Sa matataong lungsod, nakatutulong ang maayos na pagpaplano upang mabawasan ang pagsisikip, makatipid sa enerhiya, at mapalawak ang kapasidad. Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli.
+Aero · ClearType · Desktop Window Manager · DirectX · Windows Explorer · Taskbar · Start menu · Windows Shell (Ngalang-espasyo ng Shell · Special Folders · Mga pagsasamang pantalaksan) · Windows Search (Iniligtas na paghanap, iFilters) · Graphics Device Interface · Windows Imaging Format · Salansang Next Generation TCP/IP · .NET Framework · Awdyo · Paglilimbag (XML Paper Specification) · Windows Script Host (VBScript, JScript) · COM (OLE, OLE Automation, DCOM, ActiveX, Nakayaring pagsisilid)
+
+Pag-uuri at paggamit
+Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan.
+Mayroon namang isang pag-aaral na isinaliksik ni Nicholas Petreley, isang manunulat ng mga patungkol sa Linux, na nagsasabing ang Linux naman daw ay higit na ligtas kaysa sa Windows.
+
+Makabagong pananaliksik
+Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok.
+
+Tingnan din
+* Kadena ng suplay
+* Pamamahala ng operasyon
+* Daloy ng lohistika at produkto
+
+Mga sanggunian
+^ Pamamahala ng operasyon Technical Monograph Series, Vol. 9, Kadena ng suplay.
+^ Pagsasaayos ng imbentaryo Standards & Reference Archive (Disenyo #222).

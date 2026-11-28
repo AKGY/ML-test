@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Kompayler, tingnan ang Kompayler (paglilinaw).
+
+Kompayler (Mekanismo 1)
+
+Larangan
+Inhenyeriya ng sopwer
+Pag-uuri
+Kompayler (Mekanismo)
+Pangunahing tuon
+Pagsasalin ng kodigo
+Pamamaraan
+Pagpapabuti ng sintaks
+Katayuan
+Kagamitang pang-sistema
+
+Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon.
+Isa sa mga pag-aangkin ng Microsoft na ang kanilang Windows ay higit na ligtas ay higit na ligtas daw ang Windows XP kaysa sa Linux, at ginagawang 15 ulit na higit na ligtas ang pagkakaroon ng SP2 sa Windows XP ang OS.
+
+Mga katangiang teknikal
+Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa kompayler ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan.
+Noong Hulyo 12, 2006 naman, inilabas ng Microsoft ang Windows Fundametals for Legacy PCs. Sa katotohanan, isa lamang itong pinamura at pinababang pagkakalimbag ng Windows XP. At dahil dito, ang hitsura nito ay totoong katulad na katulad pa rin ng Windows XP. Ginawa ng Microsoft ang bersyong ito alang-alang sa mga luma at mababagal na mga kompyuter.
+
+Pag-uuri at paggamit
+Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik.
+Noong una, ang pagpapabuti ng Microsoft sa Windows ay mariing pinipigilan ng mga pagsasakdal ng Apple. Ito ay dahil sa hindi mailakip ng Microsoft ang mga katangiang kagaya ng mga nagpapatung-patong na dungawan, at ang tapunan ng basura sa paniniwala ng Apple na ang mga istilong iyon ay dapat panghawakan ng Apple lamang dahil sila ang unang gumawa at gumamit ng ganoong istilo, at ang mga ito ay saklaw ng karapatang-aring sila ay tanging may-hawak. Sa lahat-lahat, inaangkin ng Apple na nalugi sila nang USD 5 bilyon dahil dito.
+
+Makabagong pananaliksik
+Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya.
+
+Tingnan din
+* Kompayler
+* Inhenyeriya ng sopwer
+* Pagsasalin ng kodigo
+
+Mga sanggunian
+^ Inhenyeriya ng sopwer Technical Monograph Series, Vol. 1, Kompayler.
+^ Pagpapabuti ng sintaks Standards & Reference Archive (Mekanismo #17).

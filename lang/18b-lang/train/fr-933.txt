@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Compilateur (homonymie).
+
+Compilateur (Principes 4)
+
+Domaine
+Génie logiciel
+Classification
+Compilateur (Principes)
+Objet principal
+Traduction de code source
+Méthodologie
+Optimisation syntaxique
+Statut
+Outil système
+
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique.
+À la suite de recours en justice, les deux autres opérateurs mobiles français SFR et Bouygues Telecom décident de rendre disponible l’iPhone à leurs clients avant la fin décembre 2008,. Toutefois les délais de commercialisation s'avèrent trop justes et l’appareil n’est disponible chez SFR et chez Bouygues Telecom que début 2009.
+
+Caractéristiques techniques
+Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Dans la littérature scientifique contemporaine, l'étude approfondie de compilateur repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives.
+En février 2012, Apple lance un compte à rebours en annonçant que la personne qui téléchargera la 25 milliardième application sur l'App Store gagnera une carte iTunes de 10 000 dollars, celle-ci est téléchargée par un utilisateur chinois le 5 mars 2012,.
+
+Classification et applications
+Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques.
+Dès juin 2008, les développeurs distribuent leurs applications à travers un portail dédié sur iPhone : App Store. Les développeurs ont le choix du prix sachant qu'Apple prélève une commission de 30 %, cependant Apple propose aux développeurs qui désirent distribuer leurs applications gratuitement de pouvoir le faire sans aucuns frais autres que l’inscription au « programme de développement » (99 USD).
+
+Recherche contemporaine
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes.
+
+Voir aussi
+* Compilateur
+* Génie logiciel
+* Traduction de code source
+
+Notes et références
+^ Génie logiciel Technical Monograph Series, Vol. 4, Compilateur.
+^ Optimisation syntaxique Standards & Reference Archive (Principes #92).

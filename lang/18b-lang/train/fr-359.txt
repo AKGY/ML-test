@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Pollinisation (homonymie).
+
+Pollinisation (Mesures 1)
+
+Domaine
+Écologie évolutive
+Classification
+Pollinisation (Mesures)
+Objet principal
+Transfert du pollen
+Méthodologie
+Suivi des vecteurs
+Statut
+Interaction mutualiste
+
+Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre.
+L’iPhone possède les mêmes fonctionnalités que les iPod quant à la lecture des formats multimédia (musiques, livres audio, podcasts (balados), clips vidéos, films, séries télévisées, photographies) et se synchronise tout comme lui à l’aide du logiciel iTunes. Il permet également l’accès à une version optimisée de YouTube.
+
+Caractéristiques techniques
+Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux.
+L'iPhone 5, animé par iOS 6 avec la nouvelle puce A6, a été présenté lors du discours inaugural du 12 septembre 2012. Son écran est plus long avec 8,85 cm mais de même largeur que tous ses prédécesseurs avec 4,99 cm. La définition est 1 136 × 640, format 16/9. Il est plus fin (7,6 mm), plus léger (112 g) et a une surface d'affichage plus grande avec 44 cm2. Il est également, avec la nouvelle génération d'iPod et d'iPad, l'un des premiers appareils mobiles d'Apple à abandonner le connecteur 30 broches (utilisé pour la connexion par USB), existant depuis 2003, pour le remplacer par une nouvelle connectique appelée Lightning, réversible et plus petite. Le dos de l'iPhone 5 est fait d'aluminium anodisé de la série 6000 avec des inserts en céramique vitrifiée dans le haut et le bas du boîtier (pour le modèle blanc-argenté) ou de verre teinté (pour le modèle noir-ardoise). Phil Schiller d'Apple a présenté l'appareil comme « l'iPhone le plus fin à ce jour ». La capacité de la batterie est quasi identique avec 1 440 mAh. Il supporte la norme 4G LTE, mais n'est pas compatible avec tous les réseaux, selon le choix des bandes de fréquence utilisées dans chaque pays.
+
+Classification et applications
+Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond.
+Windows 3 intégra trois versions livrées simultanément : une en mode 8086 (16 bits simples), une seconde en mode 80286 (16 bits avec adressage étendu) et une troisième en mode 80386 (adressage 32 bits). L'appel de la commande win depuis le DOS effectuait quelques tests système et lançait automatiquement la version jugée la plus appropriée, sauf demande expresse de l'utilisateur au moyen de paramètres. La version du DOS était elle aussi testée, afin de substituer autant de fonctions Windows que possible à celle du DOS, qui ne servait plus guère que de lanceur et d'implanter les vecteurs d'appel aux bons endroits (un effet collatéral fut une série de messages d'avertissement si on lançait Windows depuis un OS concurrent comme DR-DOS). Son usage d'Adobe Type Manager le positionna comme un concurrent sérieux du MacIntosh et déclencha de la part d'Apple un procès en contrefaçon. Mais Apple le perdit à cause du précédent de l'Alto.
+
+Recherche contemporaine
+Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité.
+
+Voir aussi
+* Pollinisation
+* Écologie évolutive
+* Transfert du pollen
+
+Notes et références
+^ Écologie évolutive Technical Monograph Series, Vol. 1, Pollinisation.
+^ Suivi des vecteurs Standards & Reference Archive (Mesures #23).

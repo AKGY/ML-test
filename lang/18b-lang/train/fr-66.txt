@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Base de données relationnelle (homonymie).
+
+Base de données relationnelle (Analyse 13)
+
+Domaine
+Informatique
+Classification
+Base de données relationnelle (Analyse)
+Objet principal
+Stockage structuré
+Méthodologie
+Normalisation algébrique
+Statut
+Standard industriel
+
+Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Dans la littérature scientifique contemporaine, l'étude approfondie de base de données relationnelle repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux.
+La troisième branche, parfois appelée branche Windows 9x, est apparue en 1995 et a existé parallèlement avec la branche NT. Cette branche a débuté avec Windows 95, suivi de Windows 98 et Windows Me. Elle était plus connue du grand public et avait pour vocation de remplacer la première branche. C’est la première branche grand public compatible 32 bits. L'interface graphique était compatible avec le mode 32-bits mais basée sur l'OS MS-DOS (en version 7.1) nativement 16-bits avec néanmoins l'ajout de quelques modes de gestion améliorée de la mémoire ;
+
+Caractéristiques techniques
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques.
+En mars 2009, l’opérateur français Orange, qui détenait jusqu’à cette date l’exclusivité iPhone en France, annonce avoir vendu 810 000 appareils depuis sa sortie. Le 22 mai, Orange affirme en avoir écoulé un million d’exemplaires.
+
+Classification et applications
+Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation.
+À cause du noyau NT trop jeune et de l'utilisation importante de programmes tournant sous MS-DOS, Microsoft décida d’éditer un système d’exploitation à destination du grand public, qui reprendrait certains avantages de Windows NT tout en restant compatible avec les versions antérieures de Windows et MS-DOS.
+
+Recherche contemporaine
+L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables.
+
+Voir aussi
+* Base de données relationnelle
+* Informatique
+* Stockage structuré
+
+Notes et références
+^ Informatique Technical Monograph Series, Vol. 13, Base de données relationnelle.
+^ Normalisation algébrique Standards & Reference Archive (Analyse #311).

@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Sistema ng suspensyon, tingnan ang Sistema ng suspensyon (paglilinaw).
+
+Sistema ng suspensyon (Dinamika 6)
+
+Larangan
+Inhenyeriya ng sasakyan
+Pag-uuri
+Sistema ng suspensyon (Dinamika)
+Pangunahing tuon
+Katatagan at ginhawa sa biyahe
+Pamamaraan
+Galaw ng bukal at damper
+Katayuan
+Bahagi ng tsasis
+
+Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura.
+Batay sa dalawang nagsasariling pag-aaral, ang OneCare lamang ang tanging programang bumagsak sa 17 mga antibirus na sinulit. Natagpuan lamang ng OneCare ang 82.4% sa 500,000 mga birus na iniharap.
+
+Mga katangiang teknikal
+Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham. Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan.
+Ayon sa isang ulat, walang gaanong nagbago sa Windows Vista kung ihahambing sa Windows XP. Ang Vista ay katulad na katulad pa rin daw ng XP sa kaligtasan nito, na sinasabing mababa, at ang Vista ay nag-iba lamang ng hitsura. Ang Windows Vista raw ay marami pa ring mga butas sa kaligtasan nito, at walang pinagkaiba sa pagsasanggalang nito mula sa mga birus.
+
+Pag-uuri at paggamit
+Ang masusing pagsusuri sa sistema ng suspensyon ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit. Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan.
+Ang Windows Defender, dating kilala bilang Windows AntiSpyware, ay isang nakaluklok na programa sa Windows Vista, ngunit maaari ring mailuklok sa Windows XP, na punong panlaban sa mga adwer, ispaywer at ispamwer. Ilan sa mga kagamitan nito ang Microsoft SpyNet, isang lambat-lambat ng Microsoft na kumukuha ng kaalaman mula sa mga kasapi nito upang madaling makaalam ng mga bagong banta at malutas ito, at ang Software Explorer, isang bahagi ng Defender na pinapahintulutan ang mga tagagamit nitong usisain ang mga programang tumatakbo sa kasalukuyan at nang nakatakda sa kanilang kompyuter. Binansagan din ito ng ZDNet bilang pinakamabuting libreng panlabang-ispaywer. Ngunit bagaman dito, mayroong ilang kabagalan ang pagtakbo nito.
+
+Makabagong pananaliksik
+Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Regular na binabago ng mga pandaigdigang organisasyon ang mga pamantayan sa pagsusuri upang umayon sa mas makabagong kagamitan. Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan.
+
+Tingnan din
+* Sistema ng suspensyon
+* Inhenyeriya ng sasakyan
+* Katatagan at ginhawa sa biyahe
+
+Mga sanggunian
+^ Inhenyeriya ng sasakyan Technical Monograph Series, Vol. 6, Sistema ng suspensyon.
+^ Galaw ng bukal at damper Standards & Reference Archive (Dinamika #144).

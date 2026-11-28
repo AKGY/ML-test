@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Polinasyon, tingnan ang Polinasyon (paglilinaw).
+
+Polinasyon (Dinamika 8)
+
+Larangan
+Ekolohiyang ebolusyonaryo
+Pag-uuri
+Polinasyon (Dinamika)
+Pangunahing tuon
+Paglilipat ng polen ng halaman
+Pamamaraan
+Pagsubaybay sa mga tagadala
+Katayuan
+Ugnayang pangkalikasan
+
+Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo.
+Inilabas ang Windows Vista noong Enero 30, 2007 sa buong daigdig; inilabas naman ito sa mga malalaking mangangalakal sa isang higit na maagang petsa ng Nobyembre 30, 2006. Bago pa ang paglalabas na ito, ilang ulit na ring ipinahayag ng Microsoft ang paglalabas ng Windows Vista nang simula pa noong Hulyo ng 2006, at nangako rin sila rating ilalabas nila ito nang Disyembre 2006 ngunit hindi natuparan ng Microsoft ang mga petsang ito. Naglakip ito ng mararaming pagbabago lalo na sa GUI nito. Isa na rito ang inibang Start Menu, at ang bagong disenyong Aero na nagbibigay ng napapaglagusang-liwanag na mga dungawan, ngunit nakakabagal ito ng pagtakbo ng kaparaanang pampamamalakad. Bagaman dito, maraming nagsasabing pangit ang OS na ito dahil sa laki ng kinakain nitong kagamitan at alaalang pangkompyuter, at sa kawalang-pagtaguyod nito sa napakaraming sopwer at hardwer. Kasama rin sa bersyong ito ang pangangailangan ipasugid" ang Windows Vista, isang kayarian laban sa pamimirata. Kundi gagawin matapos ang 30 araw na palugit mula sa araw ng pagkaluklok sa kompyuter, maraming kagamitan ng OS ang mamamatay at babagal.  Bagaman mayroon nang ganito, madali pa ring mababaliwala ang katangiang ito sa pamamagitan ng mga napakaraming pangwarak na ipinamimigay nang libre sa Internet.
+
+Mga katangiang teknikal
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento.
+Kahon ng Windows 1.0; pansining hindi pa ito nabubuksan, at nakasulat sa kahong isa itong kapaligirang pampamamalakad
+
+Pag-uuri at paggamit
+Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan.
+Noong Agosto 24, 1995, ngunit ang kaunahang balak ay dapat Hulyo 11, inilabas ng Microsoft ang Windows 95, ang pinakamalaking hakbang sa pagbabago sa GUI ng Microsoft Windows simula nang inilabas ito, at ang pinakaunang ganap na pantahanang kaparaanang pampamamalakad na ginawa ng Microsoft; ang mga naunang OS ay naasa sa MS-DOS. Kasama sa mga malalaking pagbabago nito sa GUI ay isang ganap na hapag-gawaang hindi na alang-alang sa mga pinaliit na dungawan kundi alang-alang na sa paglalagay ng mga talaksan at iba pa, paggamit ng kanang bahagi ng maws, higit na pinadaling pakikipag-ugnayan sa Internet sa tulong ng mga nakaluklok nang pagtaguyod sa iba-ibang mga pang-Internet na protokol at isang gawaang-baras at Start Menu. Ngunit kailangang alalahaning ang wari ng isang taskbar ay hindi unang nagpakita sa Windows 95 kundi sa Windows 1.0; inalis lamang ito ng Microsoft sa mga sumunod na bersyon, at ibinalik sa Windows 95. Hindi katulad ng mga naunang OS sa Windows 95, likas na tumatakbo ang Windows 95 sa 32-bit; ngunit mayroon pa rin itong pagtaguyod alang-alang sa 16-bit, at kaya pa ring tumakbo rito. At maging kahit sa pinakabagong bersyon ng Microsoft Windows, na ang Windows Vista, ay ginagamit pa rin ang kaparang banghay ng GUI. Bagaman dito, ayon sa Micromart, nasasaloob pa rin sa Windows 95 ang mababang kaligtasan ng mga naunang bersyon ng Windows at MS-DOS. Isa rito ang mababang kaligtasan ng mga panagutang pantagagamit ng Windows 95, bagaman maaari nang magkaroon ng mga mararaming panagutan sa Windows 95, walang kahit ano mang dagdag na kaligtasan itong ibinibigay; pinapahintulutan nito ang pagkakaroon ng mga iba-ibang nais alang-alang sa bawat panagutan, ngunit pinapahintulutan din nitong pindutin ang "Cancel" sa pambungad, at makapagbigay ng malayang daan sa kahit sino mang taong may-hangad na gamitin ang kompyuter. Maging sa Windows 98 ay makikita pa rin ang suliraning ito.
+
+Makabagong pananaliksik
+Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal. Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa polinasyon ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik.
+
+Tingnan din
+* Polinasyon
+* Ekolohiyang ebolusyonaryo
+* Paglilipat ng polen ng halaman
+
+Mga sanggunian
+^ Ekolohiyang ebolusyonaryo Technical Monograph Series, Vol. 8, Polinasyon.
+^ Pagsubaybay sa mga tagadala Standards & Reference Archive (Dinamika #198).

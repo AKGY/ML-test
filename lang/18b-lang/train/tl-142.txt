@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Kinetikang ensima, tingnan ang Kinetikang ensima (paglilinaw).
+
+Kinetikang ensima (Dinamika 11)
+
+Larangan
+Biyokimika
+Pag-uuri
+Kinetikang ensima (Dinamika)
+Pangunahing tuon
+Bilis ng reaksyong kemikal
+Pamamaraan
+Pagsusuring espektropotometriko
+Katayuan
+Regulasyong metaboliko
+
+Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Ang mga talahanayan ng sanggunian ay naglalaman ng mga napatunayang konstante at koepisyente para sa mabilis na paggamit ng mga mananaliksik. Pinapayagan ng mga pamantayang pagsubok ang mga eksperto na ihambing ang iba't ibang algoritmo sa magkatulad na kagamitan. Ipinapakita ng pagsusuri sa mikroskopyo ang maliliit na kaayusan na direktang nakaaapekto sa kabuuang tibay ng materyal.
+Noong Setyembre 14, 2000 naman, at ayon sa ilan, ang kaunahang balak ay Mayo 26, inilabas ang Windows Me, OS na ginawa ng Microsoft alang-alang sa mga tahanan. Walang masyadong nagbago sa Windows Me kung ihahambing sa Windows 2000 at 98, at nagkaroon lamang ito ng higit na bagong bersyon ng Internet Explorer at Windows Media Player. Isinama rin dito ang pinakaunang bersyon ng Windows Movie Maker. Ngunit bagaman iyon, marami ring nagsasabing ang Windows Me ay isa sa mga pinakamapanganib na bersyon ng Windows. Ang pangungutiyang ito ay dahil mabagal daw ito, palaging namamatay, at maraming hindi pinapatakbong programa.
+
+Mga katangiang teknikal
+Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa kinetikang ensima ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal.
+Pakiragdag ang mga pamanahong pagkukulang upang maayos ang artikulo, at pakitanggal ang suleras na ito kapag tapos na ang pagsasapanahon.
+
+Pag-uuri at paggamit
+Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon.
+At sinabi ni Bill Gates na ang kaligtasang ito ng Windows ay dulot ng mga mararaming mananadtad at manunulat ng mga birus, at ang Windows ay higit na magiging ligtas kung higit na marami pang mga mamimili ang magluluklok ng mga pagsasaayos.
+
+Makabagong pananaliksik
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon.
+
+Tingnan din
+* Kinetikang ensima
+* Biyokimika
+* Bilis ng reaksyong kemikal
+
+Mga sanggunian
+^ Biyokimika Technical Monograph Series, Vol. 11, Kinetikang ensima.
+^ Pagsusuring espektropotometriko Standards & Reference Archive (Dinamika #269).

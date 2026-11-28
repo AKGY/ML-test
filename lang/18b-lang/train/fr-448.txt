@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Compilateur (homonymie).
+
+Compilateur (Évaluation 15)
+
+Domaine
+Génie logiciel
+Classification
+Compilateur (Évaluation)
+Objet principal
+Traduction de code source
+Méthodologie
+Optimisation syntaxique
+Statut
+Outil système
+
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens.
+L'iPhone 3G sort le 11 juillet 2008 dans le monde (18 juillet en France), il est compatible avec la norme 3G UMTS avec HSDPA 3,6 Mb/s et intègre un GPS.
+
+Caractéristiques techniques
+Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux.
+À sa mise en ligne, le prix médian est de 0,99 USD et la moyenne de 3,33 $. La répartition est aussi intéressante, 25 % des logiciels sont gratuits et 90 % sont inférieurs à 9,99 USD. Ces chiffres montrent que les logiciels sont des petits utilitaires développés par des « petites structures ». La maîtrise du kit du développement par les éditeurs permettra prochainement de proposer des produits plus aboutis à 14,99 $, 19,99 $ ou 29,99 USD.
+
+Classification et applications
+Dans la littérature scientifique contemporaine, l'étude approfondie de compilateur repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets.
+Les systèmes Windows 95 et suivants furent des évolutions hybrides 16/32 bits des versions Windows 3.0 et 3.1. Ils sont tous construits sur le même modèle de pilotes : les VxD. En 1995, Windows 95 apporta plusieurs améliorations : le multitâche préemptif, la couche réseau inspirée de celle de NT, une interface graphique nouvelle. Ce n’est pas un nouveau système d’exploitation, mais une évolution de Windows 3.1. Windows 95 devait pouvoir fonctionner sur des configurations d’entrée de gamme avec 4 Mo de mémoire vive. La version OSR2 de Windows 95 apporta la prise en charge de l’USB et de FAT32.
+
+Recherche contemporaine
+Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures.
+
+Voir aussi
+* Compilateur
+* Génie logiciel
+* Traduction de code source
+
+Notes et références
+^ Génie logiciel Technical Monograph Series, Vol. 15, Compilateur.
+^ Optimisation syntaxique Standards & Reference Archive (Évaluation #367).

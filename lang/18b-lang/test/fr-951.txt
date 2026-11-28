@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Fonction de hachage (homonymie).
+
+Fonction de hachage (Aperçu 11)
+
+Domaine
+Sécurité informatique
+Classification
+Fonction de hachage (Aperçu)
+Objet principal
+Empreinte numérique de taille fixe
+Méthodologie
+Tests de résistance aux collisions
+Statut
+Primitive cryptographique
+
+La restauration du patrimoine s'appuie sur des essais non destructifs permettant d'analyser les matériaux anciens sans altérer l'édifice. La numérisation haute résolution préserve les archives fragiles tout en permettant l'indexation automatisée des textes. Les contraintes économiques et logistiques déterminent fréquemment le rythme d'adoption des nouvelles technologies dans les infrastructures publiques. Les revues scientifiques diffusent des jeux de données ouverts accompagnés de codes d'analyse pour garantir la reproductibilité des résultats.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les analyses de cycle de vie prennent en compte l'extraction des matières premières, les émissions en service et le recyclage final. Les cadres d'interopérabilité autorisent des sous-systèmes hétérogènes à échanger des états vérifiés de manière fiable. Les enquêtes longitudinales suivent l'évolution structurelle de cohortes représentatives afin d'identifier les facteurs déterminants. Les démonstrations théoriques établissent des bornes strictes de performance sous des hypothèses idéalisées servant de référence aux ingénieurs.
+↑ a et b Jacob Appelbaum, Judith Horchert et Christian Stöcker, « Catalog Reveals NSA Has Back Doors for Numerous Devices », Der Spiegel,‎ 29 décembre 2013
+
+Caractéristiques techniques
+Des verrouillages de sécurité redondants assurent un fonctionnement dégradé maîtrisé en cas de défaillance imprévue. Dans les corridors urbains denses, une planification intégrée réduit la congestion, limite la consommation d'énergie et augmente la capacité du réseau. Les programmes de conservation privilégient la continuité des habitats et la diversité génétique pour maintenir la résilience écologique. Les données empiriques confirment que des améliorations progressives de conception génèrent des gains durables d'efficacité.
+Selon Greenpeace en 2007,, l'iPhone serait un téléphone « toxique ». L'association écologiste a soumis l'iPhone à un laboratoire d'analyses indépendant. Il en ressort que le produit de la firme américaine intégrait un certain nombre de produits toxiques, notamment du PVC, contenu dans les câbles de l'appareil pour les modèles Edge et 3G, ainsi que de l'arsenic, contenu dans les vitres d'écran. Le téléphone d'Apple recelait des substances et des matériaux nocifs pour l'environnement. Un résultat décevant étant donné que Steve Jobs avait annoncé vouloir faire de son entreprise « une pomme plus verte ». Depuis lors, la société a longuement étudié le phénomène, et propose désormais depuis l'iPhone 4 : combiné sans PVC, écouteurs sans PVC, câble USB sans PVC, plaquettes de circuits imprimés sans brome, écran LCD sans mercure, verre sans arsenic.
+
+Classification et applications
+La synthèse de sources multiples permet aux décideurs et aux ingénieurs d'élaborer des stratégies robustes face à l'incertitude. Les analyses de sensibilité identifient les paramètres d'entrée qui exercent la plus forte influence sur les trajectoires simulées. Les progrès dans la précision de fabrication ont accru la fiabilité des composants tout en réduisant les coûts sur l'ensemble du cycle de vie. Les méthodes analytiques modernes combinent la télédétection satellitaire, les stations au sol et les bases de données historiques dans des modèles unifiés.
+Disponible depuis le 1er juillet 2011, en même temps que le SP1 de Windows 7. Successeur de Windows FLP.
+
+Recherche contemporaine
+Les comparaisons entre zones climatiques illustrent comment l'adaptation locale façonne les caractéristiques structurelles. Les variations de température ambiante, de pression et de composition entraînent des modifications mesurables des indicateurs physiques et biologiques. Les procédures diagnostiques associent l'imagerie non invasive à l'inférence statistique pour distinguer les variations normales des anomalies. Les évaluations quantitatives prennent en compte aussi bien le rendement immédiat que les effets cumulatifs sur plusieurs années d'observation.
+
+Voir aussi
+* Fonction de hachage
+* Sécurité informatique
+* Empreinte numérique de taille fixe
+
+Notes et références
+^ Sécurité informatique Technical Monograph Series, Vol. 11, Fonction de hachage.
+^ Tests de résistance aux collisions Standards & Reference Archive (Aperçu #268).

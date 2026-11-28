@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Phonétique (homonymie).
+
+Phonétique (Contrôle 14)
+
+Domaine
+Linguistique
+Classification
+Phonétique (Contrôle)
+Objet principal
+Production des sons
+Méthodologie
+Analyse spectrographique
+Statut
+Discipline empirique
+
+L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Dans la littérature scientifique contemporaine, l'étude approfondie de phonétique repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive.
+Le déverrouillage ou désimlockage (ce dernier terme permet de le distinguer du débridage ou jailbreak) à titre gratuit des téléphones est parfois obligatoire dans certains pays (Singapour et Israël au moins puisque la Belgique a dû rentrer dans le rang en 2009 d'après une directive européenne) ou, comme en France, possible après un délai actuellement de trois mois (il était initialement de six mois) après l'achat auprès d'un opérateur. Le désimlockage n'est pas automatique mais doit être demandé à cet opérateur (et non à Apple) en lui fournissant l'IMEI (littéralement « l'identité internationale d'équipement mobile ») qu'on trouve sur le téléphone lui-même. Après cinq à sept jours, Apple autorise l'iPhone à s'identifier par iTunes auprès d'un autre opérateur. Il faut pour cela se procurer une carte SIM d'un autre opérateur que l'opérateur initial (inutile d'éteindre l'iPhone mais il faut entrer les quatre chiffres de la carte SIM), connecter l'iPhone à iTunes qui envoie aussitôt le message « Félicitation, votre iPhone est maintenant déverrouillé ». On rend alors la carte SIM empruntée et l'iPhone est alors désimlocké pour l'ensemble des opérateurs du monde entier. Au cas où on ne détient pas d'autre carte SIM, il faut sauvegarder ses données sous iTunes puis restaurer depuis cette sauvegarde. Néanmoins, depuis l'iPhone 4 et iOS 5, il est possible, une fois le désimlockage autorisé par Apple, de désimlocker son iPhone sans passer par iTunes, il suffit uniquement d'introduire une carte d'un autre opérateur et de connecter l'iPhone à un réseau Wi-Fi. L'iPhone, recevra automatiquement un message du serveur Apple qui autorisera l'utilisation d'une autre carte SIM.
+
+Caractéristiques techniques
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation.
+Cette section a besoin d'être recyclée (indiquez la date de pose grâce au paramètre date).
+
+Classification et applications
+Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme.
+Après une importante campagne publicitaire aux États-Unis, près de 200 000 exemplaires de l’iPhone sont vendus durant trois semaines de vente.
+
+Recherche contemporaine
+Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales.
+
+Voir aussi
+* Phonétique
+* Linguistique
+* Production des sons
+
+Notes et références
+^ Linguistique Technical Monograph Series, Vol. 14, Phonétique.
+^ Analyse spectrographique Standards & Reference Archive (Contrôle #333).

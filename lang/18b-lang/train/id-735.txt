@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Termodinamika, lihat Termodinamika (disambiguasi).
+
+Termodinamika (Kendali 7)
+
+Bidang
+Fisika klasik
+Klasifikasi
+Termodinamika (Kendali)
+Fokus utama
+Perpindahan kalor dan energi
+Metodologi
+Mekanika statistik
+Status
+Hukum fisika
+
+Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya. Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi. Tabel referensi lengkap merangkum tetapan terverifikasi, faktor konversi satuan, dan koefisien empiris untuk keperluan rujukan cepat.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa. Dalam literatur ilmiah modern, kajian sistematis mengenai termodinamika bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik.
+Apel modern biasanya lebih manis dari kultivar lama karena rasa apel yang diinginkan bervariasi menurut zaman. Kebanyakan orang Amerika Utara dan Eropa menggemari apel yang manis dan sedikit asam, akan tetapi apel asam juga tidak sedikit peminatnya. Apel yang manis tanpa rasa asam populer di Asia, khususnya di India.
+
+Karakteristik teknis
+Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam. Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan.
+Orang mulai pertama kali menanam apel di Asia Tengah. Kini apel berkembang di banyak daerah di dunia yang suhu udaranya lebih dingin. Nama ilmiah pohon apel dalam bahasa Latin ialah Malus domestica. Apel budidaya adalah keturunan dari Malus sieversii asal Asia Tengah, dengan sebagian genom dari Malus sylvestris (apel hutan/apel liar).
+
+Klasifikasi dan penerapan
+Arsitektur sistem modular memudahkan penggantian komponen serta pembaruan bertahap tanpa menghentikan operasi utama. Penerapan praktis memerlukan perhatian cermat terhadap pelepasan panas, kelelahan material, serta jadwal pemeliharaan berkala. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai. Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier.
+Pusat keragaman genus Malus adalah di Turki timur. Pohon apel mungkin merupakan tumbuhan awal yang menjadi tanaman pertanian; buah-buahannya diperbaiki melalui proses seleksi selama ribuan tahun. Iskandar Agung dihargai karena menemukan tumbuhan apel kerdil di Asia Kecil pada tahun 300 SM. Apel musim dingin, yang dipetik pada akhir musim gugur dan disimpan dalam suhu yang sedikit melebihi titik beku, telah menjadi makanan penting di Asia dan Eropa selama ribuan tahun, dan juga di Argentina dan Amerika Serikat sejak kedatangan bangsa Eropa.
+
+Penelitian modern
+Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang. Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu. Berbeda dengan pendekatan heuristik terdahulu, kerangka kerja masa kini menguraikan interaksi kompleks menjadi variabel keadaan yang mengikuti hukum kekekalan. Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya.
+
+Lihat pula
+* Termodinamika
+* Fisika klasik
+* Perpindahan kalor dan energi
+
+Referensi
+^ Fisika klasik Technical Monograph Series, Vol. 7, Termodinamika.
+^ Mekanika statistik Standards & Reference Archive (Kendali #154).

@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Termodinamika, lihat Termodinamika (disambiguasi).
+
+Termodinamika (Standar 18)
+
+Bidang
+Fisika klasik
+Klasifikasi
+Termodinamika (Standar)
+Fokus utama
+Perpindahan kalor dan energi
+Metodologi
+Mekanika statistik
+Status
+Hukum fisika
+
+Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Lembaga regulasi menerbitkan pedoman teknis yang menetapkan batas keselamatan, toleransi bahan, dan prosedur pengujian kelayakan. Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat.
+Meskipun buah terlarang dalam Kitab Kejadian tidak diidentifikasi, namun banyak penganut Kristen percaya bahwa buah itu adalah apel yang digunakan Hawa untuk membujuk Adam agar mencobanya. Hal ini mungkin merupakan akibat dari para pelukis zaman Renaissance yang menambahkan unsur mitologi Yunani dalam adegan Injil (meskipun adakalanya apel diganti oleh buah delima menurut interpretasi pihak tertentu). Dalam hal ini, buah terlarang Firdaus menjadi apel karena dipengaruhi kisah apel emas dari Kebun Hesperides. Justru itu, dalam kisah Kejadian, apel menjadi lambang pengetahuan, hidup abadi, godaan, kejatuhan manusia karena dosa, dan dosa itu sendiri. Dalam bahasa Latin, kata untuk "apel" dan "kejahatan" adalah serupa dalam bentuk tunggal (malus-apel, malum-jahat), dan identik dalam bentuk jamak (mala), dan mungkin ini juga yang memengaruhi gagasan apel sebagai buah terlarang dalam Alkitab.
+
+Karakteristik teknis
+Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis. Berbeda dengan pendekatan heuristik terdahulu, kerangka kerja masa kini menguraikan interaksi kompleks menjadi variabel keadaan yang mengikuti hukum kekekalan. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai. Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi.
+Logo Microsoft Windows per bulan Oktober 2012 saat merilis Windows Server 2012 dan Windows 8
+
+Klasifikasi dan penerapan
+Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Apabila gangguan dari luar melampaui ambang batas kritis, sistem akan mengalami peralihan cepat menuju konfigurasi kesetimbangan baru. Dalam literatur ilmiah modern, kajian sistematis mengenai termodinamika bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis.
+2006 - Windows Vista (Versi 6.0 Build 6000) (Versi pertama yang mendukung tema mode Aero)
+
+Penelitian modern
+Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi. Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah. Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang. Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang.
+
+Lihat pula
+* Termodinamika
+* Fisika klasik
+* Perpindahan kalor dan energi
+
+Referensi
+^ Fisika klasik Technical Monograph Series, Vol. 18, Termodinamika.
+^ Mekanika statistik Standards & Reference Archive (Standar #429).

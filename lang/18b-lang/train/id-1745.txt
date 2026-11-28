@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Termodinamika, lihat Termodinamika (disambiguasi).
+
+Termodinamika (Struktur 15)
+
+Bidang
+Fisika klasik
+Klasifikasi
+Termodinamika (Struktur)
+Fokus utama
+Perpindahan kalor dan energi
+Metodologi
+Mekanika statistik
+Status
+Hukum fisika
+
+Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa. Dalam literatur ilmiah modern, kajian sistematis mengenai termodinamika bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis. Kemajuan terkini dalam miniaturisasi sensor berhasil menekan biaya pemasangan sekaligus meningkatkan ketelitian pengambilan sampel ruang dan waktu. Tabel referensi lengkap merangkum tetapan terverifikasi, faktor konversi satuan, dan koefisien empiris untuk keperluan rujukan cepat.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Landasan teoretis awal mulai dirumuskan pada abad kesembilan belas ketika para peneliti mengamati pola yang konsisten dalam percobaan laboratorium terkendali. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai. Standar dokumentasi mewajibkan pencantuman ketidakpastian pengukuran, ukuran sampel, serta faktor lingkungan yang menyertainya.
+Penanam apel menghasilkan apel yang lebih kuat melalui proses penyilangan. Misalnya, sejak 1930-an, Excelsior Experiment Station di Universitas Minnesota telah memperkenalkan kultivar apel kuat penting yang ditanam secara luas di seluruh negeri Minnesota dan Wisconsin, baik secara komersial maupun pribadi. Contoh kultivar-kultivar baru itu adalah Haralson, Wealthy, Honeygold, dan Honeycrisp.
+
+Karakteristik teknis
+Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis. Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi. Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam.
+Pada tahun 2010, sebuah konsorsium pimpinan Italia mengumumkan bahwa mereka telah menafsirkan seluruh genom apel (varietas Golden Delicious). Apel memiliki sekitar 57.000 gen, jumlah tertinggi pada genom tumbuhan yang dikaji sejauh ini dan lebih banyak gen dari genom manusia (kira-kira 30.000).
+
+Klasifikasi dan penerapan
+Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Catatan pengamatan lapangan yang dikumpulkan selama beberapa dekade menyediakan data dasar penting untuk mengevaluasi perubahan lingkungan maupun teknologi. Penerapan praktis memerlukan perhatian cermat terhadap pelepasan panas, kelelahan material, serta jadwal pemeliharaan berkala. Analisis dimensional memberikan cara yang andal untuk memeriksa persamaan utama dan menentukan parameter penskalaan tak berdimensi.
+Halaman ini tidak dapat disunting oleh pengguna anonim atau pengguna yang baru bergabung untuk jangka waktu yang tidak ditentukan.
+
+Penelitian modern
+Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah. Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat. Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis.
+
+Lihat pula
+* Termodinamika
+* Fisika klasik
+* Perpindahan kalor dan energi
+
+Referensi
+^ Fisika klasik Technical Monograph Series, Vol. 15, Termodinamika.
+^ Mekanika statistik Standards & Reference Archive (Struktur #354).

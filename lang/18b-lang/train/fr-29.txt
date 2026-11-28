@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Dynamique des fluides (homonymie).
+
+Dynamique des fluides (Méthodes 15)
+
+Domaine
+Mécanique des milieux continus
+Classification
+Dynamique des fluides (Méthodes)
+Objet principal
+Écoulements de Navier-Stokes
+Méthodologie
+Essais en soufflerie
+Statut
+Science physique
+
+Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires.
+Depuis octobre 2007, l’iPhone peut également accéder à une version simplifiée de l’iTunes Store, permettant de rechercher le magasin en ligne, d’écouter des extraits musicaux, d’acheter et télécharger de la musique ainsi que des podcasts. Un accord avec Starbucks permet également d’obtenir des informations sur la musique diffusée en temps réel dans certains magasins de la chaîne aux États-Unis.
+
+Caractéristiques techniques
+Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive.
+À cause du noyau NT trop jeune et de l'utilisation importante de programmes tournant sous MS-DOS, Microsoft décida d’éditer un système d’exploitation à destination du grand public, qui reprendrait certains avantages de Windows NT tout en restant compatible avec les versions antérieures de Windows et MS-DOS.
+
+Classification et applications
+Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension.
+Widgets d’Apple (météo, bourse, horloge, etc.) : petites applications d’informations utiles actualisées en temps réel.
+
+Recherche contemporaine
+Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Dans la littérature scientifique contemporaine, l'étude approfondie de dynamique des fluides repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux.
+
+Voir aussi
+* Dynamique des fluides
+* Mécanique des milieux continus
+* Écoulements de Navier-Stokes
+
+Notes et références
+^ Mécanique des milieux continus Technical Monograph Series, Vol. 15, Dynamique des fluides.
+^ Essais en soufflerie Standards & Reference Archive (Méthodes #371).

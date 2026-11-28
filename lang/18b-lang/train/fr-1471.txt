@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Dynamique des fluides (homonymie).
+
+Dynamique des fluides (Principes 6)
+
+Domaine
+Mécanique des milieux continus
+Classification
+Dynamique des fluides (Principes)
+Objet principal
+Écoulements de Navier-Stokes
+Méthodologie
+Essais en soufflerie
+Statut
+Science physique
+
+Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées.
+L'iPhone est assemblé (comme, entre autres, les téléphones portables Nokia, les consoles de jeu de Sony ou les ordinateurs de Dell et Hewlett-Packard) par des ouvriers de la société Foxconn à Shenzhen, dans le sud de la Chine. Cette société, qui a connu une vague de suicides, est souvent pointée du doigt pour les conditions de travail très rudes qu'elle appliquerait à ses 300 000 employés de la ville de Shenzhen.
+
+Caractéristiques techniques
+Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires.
+Windows XP met aussi en évidence les lacunes de sécurité du système et Microsoft est obligé de revoir intégralement le code de Windows en 2003.
+
+Classification et applications
+L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques.
+Le 18 janvier 2011, Apple annonce avoir vendu 16 millions d’iPhone pendant le dernier trimestre de 2010 et le 2 mars, durant le discours inaugural de présentation de l'iPad 2, la marque annonce avoir franchi le cap des 100 millions d’iPhone vendus dans le monde.
+
+Recherche contemporaine
+La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques.
+
+Voir aussi
+* Dynamique des fluides
+* Mécanique des milieux continus
+* Écoulements de Navier-Stokes
+
+Notes et références
+^ Mécanique des milieux continus Technical Monograph Series, Vol. 6, Dynamique des fluides.
+^ Essais en soufflerie Standards & Reference Archive (Principes #146).

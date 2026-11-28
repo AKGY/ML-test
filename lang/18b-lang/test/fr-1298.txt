@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Énergie marémotrice (homonymie).
+
+Énergie marémotrice (Normes 14)
+
+Domaine
+Génie maritime
+Classification
+Énergie marémotrice (Normes)
+Objet principal
+Production par courants de marée
+Méthodologie
+Modélisation hydrodynamique
+Statut
+Source renouvelable
+
+Les variations de température ambiante, de pression et de composition entraînent des modifications mesurables des indicateurs physiques et biologiques. Les analyses de cycle de vie prennent en compte l'extraction des matières premières, les émissions en service et le recyclage final. La validation expérimentale exige d'isoler les variables confondantes au moyen d'essais contrôlés et d'instruments étalonnés. Les revues scientifiques diffusent des jeux de données ouverts accompagnés de codes d'analyse pour garantir la reproductibilité des résultats.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+La synthèse de sources multiples permet aux décideurs et aux ingénieurs d'élaborer des stratégies robustes face à l'incertitude. Des verrouillages de sécurité redondants assurent un fonctionnement dégradé maîtrisé en cas de défaillance imprévue. Les audits d'infrastructures publiques évaluent régulièrement l'usure mécanique et la conformité aux normes de résilience. Les données empiriques confirment que des améliorations progressives de conception génèrent des gains durables d'efficacité.
+↑ (en) « Snowden Refuses to Use iPhone for Security Reasons », sputniknews.com,‎ 19 janvier 2015
+
+Caractéristiques techniques
+Les organisations internationales révisent périodiquement les critères d'essai pour intégrer les avancées métrologiques et les exigences de sécurité. Les procédures diagnostiques associent l'imagerie non invasive à l'inférence statistique pour distinguer les variations normales des anomalies. L'examen détaillé de énergie marémotrice met en évidence des relations complexes entre les propriétés locales et la dynamique globale du système. Les enquêtes longitudinales suivent l'évolution structurelle de cohortes représentatives afin d'identifier les facteurs déterminants.
+↑ Appel en absence ! : Analyse de substances dangereuses dans un iPhone - Note technique 08/2007, Greenpeace, octobre 2007 [PDF] (voir archive)
+
+Classification et applications
+Les évaluations quantitatives prennent en compte aussi bien le rendement immédiat que les effets cumulatifs sur plusieurs années d'observation. Les progrès dans la précision de fabrication ont accru la fiabilité des composants tout en réduisant les coûts sur l'ensemble du cycle de vie. Les gestionnaires de réseau coordonnent les unités de production décentralisées grâce à des algorithmes réagissant en quelques millisecondes. Les analyses de sensibilité identifient les paramètres d'entrée qui exercent la plus forte influence sur les trajectoires simulées.
+↑ (en) « How to Easily Mount Your iPhone As An External Drive in Ubuntu », Make Tech Easier,‎ 30 septembre 2009
+
+Recherche contemporaine
+Les méthodes analytiques modernes combinent la télédétection satellitaire, les stations au sol et les bases de données historiques dans des modèles unifiés. La numérisation haute résolution préserve les archives fragiles tout en permettant l'indexation automatisée des textes. La restauration du patrimoine s'appuie sur des essais non destructifs permettant d'analyser les matériaux anciens sans altérer l'édifice. Dans les corridors urbains denses, une planification intégrée réduit la congestion, limite la consommation d'énergie et augmente la capacité du réseau.
+
+Voir aussi
+* Énergie marémotrice
+* Génie maritime
+* Production par courants de marée
+
+Notes et références
+^ Génie maritime Technical Monograph Series, Vol. 14, Énergie marémotrice.
+^ Modélisation hydrodynamique Standards & Reference Archive (Normes #341).

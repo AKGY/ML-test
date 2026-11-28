@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Kadena ng suplay, tingnan ang Kadena ng suplay (paglilinaw).
+
+Kadena ng suplay (Modelo 17)
+
+Larangan
+Pamamahala ng operasyon
+Pag-uuri
+Kadena ng suplay (Modelo)
+Pangunahing tuon
+Daloy ng lohistika at produkto
+Pamamaraan
+Pagsasaayos ng imbentaryo
+Katayuan
+Sistemang pang-industriya
+
+Binibigyang-priyoridad ng mga programang pangkonserbasyon ang ugnayan ng mga tirahan at pagkakaiba-iba ng henetika upang mapanatili ang katatagan. Pinagsasama ng mga pamamaraang diagnostiko ang ligtas na paglalarawan at estadistika upang makilala ang normal na baryasyon mula sa sakit. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan.
+↑ "Listing of available Windows 10 language packs". Msdn.microsoft.com. http://msdn.microsoft.com/goglobal/ee461121#AvailableLanguagePacks. Hinango noong january 5, 2015.
+
+Mga katangiang teknikal
+Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero.
+Naglalaman ang pahinang ito ng mga simbolo ng PPA sa Unicode. Maaaring makakita ng mga kahon, tandang pananong, o iba pang mga simbolo kung walang suporta.
+
+Pag-uuri at paggamit
+Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Ang masusing pagsusuri sa kadena ng suplay ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Naglalathala ang mga dalubhasang dyornal ng mga bukas na datos kasama ang kodigo sa pagsusuri upang maitaguyod ang katapatan sa agham. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo.
+Pinagbabawalan ng UAC ang tahasang pagganap ng mga programang gumagamit ng mga kagamitan ng kaparaanan ng kaparaanang pampamamalakad nang walang pahintulot mula sa isang tagapangasiwa. Ito ay dahil pinapatakbo ng UAC ang alin mang panagutan bilang isang pangkaraniwang panagutan, maging pantagapangasiwa man ito. Ito, ayon sa Microsoft, ang bumabawas sa pangkalahatang dulot ng mga birus at iba pang banta.
+
+Makabagong pananaliksik
+Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon. Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya.
+
+Tingnan din
+* Kadena ng suplay
+* Pamamahala ng operasyon
+* Daloy ng lohistika at produkto
+
+Mga sanggunian
+^ Pamamahala ng operasyon Technical Monograph Series, Vol. 17, Kadena ng suplay.
+^ Pagsasaayos ng imbentaryo Standards & Reference Archive (Modelo #422).

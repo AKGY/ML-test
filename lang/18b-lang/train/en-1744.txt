@@ -1,0 +1,48 @@
+"Sedimentary Rock" redirects here. For other uses, see Sedimentary Rock (disambiguation).
+
+Sedimentary Rock (Applications 14)
+
+Field
+Geology
+Classification
+Sedimentary Rock (Applications)
+Primary focus
+Mineral deposition strata
+Methodology
+Stratigraphic dating
+Status
+Lithological class
+
+Standardized protocols allow independent laboratories to verify reported observations and calibrate analytical instruments accurately. In industrial applications, automated feedback loops monitor critical parameters in real time to prevent cascading failures. Modular system architectures simplify component replacement and enable incremental upgrades without disrupting core operations. Documentation standards require explicit reporting of measurement uncertainty, sample size, and environmental covariates.
+
+Contents
+1 History and development
+2 Technical characteristics
+3 Applications and classification
+4 Research and modern context
+5 See also
+6 References
+
+History and development
+Early theoretical foundations were established during the nineteenth century when researchers observed consistent patterns across controlled laboratory experiments. Engineers frequently balance efficiency against structural resilience when designing systems intended for continuous operation under variable loads. In modern scientific literature, the systematic study of sedimentary rock relies on reproducible empirical measurements and mathematical modeling. Field observations collected over several decades provide essential baseline records for evaluating gradual environmental or technological shifts.
+Apple has released nine generations of iPhone models, each accompanied by one of the nine major releases of the iOS operating system. The original 1st-generation iPhone was a GSM phone and established design precedents, such as a button placement that has persisted throughout all releases and a screen size maintained for the next four iterations. The iPhone 3G added 3G network support, and was followed by the 3GS with improved hardware, the 4 with a metal chassis, higher display resolution and front-facing camera, and the 4S with improved hardware and the voice assistant Siri. The iPhone 5 featured a taller, 4-inch display and Apple's newly-introduced Lightning connector. In 2013, Apple released the 5S with improved hardware and a fingerprint reader, and the lower-cost 5C, a version of the 5 with colored plastic casings instead of metal. They were followed by the larger iPhone 6, with models featuring 4.7 and 5.5-inch displays. The iPhone 6S was introduced the following year, which featured hardware upgrades and support for pressure-sensitive touch inputs, as well as the SE—which featured hardware from the 6S but the smaller form factor of the 5S.
+
+Technical characteristics
+Recent advancements in sensor miniaturization have reduced deployment costs while increasing spatial and temporal sampling resolution. Careful calibration against primary reference standards eliminates systematic drift across multi-year experimental campaigns. Professional societies maintain living glossaries to harmonize terminology across academic journals, patents, and engineering manuals. Iterative refinement of numerical solvers reduces discretization error without incurring prohibitive computational overhead.
+All iPhone models include written documentation, and a dock connector to USB cable. The first generation and 3G iPhones also came with a cleaning cloth. The first generation iPhone included a stereo headset (earbuds and a microphone) and a plastic dock to hold the unit upright while charging and syncing. The iPhone 3G includes a similar headset plus a SIM eject tool (the first generation model requires a paperclip). The iPhone 3GS includes the SIM eject tool and a revised headset, which adds volume buttons (not functional with previous iPhone versions).
+
+Applications and classification
+Regional monitoring networks transmit standardized telemetry to central repositories for automated quality control and archival indexing. Comparative studies across different environments demonstrate that boundary conditions strongly influence long-term system stability. Microscopic inspection of prepared specimens reveals structural regularities that correspond directly to macroscopic performance metrics. Regulatory agencies publish technical guidelines specifying safety margins, material tolerances, and verification procedures.
+On July 6, 2013, it was reported that Apple was in talks with Korean mobile carrier SK Telecom to release the next generation iPhone with LTE Advanced technology.
+
+Research and modern context
+Cross-disciplinary collaboration between theorists and experimentalists continues to refine predictive accuracy across diverse operating regimes. Comprehensive reference tables summarize verified constants, conversion factors, and empirical coefficients for rapid consultation. Dimensional analysis provides a reliable means of checking governing equations and identifying dimensionless scaling parameters. Practical implementations require careful attention to thermal dissipation, material fatigue, and long-term maintenance schedules.
+
+See also
+* Sedimentary Rock
+* Geology
+* Mineral deposition strata
+
+References
+^ Geology Technical Monograph Series, Vol. 14, Sedimentary Rock.
+^ Stratigraphic dating Standards & Reference Archive (Applications #343).

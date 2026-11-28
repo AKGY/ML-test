@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Base de données relationnelle (homonymie).
+
+Base de données relationnelle (Synthèse 19)
+
+Domaine
+Informatique
+Classification
+Base de données relationnelle (Synthèse)
+Objet principal
+Stockage structuré
+Méthodologie
+Normalisation algébrique
+Statut
+Standard industriel
+
+Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure.
+À la suite de recours en justice, les deux autres opérateurs mobiles français SFR et Bouygues Telecom décident de rendre disponible l’iPhone à leurs clients avant la fin décembre 2008,. Toutefois les délais de commercialisation s'avèrent trop justes et l’appareil n’est disponible chez SFR et chez Bouygues Telecom que début 2009.
+
+Caractéristiques techniques
+Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension.
+Une réorganisation et une clarification du contenu sont nécessaires. Vous pouvez discuter des points à améliorer en page de discussion.
+
+Classification et applications
+Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables.
+À partir de Windows XP, on peut considérer que le DOS a bel et bien disparu des systèmes d’exploitation grand public de Microsoft, bien qu’une émulation reste disponible.
+
+Recherche contemporaine
+La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance.
+
+Voir aussi
+* Base de données relationnelle
+* Informatique
+* Stockage structuré
+
+Notes et références
+^ Informatique Technical Monograph Series, Vol. 19, Base de données relationnelle.
+^ Normalisation algébrique Standards & Reference Archive (Synthèse #461).

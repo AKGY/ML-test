@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Sémaphore (homonymie).
+
+Sémaphore (Applications 16)
+
+Domaine
+Programmation concurrente
+Classification
+Sémaphore (Applications)
+Objet principal
+Synchronisation de fils
+Méthodologie
+Verrouillage atomique
+Statut
+Primitive système
+
+Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension.
+Le téléphone est vendu exclusivement par AT&T aux États-Unis, T-Mobile en Allemagne et O2 au Royaume-Uni. Environ 10 000 exemplaires du mobile se sont vendus la première journée dans chacun de ces deux derniers pays. En France, quatrième pays à recevoir l’iPhone, Orange est le distributeur exclusif à partir du 28 novembre 2007.
+
+Caractéristiques techniques
+Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques.
+Steve Jobs voit alors le lancement de l’iPhone comme une « révolution » comparable à celle des innovations technologiques que représentèrent respectivement en 1984 et 2001 deux autres produits d’Apple, le Macintosh et l’iPod. Lors de son discours d’ouverture à Macworld, le dirigeant d’Apple a déclaré viser 1 % de parts de marché pour 2008, soit environ dix millions d’appareils au niveau mondial.
+
+Classification et applications
+Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité.
+Jusqu'à l'iPhone 4s, Apple a conçu des iPhone dont la batterie était très difficilement remplaçable contrairement à de nombreux autres smartphones et mobiles. Des boutiques en ligne proposent des composants pour iPhone dont une batterie avec l'outillage pour remplacer la batterie par soi-même : pour ce faire, il est nécessaire d'avoir un fer à souder pour la 1re génération et dans la 2e génération, la batterie est collée. La batterie de l'iPhone 4s est vissée avec des vis spéciales. La batterie a 80 % de sa capacité neuve après 400 cycles entiers de décharge et charge.
+
+Recherche contemporaine
+Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive.
+
+Voir aussi
+* Sémaphore
+* Programmation concurrente
+* Synchronisation de fils
+
+Notes et références
+^ Programmation concurrente Technical Monograph Series, Vol. 16, Sémaphore.
+^ Verrouillage atomique Standards & Reference Archive (Applications #397).

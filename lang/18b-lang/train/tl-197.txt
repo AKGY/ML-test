@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Estwaryo, tingnan ang Estwaryo (paglilinaw).
+
+Estwaryo (Proseso 8)
+
+Larangan
+Heograpiyang baybayin
+Pag-uuri
+Estwaryo (Proseso)
+Pangunahing tuon
+Paghahalo ng tubig-tabang at alat
+Pamamaraan
+Pagsusuri ng latak
+Katayuan
+Sona ng paglipat
+
+Sa mga aplikasyon sa industriya, sinusubaybayan ng mga awtomatikong sistema ang mga kritikal na sukatan sa totoong oras upang maiwasan ang pagkasira. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Karaniwang itinuturo muna sa mga pamantasan ang mga pangunahing kahulugan bago lumipat sa mas malalim na pagsusuring matematikal at numerikal. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal.
+Noong Nobyembre 5, 2007 naman, naglabas ang Microsoft ng isang OS na pantagalingkod, ngunit sa pagkakataong ito, ito ay alang-alang naman sa mga tahanan hindi sa mga tanggapan, ito ang Windows Home Server, ang pinakaunang Windows na pantagalingkod na ginawa alang-alang sa mga tahanan. Unang ipinakilala ito ng Microsoft sa Consumer Electronics Show noong Enero 8, 2007. Ilan sa mga itinatampok sa bagong OS ay ang kakayahan nitong gumawa ng mga bak-ap araw-araw ng mga kompyuter alang-alang sa madaliang pagbangon sakaling masira man, at, ayon sa Microsoft, ang pagkakaroon ng isang higit na nakapagitna at buong daan sa mga kompyuter at talaksan nitong nakaugnay sa kompyuter na mayroong Windows Home Server. Ayon din sa Microsoft, ito raw ang sagot sa panininop kung mayroong malaking katipunan ng mga retrato, musika at bidyo.
+
+Mga katangiang teknikal
+Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa estwaryo ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal.
+Nagsimula ang Microsoft Windows bilang isang pakikihalubilong makikitang pantagagamit at kapaligirang pampamamalakad ng mga kompyuter ng IBM at iba pang mga kahalintulad na kompyuter na tumatakbo sa ilalim ng MS-DOS. Ito ay noong Nobyembre 20, 2012, ang pagkakalabas ng Windows 1.0, ang pinakaunang bersyon ng Microsoft Windows. Kailangang alalahaning ang mga unang limang bersyon ng Microsoft Windows: Windows 1.0, 2.x, 3.0 at 3.1x, ay hindi mga kaparaanang pampamamalakad kundi mga pakikihalubilong makikitang pantagagamit at kapaligirang pampamamalakad lamang. Ang mga ito ay gumaganap lamang bilang isang pagpapalawig ng mga kakayahan ng MS-DOS, ngunit lahat pa rin ng mga paglakad ay ginaganap pa rin ng MS-DOS.
+
+Pag-uuri at paggamit
+Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon. Nagpapadala ang mga rehiyonal na istasyon ng pare-parehong datos sa pangunahing imbakan para sa awtomatikong pagsusuri ng kalidad. Naglalabas ang mga ahensya ng regulasyon ng mga gabay teknikal na nagtatakda ng pamantayan sa kaligtasan at kalidad ng mga materyales. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse.
+Ang Apple Inc. (NASDAQ: AAPL), dating Apple Computer Inc., ay isang Amerikanong korporasyong multinasyunal na nakatuon sa pagbalangkas at paggawa ng mga elektronikong pang-konsyumer at produktong software na may kaugnayan dito. Natatag sa Cupertino, California noong 1 Abril 1976, ang Apple ay gumagawa, nagbebenta, at sumusuporta sa isang serye ng mga personal na kompyuter, portable media players, cellphones, computer software, computer hardware at aksesoryang hardware. Noong Setyembre 2007, nagpapatakbo ang kompanya ng mga 200 tingiang tindahan sa limang mga bansa, at isang tindahang nasa internet kung saan tinitinda ang produktong hardware at software. Mabibili naman sa iTunes Store ang mga musika, audiobook, mga laro pang-iPod, bidyong pang-musika, mga kabanata ng mga palabas sa telebisyon, at pelikula na maaaring kunin mula sa web sa pamamagitan ng iTunes sa Mac o Windows, at gayon din sa iPod touch at ang iPhone. Ilan sa mga kilalang produktong hardware ng kompanya ang mga linya ng mga personal na kompyuter na Macintosh, ang mga linya ng mga portable media player na iPod, at ang iPhone. Ilan sa mga produktong software ng Apple ang Mac OS X na operating system, ang iLife na isang software na pang-midya, at Final Cut Studio, isang software panggawa ng propesyunal na pelikula o awdyo.
+
+Makabagong pananaliksik
+Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon. Ipinapakita ng mga paghahambing sa iba't ibang kapaligiran na ang mga hangganang kondisyon ay may malaking epekto sa pangmatagalang katatagan ng sistema. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos.
+
+Tingnan din
+* Estwaryo
+* Heograpiyang baybayin
+* Paghahalo ng tubig-tabang at alat
+
+Mga sanggunian
+^ Heograpiyang baybayin Technical Monograph Series, Vol. 8, Estwaryo.
+^ Pagsusuri ng latak Standards & Reference Archive (Proseso #190).

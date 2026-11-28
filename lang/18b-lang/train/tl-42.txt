@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Tulay na nakabitin, tingnan ang Tulay na nakabitin (paglilinaw).
+
+Tulay na nakabitin (Arkitektura 12)
+
+Larangan
+Inhenyeriya sibil
+Pag-uuri
+Tulay na nakabitin (Arkitektura)
+Pangunahing tuon
+Mahabang tulay na estruktura
+Pamamaraan
+Pagsusuri ng tensiyon
+Katayuan
+Imprastraktura
+
+Nagbibigay ang pagsusuring dimensyonal ng maaasahang paraan upang suriin ang mga pangunahing pormula at sukatan. Noong huling bahagi ng ikadalawampung siglo, binago ng digital na pagkompyut ang pagsusuri ng datos sa pamamagitan ng malawakang simulasyon. Inaalis ng maingat na pagtatama laban sa pangunahing pamantayan ang unti-unting paglihis sa matagalang eksperimento. Nagpapanatili ang mga samahang pang-agham ng mga talasalitaan upang maging tugma ang mga katawagan sa mga dyornal at manwal.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Ang pagtutulungan ng mga teorista at eksperimentalista ay patuloy na nagpapahusay sa katumpakan ng mga hula sa iba't ibang kalagayan. Kapag lumampas sa kritikal na antas ang panlabas na puwersa, mabilis na lumilipat ang sistema patungo sa isang bagong estado ng balanse. Ang mga unang batayang teoretikal ay nabuo noong ikalabinsiyam na siglo nang mapansin ng mga mananaliksik ang malinaw na huwaran sa mga eksperimento sa laboratoryo. Hindi tulad ng mga naunang pamamaraan, hinahati ng mga kasalukuyang balangkas ang masalimuot na ugnayan sa mga tiyak na baryabol na sumusunod sa batas ng konserbasyon.
+Noong Agosto 24, 1995, ngunit ang kaunahang balak ay dapat Hulyo 11, inilabas ng Microsoft ang Windows 95, ang pinakamalaking hakbang sa pagbabago sa GUI ng Microsoft Windows simula nang inilabas ito, at ang pinakaunang ganap na pantahanang kaparaanang pampamamalakad na ginawa ng Microsoft; ang mga naunang OS ay naasa sa MS-DOS. Kasama sa mga malalaking pagbabago nito sa GUI ay isang ganap na hapag-gawaang hindi na alang-alang sa mga pinaliit na dungawan kundi alang-alang na sa paglalagay ng mga talaksan at iba pa, paggamit ng kanang bahagi ng maws, higit na pinadaling pakikipag-ugnayan sa Internet sa tulong ng mga nakaluklok nang pagtaguyod sa iba-ibang mga pang-Internet na protokol at isang gawaang-baras at Start Menu. Ngunit kailangang alalahaning ang wari ng isang taskbar ay hindi unang nagpakita sa Windows 95 kundi sa Windows 1.0; inalis lamang ito ng Microsoft sa mga sumunod na bersyon, at ibinalik sa Windows 95. Hindi katulad ng mga naunang OS sa Windows 95, likas na tumatakbo ang Windows 95 sa 32-bit; ngunit mayroon pa rin itong pagtaguyod alang-alang sa 16-bit, at kaya pa ring tumakbo rito. At maging kahit sa pinakabagong bersyon ng Microsoft Windows, na ang Windows Vista, ay ginagamit pa rin ang kaparang banghay ng GUI. Bagaman dito, ayon sa Micromart, nasasaloob pa rin sa Windows 95 ang mababang kaligtasan ng mga naunang bersyon ng Windows at MS-DOS. Isa rito ang mababang kaligtasan ng mga panagutang pantagagamit ng Windows 95, bagaman maaari nang magkaroon ng mga mararaming panagutan sa Windows 95, walang kahit ano mang dagdag na kaligtasan itong ibinibigay; pinapahintulutan nito ang pagkakaroon ng mga iba-ibang nais alang-alang sa bawat panagutan, ngunit pinapahintulutan din nitong pindutin ang "Cancel" sa pambungad, at makapagbigay ng malayang daan sa kahit sino mang taong may-hangad na gamitin ang kompyuter. Maging sa Windows 98 ay makikita pa rin ang suliraning ito.
+
+Mga katangiang teknikal
+Ang mga tala mula sa matagalang pagmamasid sa kalikasan ay nagsisilbing mahalagang batayan sa pagsusuri ng unti-unting pagbabago sa kapaligiran at teknolohiya. Ang praktikal na pagpapatupad ay nangangailangan ng maingat na pamamahala sa init, pagkapagod ng materyales, at regular na pagkukumpuni. Ang mga instrumentong may mataas na katumpakan ay nagbibigay-daan sa mga siyentipiko upang maitala ang maliliit na pagbabago na dating natatakpan ng ingay. Ipinapakita ng mga makasaysayang talaan na ang mga hiwalay na tuklas sa iba't ibang bansa ay madalas na humahantong sa magkakatulad na pormulasyon.
+Nagsimula ang Microsoft Windows bilang isang pakikihalubilong makikitang pantagagamit at kapaligirang pampamamalakad ng mga kompyuter ng IBM at iba pang mga kahalintulad na kompyuter na tumatakbo sa ilalim ng MS-DOS. Ito ay noong Nobyembre 20, 2012, ang pagkakalabas ng Windows 1.0, ang pinakaunang bersyon ng Microsoft Windows. Kailangang alalahaning ang mga unang limang bersyon ng Microsoft Windows: Windows 1.0, 2.x, 3.0 at 3.1x, ay hindi mga kaparaanang pampamamalakad kundi mga pakikihalubilong makikitang pantagagamit at kapaligirang pampamamalakad lamang. Ang mga ito ay gumaganap lamang bilang isang pagpapalawig ng mga kakayahan ng MS-DOS, ngunit lahat pa rin ng mga paglakad ay ginaganap pa rin ng MS-DOS.
+
+Pag-uuri at paggamit
+Ang mga pamantayang pamamaraan ay tumutulong sa mga malayang laboratoryo upang mapatunayan ang mga naiulat na obserbasyon at maitama ang mga kagamitan. Pinapadali ng modular na disenyo ang pagpapalit ng mga bahagi nang hindi naaantala ang pangunahing operasyon ng sistema. Binabawasan ng paulit-ulit na pagpapahusay sa numerikal na pagkalkula ang kamalian nang hindi nagpapabagal sa kompyuter. Inuuri ng mga aklat pang-agham ang mga pangunahing mekanismo ayon sa kanilang laki, pangangailangan sa enerhiya, at bilis ng pagtugon.
+Ang taong 2001 ang naging pinakamabuting taon sa Windows. Sa Oktubre 25 ng taong ito, inilabas ng Microsoft ang pinakamabiling kaparaanang pampamamalakad sa kasaysayan, ang Windows XP. At maging ngayon, nananatili pa rin itong pinakamatagumpay sa pamilihan bagaman dalawang taon na mula nang inilabas ang higit na bago nitong bersyon, ang Windows Vista. Nagpapakita rin ng panibagong disenyo ang OS, at inilakip na MSN Messenger.
+
+Makabagong pananaliksik
+Sa makabagong panitikang pang-agham, ang masusing pag-aaral sa tulay na nakabitin ay nakabatay sa mga sukating empirikal na maaaring ulitin at sa mga modelong matematikal. Ang mga bagong pag-unlad sa maliliit na sensor ay nagpababa sa gastos ng pagkakabit habang pinapataas ang dalas ng pagkuha ng datos. Kinakailangan sa maayos na dokumentasyon ang malinaw na pag-uulat ng hangganan ng pagsukat, dami ng halimbawa, at kalagayan ng kapaligiran. Laging binabalanse ng mga inhinyero ang kahusayan sa enerhiya at ang tibay ng estruktura kapag nagdidisenyo ng mga sistemang tuloy-tuloy ang operasyon.
+
+Tingnan din
+* Tulay na nakabitin
+* Inhenyeriya sibil
+* Mahabang tulay na estruktura
+
+Mga sanggunian
+^ Inhenyeriya sibil Technical Monograph Series, Vol. 12, Tulay na nakabitin.
+^ Pagsusuri ng tensiyon Standards & Reference Archive (Arkitektura #281).

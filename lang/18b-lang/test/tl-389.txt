@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Arkitekturang Gotiko, tingnan ang Arkitekturang Gotiko (paglilinaw).
+
+Arkitekturang Gotiko (Mekanismo 12)
+
+Larangan
+Kasaysayan ng sining
+Pag-uuri
+Arkitekturang Gotiko (Mekanismo)
+Pangunahing tuon
+Matutulis na arko at bubong
+Pamamaraan
+Pagsusuri ng batong gusali
+Katayuan
+Estilong medyebal
+
+Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli. Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo. Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo. Nagtatakda ang mga teoretikal na patunay ng malinaw na hangganan ng kakayahan bilang batayan para sa praktikal na disenyo ng mga inhinyero.
+Arkitektura ng NT · Object Manager · Panimulang proseso (Vista) · I/O PH · Kernel Transaction Manager · Logical Disk Manager · Security Accounts Manager · Windows Resource Protection · LSASS · CSRSS · SMSS
+
+Mga katangiang teknikal
+Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon. Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan. Ang masusing pagsusuri sa arkitekturang gotiko ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema.
+Noong Enero 2, 2006, napag-alamang ang mga Windows Metafile ay mga maaaring mang-aangkat ng mga birus ng mga kompyuter. Ito ay dahil laging itinuturing ng kaparaanang pampamamalakad ang mga talaksang .wmf, ang daglat ng Windows Metafile (huwag ikalito sa Wikimedia Foundation), bilang mga larawan bagaman mayroong kakayahan ang mga itong magkaroon ng iba pang mga uri ng talaksan sa loob ng mga ito. Ayon sa McAfee, ginagamit ang mga talaksang ito upang magpatakbo ng hanggang 30 sari ng Bifrose, isang uri ng birus, at tumama rin daw ito sa 6% ng mga mamimili ng McAfee.
+
+Pag-uuri at paggamit
+Sa matataong lungsod, nakatutulong ang maayos na pagpaplano upang mabawasan ang pagsisikip, makatipid sa enerhiya, at mapalawak ang kapasidad. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya. Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid.
+↑ "Listing of available Windows 10 language packs". Msdn.microsoft.com. http://msdn.microsoft.com/goglobal/ee461121#AvailableLanguagePacks. Hinango noong january 5, 2015.
+
+Makabagong pananaliksik
+Ang pag-unlad sa katumpakan ng paggawa ay nagpataas sa tibay ng mga bahagi habang pinabababa ang kabuuang gastos sa pagpapatakbo. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya.
+
+Tingnan din
+* Arkitekturang Gotiko
+* Kasaysayan ng sining
+* Matutulis na arko at bubong
+
+Mga sanggunian
+^ Kasaysayan ng sining Technical Monograph Series, Vol. 12, Arkitekturang Gotiko.
+^ Pagsusuri ng batong gusali Standards & Reference Archive (Mekanismo #284).

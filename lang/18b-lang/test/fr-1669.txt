@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Gradient géothermique (homonymie).
+
+Gradient géothermique (Principes 13)
+
+Domaine
+Géothermie
+Classification
+Gradient géothermique (Principes)
+Objet principal
+Flux thermique souterrain
+Méthodologie
+Diagraphie en forage
+Statut
+Propriété planétaire
+
+Les cadres d'interopérabilité autorisent des sous-systèmes hétérogènes à échanger des états vérifiés de manière fiable. Les méthodes analytiques modernes combinent la télédétection satellitaire, les stations au sol et les bases de données historiques dans des modèles unifiés. Les analyses de cycle de vie prennent en compte l'extraction des matières premières, les émissions en service et le recyclage final. Dans les corridors urbains denses, une planification intégrée réduit la congestion, limite la consommation d'énergie et augmente la capacité du réseau.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les contraintes économiques et logistiques déterminent fréquemment le rythme d'adoption des nouvelles technologies dans les infrastructures publiques. Les organisations internationales révisent périodiquement les critères d'essai pour intégrer les avancées métrologiques et les exigences de sécurité. Les plateformes d'observation spatiale acquièrent des images multispectrales révélant de subtils gradients géographiques. Les variations de température ambiante, de pression et de composition entraînent des modifications mesurables des indicateurs physiques et biologiques.
+Au cours des années 1990, en particulier avec la version 95, Windows couvre les neuf dixièmes du marché des systèmes d’exploitation et des applications bureautiques pour PC. En janvier 2007, il était installé sur plus de 95 % des ordinateurs personnels. La plupart des ordinateurs vendus ont un système Windows préinstallé par le constructeur (licence OEM). En conséquence, ses concurrents l’accusent de monopole et de pratiques commerciales déloyales, et ont engagé des poursuites antitrust à son encontre dans de nombreux pays, notamment aux États-Unis et en Europe.
+
+Caractéristiques techniques
+L'examen détaillé de gradient géothermique met en évidence des relations complexes entre les propriétés locales et la dynamique globale du système. Les revues scientifiques diffusent des jeux de données ouverts accompagnés de codes d'analyse pour garantir la reproductibilité des résultats. Des verrouillages de sécurité redondants assurent un fonctionnement dégradé maîtrisé en cas de défaillance imprévue. La numérisation haute résolution préserve les archives fragiles tout en permettant l'indexation automatisée des textes.
+↑ a, b et c (en)Feng Yuan, Windows Graphics Programming: Win32 GDI and DirectDraw, Prentice Hall Professional - 2001, (ISBN 9780130869852)
+
+Classification et applications
+Les données empiriques confirment que des améliorations progressives de conception génèrent des gains durables d'efficacité. Les audits d'infrastructures publiques évaluent régulièrement l'usure mécanique et la conformité aux normes de résilience. La restauration du patrimoine s'appuie sur des essais non destructifs permettant d'analyser les matériaux anciens sans altérer l'édifice. Les évaluations quantitatives prennent en compte aussi bien le rendement immédiat que les effets cumulatifs sur plusieurs années d'observation.
+Certains considèrent que sa position dominante sur le marché des particuliers est due à la volonté présumée de Microsoft de rendre ses systèmes d’exploitation incompatibles avec les autres, notamment en ne respectant que très peu les normes permettant l’interopérabilité entre programmes, et au fait qu’il est le plus souvent fourni avec les ordinateurs à l’achat. Le quasi-monopole de Microsoft dans le domaine des systèmes d’exploitation pour PC encourage les développeurs d’applications à offrir leur logiciel pour la plate-forme Windows, car c’est le moyen le plus sûr de toucher de nombreux clients, ce qui est pour eux une source importante d’économie dans leur développement et leur commercialisation. Microsoft leur rend donc le service de standardiser leur marché, mieux que ne pourrait le faire une autorité réglementaire, toujours moins bien informée. L’avantage est réciproque, puisque cela rend Microsoft Windows plus intéressant pour leurs clients. Une autre caractéristique des systèmes d’exploitation est que les programmes qui fonctionnent avec l’un ne fonctionnent pas forcément avec l’autre. Ainsi, alors que Microsoft s’arrange pour que les anciens programmes fonctionnent avec ses nouveaux systèmes Windows, une personne qui désire quitter Windows doit renouveler ses logiciels. En outre, il est difficile pour un programmeur de porter son programme fait pour Windows vers un autre système d’exploitation.
+
+Recherche contemporaine
+Les procédures diagnostiques associent l'imagerie non invasive à l'inférence statistique pour distinguer les variations normales des anomalies. Les analyses de sensibilité identifient les paramètres d'entrée qui exercent la plus forte influence sur les trajectoires simulées. Les démonstrations théoriques établissent des bornes strictes de performance sous des hypothèses idéalisées servant de référence aux ingénieurs. À travers les archives historiques, les savants ont documenté des cycles récurrents et des anomalies régionales bien avant l'apparition des théories quantitatives.
+
+Voir aussi
+* Gradient géothermique
+* Géothermie
+* Flux thermique souterrain
+
+Notes et références
+^ Géothermie Technical Monograph Series, Vol. 13, Gradient géothermique.
+^ Diagraphie en forage Standards & Reference Archive (Principes #325).

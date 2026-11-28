@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Pollinisation (homonymie).
+
+Pollinisation (Dynamique 13)
+
+Domaine
+Écologie évolutive
+Classification
+Pollinisation (Dynamique)
+Objet principal
+Transfert du pollen
+Méthodologie
+Suivi des vecteurs
+Statut
+Interaction mutualiste
+
+Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques.
+Le 18 janvier 2011, Apple annonce avoir vendu 16 millions d’iPhone pendant le dernier trimestre de 2010 et le 2 mars, durant le discours inaugural de présentation de l'iPad 2, la marque annonce avoir franchi le cap des 100 millions d’iPhone vendus dans le monde.
+
+Caractéristiques techniques
+Dans la littérature scientifique contemporaine, l'étude approfondie de pollinisation repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre.
+Selon Apple, l’appareil intègre des innovations décrites dans plus de 300 brevets[réf. souhaitée]. Parmi les fonctionnalités qui démarquent l’iPhone des produits concurrents figurent une interface constituée d’un écran tactile multipoint, remplaçant les boutons ou claviers traditionnels, et la représentation graphique de la boîte de messagerie vocale, fruit de la collaboration d’Apple avec l’opérateur de téléphonie mobile d’AT&T (anciennement Cingular Wireless).
+
+Classification et applications
+La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension.
+L’iPhone possède les mêmes fonctionnalités que les iPod quant à la lecture des formats multimédia (musiques, livres audio, podcasts (balados), clips vidéos, films, séries télévisées, photographies) et se synchronise tout comme lui à l’aide du logiciel iTunes. Il permet également l’accès à une version optimisée de YouTube.
+
+Recherche contemporaine
+Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption.
+
+Voir aussi
+* Pollinisation
+* Écologie évolutive
+* Transfert du pollen
+
+Notes et références
+^ Écologie évolutive Technical Monograph Series, Vol. 13, Pollinisation.
+^ Suivi des vecteurs Standards & Reference Archive (Dynamique #323).

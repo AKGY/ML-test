@@ -1,0 +1,48 @@
+"Hydrology" redirects here. For other uses, see Hydrology (disambiguation).
+
+Hydrology (Evaluation 14)
+
+Field
+Earth Science
+Classification
+Hydrology (Evaluation)
+Primary focus
+Freshwater distribution
+Methodology
+Watershed modeling
+Status
+Environmental science
+
+Careful calibration against primary reference standards eliminates systematic drift across multi-year experimental campaigns. Dimensional analysis provides a reliable means of checking governing equations and identifying dimensionless scaling parameters. Historical archives reveal that independent discoveries in separate regions often converged toward identical structural formulations. When external perturbations exceed critical thresholds, the system undergoes a rapid transition toward a distinct equilibrium configuration.
+
+Contents
+1 History and development
+2 Technical characteristics
+3 Applications and classification
+4 Research and modern context
+5 See also
+6 References
+
+History and development
+High-precision instrumentation has enabled investigators to record subtle variations that previously remained hidden beneath background noise. In modern scientific literature, the systematic study of hydrology relies on reproducible empirical measurements and mathematical modeling. Microscopic inspection of prepared specimens reveals structural regularities that correspond directly to macroscopic performance metrics. Controlled benchmark suites allow practitioners to compare competing algorithms under identical hardware and workload constraints.
+In the US, the iPhone holds the largest share of the smartphone market. As of late 2015, the iPhone had a 43.6% market share, followed by Samsung (27.6%), LG (9.4%), and Motorola (4.8%).
+
+Technical characteristics
+Modular system architectures simplify component replacement and enable incremental upgrades without disrupting core operations. Peer-reviewed monographs categorize primary mechanisms according to their scale, energy requirements, and characteristic response times. Academic curricula typically introduce foundational definitions before advancing to multivariable analysis and computational methods. Iterative refinement of numerical solvers reduces discretization error without incurring prohibitive computational overhead.
+The iPhone 6S and 6S Plus, introduced in 2015, feature "force-touch" displays which allows the screen to recognise how hard it is being pressed. An example of how this technology will be used is lightly pressing the screen to preview a photograph and pressing down to take it.
+
+Applications and classification
+Field observations collected over several decades provide essential baseline records for evaluating gradual environmental or technological shifts. Regulatory agencies publish technical guidelines specifying safety margins, material tolerances, and verification procedures. During the late twentieth century, digital computation transformed data processing by permitting large-scale simulations of nonlinear behavior. Regional monitoring networks transmit standardized telemetry to central repositories for automated quality control and archival indexing.
+3.5 in (89 mm); 3:2 aspect ratio, aluminosilicate glass covered 16,777,216-color (24-bit) IPS LCD screen, 960 × 640 px at 326 ppi, 800:1 contrast ratio, 500 cd⁄m² max brightness
+
+Research and modern context
+Comparative studies across different environments demonstrate that boundary conditions strongly influence long-term system stability. Standardized protocols allow independent laboratories to verify reported observations and calibrate analytical instruments accurately. Unlike earlier heuristic approaches, contemporary frameworks decompose complex interactions into discrete state variables governed by conservation principles. Documentation standards require explicit reporting of measurement uncertainty, sample size, and environmental covariates.
+
+See also
+* Hydrology
+* Earth Science
+* Freshwater distribution
+
+References
+^ Earth Science Technical Monograph Series, Vol. 14, Hydrology.
+^ Watershed modeling Standards & Reference Archive (Evaluation #330).

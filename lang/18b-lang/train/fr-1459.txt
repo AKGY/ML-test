@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Compilateur (homonymie).
+
+Compilateur (Mécanismes 16)
+
+Domaine
+Génie logiciel
+Classification
+Compilateur (Mécanismes)
+Objet principal
+Traduction de code source
+Méthodologie
+Optimisation syntaxique
+Statut
+Outil système
+
+Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme.
+L'iPhone 4s, d'apparence identique à l'iPhone 4, a été présenté au siège d'Apple à Cupertino par Tim Cook, nouveau CEO de la firme, le 4 octobre 2011. Doté d'une nouvelle puce « A5 bicœur », il présente comme principales innovations un appareil photo 8 Mpx et l'assistant personnel à reconnaissance vocale Siri, en étant animé par le système d'exploitation iOS 5 dont la commercialisation s'effectue concomitamment le 14 octobre 2011. Le « S » de 4s signifie « Siri » et non « speed » comme pour le 3GS[réf. insuffisante].
+
+Caractéristiques techniques
+L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales.
+L’innovation majeure de l’iPhone est la possibilité de pouvoir interagir avec l’écran à travers une interface tactile intuitive qui permet d’utiliser deux doigts simultanément et onze au maximum. Cela se traduit par un taux d’utilisation très important de la fonction navigation Internet (> 90 %) à la différence d’autres terminaux mobiles équipés de la fonction navigation.
+
+Classification et applications
+La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux.
+Cette interface a été implémentée dans la génération d’iPod touch lancée en septembre 2007.
+
+Recherche contemporaine
+Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques.
+
+Voir aussi
+* Compilateur
+* Génie logiciel
+* Traduction de code source
+
+Notes et références
+^ Génie logiciel Technical Monograph Series, Vol. 16, Compilateur.
+^ Optimisation syntaxique Standards & Reference Archive (Mécanismes #392).

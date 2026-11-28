@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Fibre optique (homonymie).
+
+Fibre optique (Applications 15)
+
+Domaine
+Télécommunications
+Classification
+Fibre optique (Applications)
+Objet principal
+Réflexion totale interne
+Méthodologie
+Propagation guidée
+Statut
+Réseau dorsal
+
+Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Dans la littérature scientifique contemporaine, l'étude approfondie de fibre optique repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques.
+L'iPhone 5s et l'iPhone 5c, annoncés officiellement le 10 septembre 2013, ont été disponibles en pré-commande le 13 septembre 2013 pour le 5c, et le 20 septembre 2013 pour le 5s. Ils sont équipés du nouvel iOS 7. L'iPhone 5c est un modèle de milieu de gamme, avec une coque en plastique en cinq couleurs différentes (blanc, rose, jaune, bleu et vert). L'iPhone 5s, modèle haut de gamme, intègre notamment un nouveau processeur A7 64 bits, un nouveau coprocesseur M7, un capteur d'empreintes digitales (Touch ID), composé d'un cristal de saphir, d'un anneau de détection en acier inoxydable, d'un capteur capacitif à toucher unique, mais aussi un meilleur appareil photo iSight, etc. ; il est disponible en trois coloris (gris sidéral, or et argent). Ces iPhone sont compatibles avec la norme 4G LTE et autorisent l'utilisation de plus de bandes de fréquences de la part des opérateurs par rapport à l'iPhone 5.
+
+Caractéristiques techniques
+La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul.
+Avec Windows 95, l'OS (Operating System), épaulé par une importante campagne de publicité grand public, rencontre un grand succès, dû en partie au fait que son éditeur a passé de très nombreux accords d'exclusivité avec les constructeurs d'ordinateurs leur interdisant d'installer un autre système sous peine de sanctions financières. Il est vendu préinstallé sur la quasi-totalité des ordinateurs personnels.
+
+Classification et applications
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens.
+L’iPhone possède les mêmes fonctionnalités que les iPod quant à la lecture des formats multimédia (musiques, livres audio, podcasts (balados), clips vidéos, films, séries télévisées, photographies) et se synchronise tout comme lui à l’aide du logiciel iTunes. Il permet également l’accès à une version optimisée de YouTube.
+
+Recherche contemporaine
+La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique.
+
+Voir aussi
+* Fibre optique
+* Télécommunications
+* Réflexion totale interne
+
+Notes et références
+^ Télécommunications Technical Monograph Series, Vol. 15, Fibre optique.
+^ Propagation guidée Standards & Reference Archive (Applications #360).

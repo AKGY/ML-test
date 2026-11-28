@@ -1,0 +1,48 @@
+Untuk kegunaan lain dari Hidrologi, lihat Hidrologi (disambiguasi).
+
+Hidrologi (Evaluasi 9)
+
+Bidang
+Ilmu kebumian
+Klasifikasi
+Hidrologi (Evaluasi)
+Fokus utama
+Distribusi air tawar
+Metodologi
+Pemodelan daerah aliran
+Status
+Ilmu lingkungan
+
+Perhimpunan profesi memelihara glosarium mutakhir guna menyelaraskan istilah dalam jurnal ilmiah, paten, dan panduan teknik. Arsip sejarah memperlihatkan bahwa penemuan terpisah di berbagai wilayah sering kali bermuara pada perumusan struktur yang serupa. Arsitektur sistem modular memudahkan penggantian komponen serta pembaruan bertahap tanpa menghentikan operasi utama. Penerapan praktis memerlukan perhatian cermat terhadap pelepasan panas, kelelahan material, serta jadwal pemeliharaan berkala.
+
+Daftar isi
+1 Sejarah dan perkembangan
+2 Karakteristik teknis
+3 Klasifikasi dan penerapan
+4 Penelitian modern
+5 Lihat pula
+6 Referensi
+
+Sejarah dan perkembangan
+Jaringan pemantauan wilayah mengirimkan telemetri terstandar ke pusat penyimpanan data untuk pemeriksaan mutu otomatis. Para insinyur selalu menyeimbangkan efisiensi energi dengan ketahanan struktur saat merancang sistem yang beroperasi terus-menerus di bawah beban berubah. Pengamatan mikroskopis terhadap spesimen yang disiapkan mengungkap keteraturan struktur yang berkaitan langsung dengan kinerja makroskopis. Dalam literatur ilmiah modern, kajian sistematis mengenai hidrologi bergantung pada pengukuran empiris yang dapat diulang serta pemodelan matematis.
+Apel dibawa masuk ke Amerika Utara bersama kolonis pada abad ke-17. Pada abad ke-20, proyek irigasi di negeri Washington dilancarkan untuk memacu pembangunan industri buah bernilai ribuan jutaan dolar, yang dipelopori oleh spesies apel. Hingga abad ke-20, petani menyimpan apel dalam bilik-bilik antibeku pada musim dingin untuk mereka jual sendiri. Transportasi apel segar oleh kereta dan jalan yang terus berkembang berhasil menghilangkan kebutuhan untuk penyimpanan.
+
+Karakteristik teknis
+Protokol standar memudahkan laboratorium independen untuk memverifikasi hasil pengamatan dan mengkalibrasi instrumen analisis secara akurat. Kerja sama lintas disiplin antara ahli teori dan peneliti eksperimental terus meningkatkan ketepatan prediksi pada beragam kondisi operasi. Dalam penerapan industri, sistem kendali umpan balik otomatis memantau parameter kritis secara waktu nyata untuk mencegah kegagalan berantai. Rangkaian uji tolok ukur memungkinkan para praktisi membandingkan berbagai algoritma pada kondisi perangkat keras yang seragam.
+Logo Microsoft Windows per bulan Oktober 2012 saat merilis Windows Server 2012 dan Windows 8
+
+Klasifikasi dan penerapan
+Kalibrasi cermat terhadap standar acuan primer menghilangkan penyimpangan sistematis selama rangkaian pengujian jangka panjang. Pada akhir abad kedua puluh, komputasi digital mengubah pengolahan data dengan memungkinkan simulasi berskala besar terhadap perilaku nonlinier. Peralatan ukur berpresisi tinggi memungkinkan para ilmuwan mencatat perubahan halus yang sebelumnya tertutup oleh derau latar belakang. Apabila gangguan dari luar melampaui ambang batas kritis, sistem akan mengalami peralihan cepat menuju konfigurasi kesetimbangan baru.
+Leluhur liar Malus domestica adalah Malus sieversii yang ditemui hidup secara liar di pegunungan Asia Tengah, di Kazakhstan, Kirgizstan, Tajikistan, dan Xinjiang, Tiongkok, dan kemungkinan juga Malus sylvestris.
+
+Penelitian modern
+Studi perbandingan di berbagai lingkungan menunjukkan bahwa kondisi batas sangat memengaruhi kestabilan sistem dalam jangka panjang. Penyempurnaan bertahap pada pemecah numerik menurunkan galat diskretisasi tanpa menambah beban komputasi secara berlebihan. Kurikulum perguruan tinggi umumnya memperkenalkan definisi dasar sebelum melangkah ke analisis multivariabel dan metode komputasi numerik. Monograf ilmiah mengelompokkan mekanisme utama berdasarkan skala ruang, kebutuhan energi, serta waktu tanggap karakteristiknya.
+
+Lihat pula
+* Hidrologi
+* Ilmu kebumian
+* Distribusi air tawar
+
+Referensi
+^ Ilmu kebumian Technical Monograph Series, Vol. 9, Hidrologi.
+^ Pemodelan daerah aliran Standards & Reference Archive (Evaluasi #205).

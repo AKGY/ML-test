@@ -1,0 +1,48 @@
+Para sa ibang gamit ng Enerhiya ng pagtaas ng tubig, tingnan ang Enerhiya ng pagtaas ng tubig (paglilinaw).
+
+Enerhiya ng pagtaas ng tubig (Sistema 12)
+
+Larangan
+Inhenyeriya pandagat
+Pag-uuri
+Enerhiya ng pagtaas ng tubig (Sistema)
+Pangunahing tuon
+Paglikha ng kuryente mula sa agos
+Pamamaraan
+Pagmomodelo ng tubig-dagat
+Katayuan
+Nababalik na yaman
+
+Sinusuri ng mga kwantitatibong pagtatasa ang agarang resulta pati na rin ang naipong epekto sa loob ng mahabang panahon ng pagmamasid. Ang pagbabago sa temperatura, presyon ng hangin, at komposisyon ay nagdudulot ng nasusukat na paggalaw sa mga pisikal at biyolohikal na palatandaan. Regular na sinusuri sa mga inspeksyon ng imprastraktura ang pagkaluma ng materyales at ang pagsunod sa pamantayan ng kaligtasan. Pinapangalagaan ng digitalisasyon ang mga lumang dokumento habang pinapabilis ang awtomatikong paghahanap ng impormasyon.
+
+Mga nilalaman
+1 Kasaysayan at pag-unlad
+2 Mga katangiang teknikal
+3 Pag-uuri at paggamit
+4 Makabagong pananaliksik
+5 Tingnan din
+6 Mga sanggunian
+
+Kasaysayan at pag-unlad
+Sinusubaybayan ng mga pangmatagalang sarbey ang pagbabago sa estruktura ng mga kinatawang grupo upang matukoy ang pangunahing sanhi. Isinasaalang-alang ng pagsusuri sa buong buhay ng produkto ang pagkuha ng hilaw na materyales at ang pagreresiklo nito sa huli. Ang masusing pagsusuri sa enerhiya ng pagtaas ng tubig ay nagpapakita ng masalimuot na ugnayan sa pagitan ng mga lokal na katangian at ng kabuuang galaw ng sistema. Sa buong kasaysayan, naitala ng mga iskolar ang paulit-ulit na siklo at mga kakaibang pangyayari bago pa nabuo ang mga pormal na teorya.
+Noong Enero 2, 2006, napag-alamang ang mga Windows Metafile ay mga maaaring mang-aangkat ng mga birus ng mga kompyuter. Ito ay dahil laging itinuturing ng kaparaanang pampamamalakad ang mga talaksang .wmf, ang daglat ng Windows Metafile (huwag ikalito sa Wikimedia Foundation), bilang mga larawan bagaman mayroong kakayahan ang mga itong magkaroon ng iba pang mga uri ng talaksan sa loob ng mga ito. Ayon sa McAfee, ginagamit ang mga talaksang ito upang magpatakbo ng hanggang 30 sari ng Bifrose, isang uri ng birus, at tumama rin daw ito sa 6% ng mga mamimili ng McAfee.
+
+Mga katangiang teknikal
+Patuloy na ipinapakita ng mga empirikal na datos na ang maliliit na pagpapabuti sa disenyo ay nagdudulot ng malaking pakinabang sa katagalan. Kumukuha ang mga satelayt ng mga larawang nagpapakita ng maliliit na pagbabago sa malalawak na bahagi ng kalupaan. Pinamamahalaan ng mga operador ng kuryente ang mga nakakalat na pinagkukunan gamit ang mga algoritmong tumutugon sa loob ng ilang milisegundo. Pinagsasama ng mga makabagong paraan ng pagsusuri ang datos mula sa satelayt, mga istasyon sa lupa, at mga lumang talaan sa iisang modelo.
+Pinagbabawalan ng UAC ang tahasang pagganap ng mga programang gumagamit ng mga kagamitan ng kaparaanan ng kaparaanang pampamamalakad nang walang pahintulot mula sa isang tagapangasiwa. Ito ay dahil pinapatakbo ng UAC ang alin mang panagutan bilang isang pangkaraniwang panagutan, maging pantagapangasiwa man ito. Ito, ayon sa Microsoft, ang bumabawas sa pangkalahatang dulot ng mga birus at iba pang banta.
+
+Pag-uuri at paggamit
+Ipinapakita ng paghahambing sa iba't ibang klima kung paano hinuhubog ng lokal na kapaligiran ang katangian ng estruktura. Kinakailangan sa eksperimental na pagpapatunay ang paghihiwalay ng mga salik na nakakagulo sa pamamagitan ng kontroladong pagsubok. Tinitiyak ng mga reserbang sistemang pangkaligtasan ang maayos na pagbaba ng operasyon kapag may biglaang sira. Ang pagsasama-sama ng ebidensya mula sa iba't ibang sanggunian ay tumutulong sa mga pinuno at inhinyero na bumuo ng matatag na plano.
+NTFS (Tahasang kawing, Salikop, Mount Point, Hiwalayan, Symbolong kawing, TxF, EFS) · FAT32·FAT16·FAT12 · exFAT · CDFS · UDF · DFS · IFS
+
+Makabagong pananaliksik
+Gumagamit ang pangangalaga ng mga lumang gusali ng mga pagsusuring hindi nakakasira upang mapag-aralan ang orihinal na materyales. Pinagkakasunduan ng mga pandaigdigang komite ang mga katawagan upang manatiling malinaw ang mga terminong teknikal sa lahat ng rehiyon. Pinahihintulutan ng magkakatugmang balangkas ang iba't ibang sistema na magpalitan ng tiyak na impormasyon nang walang aberya. Tinutukoy ng pagsusuri ng sensitibidad kung aling mga salik ang may pinakamalaking epekto sa inaasahang resulta ng modelo.
+
+Tingnan din
+* Enerhiya ng pagtaas ng tubig
+* Inhenyeriya pandagat
+* Paglikha ng kuryente mula sa agos
+
+Mga sanggunian
+^ Inhenyeriya pandagat Technical Monograph Series, Vol. 12, Enerhiya ng pagtaas ng tubig.
+^ Pagmomodelo ng tubig-dagat Standards & Reference Archive (Sistema #291).

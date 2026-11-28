@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Base de données relationnelle (homonymie).
+
+Base de données relationnelle (Dynamique 17)
+
+Domaine
+Informatique
+Classification
+Base de données relationnelle (Dynamique)
+Objet principal
+Stockage structuré
+Méthodologie
+Normalisation algébrique
+Statut
+Standard industriel
+
+Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Un étalonnage rigoureux par rapport aux étalons primaires élimine toute dérive systématique lors des campagnes expérimentales. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques.
+Le succès du kit est immédiat, la communauté de développeurs a effectué 100 000 téléchargements le 1er week-end. L’iPhone 3G se positionne fortement comme plateforme d’excellence sur le marché du jeu vidéo, du communautaire et du GPS. Ainsi, les jeux représentent 33 % des logiciels développés à un prix moyen de 7,99 USD. Monkey Ball, par exemple, connaît un véritable succès dès le premier week-end, les 3 927 clients ont permis un bénéfice net à son éditeur de 2 746 $. Ensuite, les outils communautaires sont les plus populaires et reposent sur la publicité (AIM, Facebook, Kyte Producer, MySpace, Twitterific, TypePad). De plus, TomTom, constructeur de GPS, a lancé la commercialisation de son application iPhone au mois d’août 2009 pour un prix de 69,99 € (pour la cartographie France).
+
+Caractéristiques techniques
+Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure.
+Lors de l’« antennagate » de 2010 concernant les problèmes de réception de l’antenne de l’iPhone 4, Apple avait décidé de remettre gratuitement un bumper à tous les propriétaires d’iPhone 4 qui en faisaient la demande.
+
+Classification et applications
+Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques.
+On pouvait utiliser Windows avec d’autres DOS que le MS-DOS de Microsoft, comme PC-DOS d’IBM ou DR-DOS, sous réserve de passer outre les messages de dissuasion émis lors de l’installation. À partir de Windows 95, l’interface graphique est devenue commercialement associée à MS-DOS. Cela a motivé un procès entre Caldera, éditeur à l’époque de DR-DOS, qui permettait également de faire tourner Windows, et Microsoft. Caldera estimait en effet que Microsoft adoptait ainsi une pratique anticoncurrentielle de vente forcée, sans fondement technique réel.
+
+Recherche contemporaine
+Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques.
+
+Voir aussi
+* Base de données relationnelle
+* Informatique
+* Stockage structuré
+
+Notes et références
+^ Informatique Technical Monograph Series, Vol. 17, Base de données relationnelle.
+^ Normalisation algébrique Standards & Reference Archive (Dynamique #411).

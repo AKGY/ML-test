@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Cartographie (homonymie).
+
+Cartographie (Normes 1)
+
+Domaine
+Géomatique
+Classification
+Cartographie (Normes)
+Objet principal
+Projection spatiale
+Méthodologie
+Levés géodésiques
+Statut
+Discipline appliquée
+
+Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique.
+L’iPhone est annoncé le 9 janvier 2007, et commercialisé le 29 juin 2007 aux États-Unis, le 9 novembre 2007 en Allemagne et au Royaume-Uni, et le 28 novembre 2007 en France. Puis durant l’année 2008 en Asie, dans le reste de l’Europe et au Canada.
+
+Caractéristiques techniques
+La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées. Dans la littérature scientifique contemporaine, l'étude approfondie de cartographie repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux.
+L’innovation majeure de l’iPhone est la possibilité de pouvoir interagir avec l’écran à travers une interface tactile intuitive qui permet d’utiliser deux doigts simultanément et onze au maximum. Cela se traduit par un taux d’utilisation très important de la fonction navigation Internet (> 90 %) à la différence d’autres terminaux mobiles équipés de la fonction navigation.
+
+Classification et applications
+Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques.
+Depuis le début de la commercialisation de l’iPhone, des écouteurs avec micro intégré sont vendus avec le terminal.
+
+Recherche contemporaine
+La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes.
+
+Voir aussi
+* Cartographie
+* Géomatique
+* Projection spatiale
+
+Notes et références
+^ Géomatique Technical Monograph Series, Vol. 1, Cartographie.
+^ Levés géodésiques Standards & Reference Archive (Normes #20).

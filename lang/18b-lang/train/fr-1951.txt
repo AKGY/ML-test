@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Dynamique des fluides (homonymie).
+
+Dynamique des fluides (Théorie 4)
+
+Domaine
+Mécanique des milieux continus
+Classification
+Dynamique des fluides (Théorie)
+Objet principal
+Écoulements de Navier-Stokes
+Méthodologie
+Essais en soufflerie
+Statut
+Science physique
+
+Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les réseaux régionaux transmettent des données télémétriques uniformisées vers des dépôts centraux pour le contrôle qualité automatique.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Dans la littérature scientifique contemporaine, l'étude approfondie de dynamique des fluides repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Des bancs d'essai normalisés permettent aux praticiens de comparer différents algorithmes dans des conditions matérielles identiques. Les archives historiques révèlent que des découvertes indépendantes dans plusieurs pays ont souvent convergé vers des formulations équivalentes.
+5 Mpx avec flash (LED), capteur rétro-éclairé, vidéo en 720p natif, capteur VGA (480p pour les vidéos et 0,3 Mpx pour les photos) en face avant.
+
+Caractéristiques techniques
+Les architectures modulaires facilitent le remplacement des composants et autorisent des mises à niveau progressives sans interruption. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique.
+Apple avait fait l'acquisition du nom de domaine iphone.org en 1999. Selon Cisco, les deux sociétés étaient en cours de négociations lorsque Apple, le 9 janvier 2007, utilise la marque pour présenter son produit, sans qu'un accord final ait été trouvé. Cisco intente dès le lendemain une action en justice auprès de la United States District Court for the Northern District of California, avec pour but officiel d'empêcher Apple d'utiliser délibérément la marque « iPhone ». Apple a considéré que de nombreuses sociétés utilisaient déjà cette marque, et qu'elle était la première à l'utiliser pour un téléphone mobile. Cisco aurait perdu les droits sur la marque en 2006, après avoir manqué de renouveler son dépôt avant le 16 novembre 2005, soit six ans après l'enregistrement de la marque.
+
+Classification et applications
+À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme. L'examen microscopique des échantillons préparés révèle des régularités structurelles directement liées aux performances macroscopiques.
+Windows Vista se veut novateur mais souffrira de gros défauts (lenteurs, stabilité) qui ne le rendront pas très populaire.
+
+Recherche contemporaine
+Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. L'analyse dimensionnelle offre un moyen fiable de vérifier les équations fondamentales et d'identifier les nombres sans dimension. Des tables de référence complètes rassemblent les constantes vérifiées, les facteurs de conversion et les coefficients empiriques utiles aux praticiens. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets.
+
+Voir aussi
+* Dynamique des fluides
+* Mécanique des milieux continus
+* Écoulements de Navier-Stokes
+
+Notes et références
+^ Mécanique des milieux continus Technical Monograph Series, Vol. 4, Dynamique des fluides.
+^ Essais en soufflerie Standards & Reference Archive (Théorie #96).

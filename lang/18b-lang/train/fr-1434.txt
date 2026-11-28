@@ -1,0 +1,48 @@
+Pour les articles homonymes, voir Ferromagnétisme (homonymie).
+
+Ferromagnétisme (Structure 16)
+
+Domaine
+Électromagnétisme
+Classification
+Ferromagnétisme (Structure)
+Objet principal
+Alignement magnétique spontané
+Méthodologie
+Mesure d'hystérésis
+Statut
+Propriété matérielle
+
+La collaboration interdisciplinaire entre théoriciens et expérimentateurs permet d'affiner continuellement la précision des prévisions scientifiques. Les progrès récents dans la miniaturisation des capteurs ont réduit les coûts de déploiement tout en améliorant la résolution temporelle des mesures. Les programmes universitaires présentent d'abord les définitions fondamentales avant d'aborder l'analyse multivariable et les méthodes numériques. Les sociétés savantes tiennent à jour des lexiques spécialisés afin d'harmoniser la terminologie dans les revues et les brevets.
+
+Sommaire
+1 Historique et évolution
+2 Caractéristiques techniques
+3 Classification et applications
+4 Recherche contemporaine
+5 Voir aussi
+6 Notes et références
+
+Historique et évolution
+Les normes de documentation exigent la mention explicite des incertitudes de mesure, de la taille des échantillons et des paramètres environnementaux. Le raffinement itératif des solveurs numériques réduit l'erreur de discrétisation sans alourdir excessivement le temps de calcul. Dans les applications industrielles, des boucles de rétroaction automatisées surveillent les paramètres critiques en temps réel afin de prévenir toute défaillance. Les premiers fondements théoriques ont été formulés au cours du dix-neuvième siècle lorsque les chercheurs ont observé des régularités dans des conditions contrôlées.
+Steve Jobs présente, après des mois de rumeurs et de spéculations, le tout premier iPhone le 9 janvier 2007. Rétroactivement appelé « iPhone EDGE » ou « iPhone 2G », il est lancé aux États-Unis le 29 juin 2007, avant d'être commercialisé dans quelques pays d'Europe à la fin de cette même année. Il est doté d'un GSM quadri-bande, compatible EDGE. Le magazine Time le nomme « Invention de l'année 2007 ». En France, l'iPhone 2G ou EDGE n'était disponible que sur le réseau Orange.
+
+Caractéristiques techniques
+Les relevés de terrain recueillis pendant plusieurs décennies constituent des séries de référence indispensables pour évaluer les évolutions progressives. À la fin du vingtième siècle, le calcul numérique a transformé le traitement des données grâce aux simulations à grande échelle de phénomènes non linéaires. Les instruments de haute précision permettent désormais d'enregistrer des variations subtiles qui demeuraient autrefois masquées par le bruit de fond. Dans la littérature scientifique contemporaine, l'étude approfondie de ferromagnétisme repose sur des mesures expérimentales reproductibles et des modèles mathématiques rigoureux.
+On pouvait utiliser Windows avec d’autres DOS que le MS-DOS de Microsoft, comme PC-DOS d’IBM ou DR-DOS, sous réserve de passer outre les messages de dissuasion émis lors de l’installation. À partir de Windows 95, l’interface graphique est devenue commercialement associée à MS-DOS. Cela a motivé un procès entre Caldera, éditeur à l’époque de DR-DOS, qui permettait également de faire tourner Windows, et Microsoft. Caldera estimait en effet que Microsoft adoptait ainsi une pratique anticoncurrentielle de vente forcée, sans fondement technique réel.
+
+Classification et applications
+La mise en œuvre pratique nécessite une attention particulière à la dissipation thermique, à la fatigue des matériaux et à la maintenance préventive. Lorsque les perturbations externes dépassent un seuil critique, le système subit une transition rapide vers un nouvel état d'équilibre. Les ingénieurs recherchent un équilibre constant entre le rendement énergétique et la robustesse structurelle des installations soumises à des charges variables. Les ouvrages spécialisés classent les mécanismes principaux selon leur échelle spatiale, leur consommation énergétique et leur temps de réponse caractéristique.
+Siri, l'assistant vocal intégré nativement sur l'iPhone 4s et les versions postérieures.
+
+Recherche contemporaine
+Les organismes de normalisation publient des directives techniques précisant les marges de sécurité, les tolérances matérielles et les essais de conformité. Contrairement aux approches empiriques anciennes, les cadres modernes décomposent les interactions complexes en variables d'état gouvernées par des lois de conservation. Des protocoles normalisés permettent aux laboratoires indépendants de vérifier les observations publiées et d'étalonner les appareils de mesure. Les études comparatives menées dans différents environnements montrent que les conditions aux limites influencent fortement la stabilité à long terme.
+
+Voir aussi
+* Ferromagnétisme
+* Électromagnétisme
+* Alignement magnétique spontané
+
+Notes et références
+^ Électromagnétisme Technical Monograph Series, Vol. 16, Ferromagnétisme.
+^ Mesure d'hystérésis Standards & Reference Archive (Structure #391).
